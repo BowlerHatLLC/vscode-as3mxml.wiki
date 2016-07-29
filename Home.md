@@ -1,5 +1,9 @@
 Welcome to the vscode-nextgenas wiki!
 
-## Project Configuration
+## Configure Project
 
 * [asconfig.json](asconfig.json)
+
+## Compile
+
+## Launch and Debug
