@@ -2,19 +2,21 @@ Add a file named `asconfig.json` to the root of your project to enable the NextG
 
 ## Example
 
-	{
-		"config": "js",
-		"compilerOptions": {
-			"debug": true,
-			"library-path": [
-				"libs"
-			],
-		},
-		"files":
-		[
-			"src/Main.as"
-		]
-	}
+``` json
+{
+	"config": "js",
+	"compilerOptions": {
+		"debug": true,
+		"library-path": [
+			"libs"
+		],
+	},
+	"files":
+	[
+		"src/Main.as"
+	]
+}
+```
 
 ## Properties
 
@@ -22,9 +24,11 @@ Add a file named `asconfig.json` to the root of your project to enable the NextG
 
 The default configuration file to use from the SDK.
 
-	{
-		"config": "node"
-	}
+``` json
+{
+	"config": "node"
+}
+```
 
 The following values for `"config"` are supported:
 
@@ -38,21 +42,25 @@ The following values for `"config"` are supported:
 
 The specified files, and all of their dependencies, will be compiled.
 
-	{
-		"files": [
-			"src/Main"
-		]
-	}
+``` json
+{
+	"files": [
+		"src/Main"
+	]
+}
+```
 
 ### "compilerOptions"
 
 Specify command line options to instruct the Apache FlexJS compiler how to compile the project.
 
-	{
-		"compilerOptions": {
-			"debug": true,
-			"library-path": [
-				"libs"
-			]
-		}
+``` json
+{
+	"compilerOptions": {
+		"debug": true,
+		"library-path": [
+			"libs"
+		]
 	}
+}
+```
