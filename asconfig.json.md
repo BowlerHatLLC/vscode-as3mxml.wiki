@@ -1,1 +1,58 @@
 Add a file named `asconfig.json` to the root of your project to enable the NextGenAS extension for Visual Studio Code.
+
+## Example
+
+	{
+		"config": "js",
+		"compilerOptions": {
+			"debug": true,
+			"library-path": [
+				"libs"
+			],
+		},
+		"files":
+		[
+			"src/Main.as"
+		]
+	}
+
+## Properties
+
+### "config" (required)
+
+The default configuration file to use from the SDK.
+
+	{
+		"config": "node"
+	}
+
+The following values for `"config"` are supported:
+
+* `"js"`
+* `"node"`
+* `"flex"`
+* `"air"`
+* `"airmobile"`
+
+### "files"
+
+The specified files, and all of their dependencies, will be compiled.
+
+	{
+		"files": [
+			"src/Main"
+		]
+	}
+
+### "compilerOptions"
+
+Specify command line options to instruct the Apache FlexJS compiler how to compile the project.
+
+	{
+		"compilerOptions": {
+			"debug": true,
+			"library-path": [
+				"libs"
+			]
+		}
+	}
