@@ -45,7 +45,7 @@ The specified files, and all of their dependencies, will be compiled.
 ``` json
 {
 	"files": [
-		"src/Main"
+		"src/Main.as"
 	]
 }
 ```
