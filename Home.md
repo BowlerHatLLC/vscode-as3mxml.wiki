@@ -7,3 +7,6 @@ Welcome to the vscode-nextgenas wiki!
 ## Compile
 
 ## Launch and Debug
+
+* Debug transpiled ActionScript with Node.js
+* Debug transpiled ActionScript with Google Chrome
