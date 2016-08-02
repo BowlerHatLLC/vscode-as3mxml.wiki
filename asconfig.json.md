@@ -1,4 +1,4 @@
-Add a file named `asconfig.json` to the root of your project to enable the NextGenAS extension for Visual Studio Code. This file is used to configure the project and specify compiler arguments.
+Add a file named `asconfig.json` to the root of your project to enable the NextGen ActionScript extension for Visual Studio Code. This file is used to configure the project and specify compiler arguments.
 
 ## Example
 
