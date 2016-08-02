@@ -1,5 +1,7 @@
 1. [Create a new ActionScript project that targets JavaScript](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript)
 
+1. Install the [Debugger for Chrome extension](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) for Visual Studio Code.
+
 1. Create a directory named `.vscode`, if it doesn't already exist.
 
 1. In the `.vscode` directory, create a file named `launch.json`.
@@ -40,4 +42,6 @@
 		```
 1. Build the project
 
-1. In the Visual Studio Code **Debug** pane, press the button with the play icon to start debugging, or use the `F5` keyboard shortcut.
+1. Open Visual Studio Code's **Debug** pane, and press the button with the play icon to start debugging.
+
+	Alternatively, use the `F5` keyboard shortcut to start debugging.
