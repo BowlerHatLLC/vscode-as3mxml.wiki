@@ -56,3 +56,8 @@
 	</body>
 	</html>
 	```
+
+## Next Steps
+
+* Create `tasks.json` to compile an ActionScript project
+* Debug an ActionScript project with Google Chrome
