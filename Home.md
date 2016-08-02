@@ -21,7 +21,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 
 ## Launch and Debug
 
-* Debug an ActionScript project with Node.js
+* [Debug an ActionScript project with Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
 * [Debug an ActionScript project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
 
 Debugging projects targeting Adobe Flash Player or Adobe AIR using the NextGen ActionScript extension is not possible at this time.
