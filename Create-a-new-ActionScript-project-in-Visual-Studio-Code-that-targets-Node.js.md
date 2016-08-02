@@ -39,4 +39,4 @@
 ## Next Steps
 
 * Create `tasks.json` to compile an ActionScript project
-* Debug an ActionScript project with Node.js
+* [Debug an ActionScript project with Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
