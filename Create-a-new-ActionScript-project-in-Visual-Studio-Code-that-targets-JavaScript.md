@@ -38,7 +38,7 @@
 	}
 	```
 
-1. Inside the project's root directory, create a file named `index.html`, and add the following code:
+1. Inside the project's root directory, create a file named `debug.html`, and add the following code:
 
 	``` html
 	<!doctype html>
