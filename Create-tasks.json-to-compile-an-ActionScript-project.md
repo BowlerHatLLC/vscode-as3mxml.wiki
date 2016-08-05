@@ -1,0 +1,29 @@
+1. Install [`asconfigc`](/BowlerHatLLC/asconfigc).
+
+	`TODO: include installation command`
+
+1. In Visual Studio Code, open the command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac).
+
+1. Type `tasks` and select **Tasks: Configure Task Runner (ActionScript - asconfig.json)**.
+
+1. The following document will open in your editor:
+
+	``` js
+	{
+		// See https://go.microsoft.com/fwlink/?LinkId=733558
+		// for the documentation about the tasks.json format
+		"version": "0.1.0",
+		"command": "asconfigc",
+		"isShellCommand": true,
+		"args": [
+			//"--flexHome=path/to/sdk"
+		],
+		"showOutput": "always"
+	}
+	```
+
+1. While `asconfigc` will attempt to detect an appropriate SDK automatically, you may uncomment the `--flexHome` argument and supply the path to a specific SDK, if you prefer.
+
+	If transpiling to JavaScript, this path must point to an Apache FlexJS SDK. If building a SWF, other SDKs are supported. For instance, you may prefer to use the [Adobe AIR SDK & Compiler](http://www.adobe.com/go/air_sdk).
+
+1. To build your project, press `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
