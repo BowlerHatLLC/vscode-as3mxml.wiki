@@ -17,7 +17,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 
 ## Compile an ActionScript project
 
-* Create `tasks.json` to compile an ActionScript project
+* [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
 
 ## Launch and Debug
 
