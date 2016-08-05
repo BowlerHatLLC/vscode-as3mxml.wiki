@@ -26,4 +26,4 @@
 
 	If transpiling to JavaScript, this path must point to an Apache FlexJS SDK. If building a SWF, other SDKs are supported. For instance, you may prefer to use the [Adobe AIR SDK & Compiler](http://www.adobe.com/go/air_sdk).
 
-1. To build your project, press `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
+1. To build your project, press `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac). `asconfigc` will automatically load your project's [`asconfig.json`](asconfig.json) file to determine which compiler arguments to use.
