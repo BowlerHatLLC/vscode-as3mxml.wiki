@@ -1,6 +1,6 @@
 1. [Create a new ActionScript project that targets JavaScript.](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript)
 
-1. [Create `tasks.json` to compile an ActionScript project.](Create-tasks.json-to-compile-an-ActionScript-project)
+1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
 
 1. Install the [Debugger for Chrome extension](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) for Visual Studio Code.
 
