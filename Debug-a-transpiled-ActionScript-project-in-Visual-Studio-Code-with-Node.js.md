@@ -1,6 +1,6 @@
 1. [Create a new ActionScript project that targets Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 
-1. Press `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac) to open the command palette.
+1. Open the Visual Studio Code command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac).
 
 1. Type `launch` and select **Debug: Open launch.json**.
 
