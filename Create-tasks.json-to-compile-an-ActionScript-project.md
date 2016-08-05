@@ -22,7 +22,7 @@
 	}
 	```
 
-1. While `asconfigc` will attempt to detect an appropriate SDK automatically, you may uncomment the `--flexHome` argument and supply the path to a specific SDK, if you prefer.
+1. While `asconfigc` will attempt to detect an appropriate SDK automatically, you can also uncomment the `--flexHome` argument and supply the path to a specific SDK, if you prefer.
 
 	If transpiling to JavaScript, this path must point to an Apache FlexJS SDK. If building a SWF, other SDKs are supported. For instance, you may prefer to use the [Adobe AIR SDK & Compiler](http://www.adobe.com/go/air_sdk).
 
