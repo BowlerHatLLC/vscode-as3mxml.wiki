@@ -1,6 +1,6 @@
 1. [Create a new ActionScript project that targets Node.js.](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 
-1. [Create `tasks.json` to compile an ActionScript project.](Create-tasks.json-to-compile-an-ActionScript-project)
+1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
 
 1. Open the Visual Studio Code command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac).
 
