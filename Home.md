@@ -11,10 +11,6 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 * [Create a project that targets Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
 * [Create a project that targets Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR)
 
-## ActionScript project configuration
-
-* [asconfig.json](asconfig.json)
-
 ## Compile an ActionScript project
 
 * [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
@@ -25,3 +21,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 * [Debug an ActionScript project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
 
 Debugging projects targeting Adobe Flash Player or Adobe AIR using the NextGen ActionScript extension is not possible at this time.
+
+## Reference
+
+* [asconfig.json](asconfig.json)
