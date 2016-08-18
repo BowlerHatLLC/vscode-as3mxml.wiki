@@ -53,7 +53,7 @@ The following values for `"type"` are supported:
 * `"app"` - an application
 * `"lib"` - a library
 
-### "files"
+### "files" (optional)
 
 The specified files, and all of their dependencies, will be compiled.
 
@@ -65,7 +65,7 @@ The specified files, and all of their dependencies, will be compiled.
 }
 ```
 
-### "compilerOptions"
+### "compilerOptions" (optional)
 
 Specify command line options to instruct the Apache FlexJS compiler how to compile the project.
 
