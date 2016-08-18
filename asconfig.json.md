@@ -38,6 +38,21 @@ The following values for `"config"` are supported:
 * `"air"`
 * `"airmobile"`
 
+### "type" (optional)
+
+The type of project being built. Defaults to `"app"`.
+
+``` json
+{
+	"type": "lib"
+}
+```
+
+The following values for `"type"` are supported:
+
+* `"app"` - an application
+* `"lib"` - a library
+
 ### "files"
 
 The specified files, and all of their dependencies, will be compiled.
@@ -125,6 +140,25 @@ Specifies the locations of XML configuration files that define extra compiler op
 }
 ```
 
+### "namespace"
+
+Specifies MXML namespaces. Each namespace must include a URI and the location of the manifest file that defines the contents of the namespace.
+
+``` json
+"compilerOptions": {
+	"namespace": [
+		{
+			"uri": "http://ns.example.com",
+			"manifest": "manifest.xml"
+		},
+		{
+			"uri": "library://example.com/library",
+			"manifest": "path/to/library-manifest.xml"
+		},
+	]
+}
+```
+
 ### "output"
 
 The path where the generated output should be saved.
@@ -134,6 +168,7 @@ The path where the generated output should be saved.
 	"output": "bin"
 }
 ```
+
 ### "source-path"
 
 Adds directories or files to the source path. The compiler searches directories in the source path for MXML, AS, or CSS source files that are used in your applications and includes those that are required at compile time.
@@ -167,6 +202,49 @@ Emits source maps in the debug build for each ActionScript file. The default val
 ``` json
 "compilerOptions": {
 	"source-map": true
+}
+```
+
+## Library Compiler Options
+
+The following options apply only when compiling library projects.
+
+### "include-classes"
+
+Specifies classes to include in the SWC file. You provide the class name (for instance, com.example.MyClass) rather than the file name (for instance, com/example/MyClass.as) to the file for this option.
+
+``` json
+"compilerOptions": {
+	"include-classes": [
+		"com.example.SomeClass",
+		"com.example.utils.AnotherClass"
+	]
+}
+```
+
+### "include-namespaces"
+
+Specifies namespace-style components in the SWC file. You specify a list of URIs to include in the SWC file. The uri argument must already be defined with the namespace option.
+
+``` json
+"compilerOptions": {
+	"include-namesplaces": [
+		"http://ns.example.com",
+		"library://example.com/library"
+	]
+}
+```
+
+### "include-sources"
+
+Specifies classes or directories to add to the SWC file. When specifying classes, you specify the path to the class file (for instance, com/example/MyClass.as) rather than the class name itself (for instance, com.example.MyClass).
+
+``` json
+"compilerOptions": {
+	"include-sources": [
+		"source",
+		"third-party/library"
+	]
 }
 ```
 
