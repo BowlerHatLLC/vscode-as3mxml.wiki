@@ -2,6 +2,16 @@
 
 1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
 
+1. In your project's [`asconfig.json`](asconfig.json), specify the `source-map` compiler option.
+
+	``` json
+	"compilerOptions": {
+		"source-map": true,
+	}
+	```
+
+	This will allow you to debug using the original ActionScript code.
+
 1. Open the Visual Studio Code command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac).
 
 1. Type `launch` and select **Debug: Open launch.json**.
