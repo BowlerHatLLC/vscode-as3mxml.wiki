@@ -82,7 +82,7 @@ Specify command line options to instruct the Apache FlexJS compiler how to compi
 
 ## Compiler Options
 
-The following options apply to all projects. See [JavaScript Compiler Options](#javascript-compiler-options) or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
+The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
 
 ### "debug"
 
@@ -191,20 +191,6 @@ Performs compile-time type checking on assignments and options supplied to metho
 }
 ```
 
-## JavaScript Compiler Options
-
-The following options apply only when transpiling ActionScript to JavaScript.
-
-### "source-map"
-
-Emits source maps in the debug build for each ActionScript file. The default value is `false`.
-
-``` json
-"compilerOptions": {
-	"source-map": true
-}
-```
-
 ## Library Compiler Options
 
 The following options apply only when compiling library projects.
@@ -245,6 +231,20 @@ Specifies classes or directories to add to the SWC file. When specifying classes
 		"source",
 		"third-party/library"
 	]
+}
+```
+
+## JavaScript Compiler Options
+
+The following options apply only when transpiling ActionScript to JavaScript.
+
+### "source-map"
+
+Emits source maps in the debug build for each ActionScript file. The default value is `false`.
+
+``` json
+"compilerOptions": {
+	"source-map": true
 }
 ```
 
