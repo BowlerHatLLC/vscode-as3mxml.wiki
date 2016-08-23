@@ -1,6 +1,6 @@
-1. Install [`asconfigc`](/BowlerHatLLC/asconfigc).
+1. Install [`asconfigc`](/BowlerHatLLC/asconfigc) using Node Package Manager.
 
-	`TODO: include installation command`
+	`npm install -g asconfigc`
 
 1. In Visual Studio Code, open the command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac).
 
