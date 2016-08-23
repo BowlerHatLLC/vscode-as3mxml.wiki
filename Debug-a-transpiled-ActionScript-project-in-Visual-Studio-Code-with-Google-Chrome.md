@@ -58,3 +58,19 @@
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play icon to start debugging.
 
 	Alternatively, use the `F5` keyboard shortcut to start debugging.
+
+## Build automatically before debugging
+
+Instead of building manually with `Ctrl+Shift+B`, you can configure `launch.json` to build your project automatically before debugging. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
+
+In the following example, `tasks.json` runs `asconfigc`, so that's what we set as the `"preLaunchTask"`:
+
+``` json
+"preLaunchTask": "asconfigc"
+```
+
+Note: If the `"command"` field in `tasks.json` contains an absolute path to an executable, you must include the full path.
+
+``` json
+"preLaunchTask": "/path/to/asconfigc"
+```
