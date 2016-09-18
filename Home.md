@@ -25,3 +25,4 @@ Debugging projects targeting Adobe Flash Player or Adobe AIR using the NextGen A
 ## Reference
 
 * [asconfig.json](asconfig.json)
+* [Common issues](Common-issues)
