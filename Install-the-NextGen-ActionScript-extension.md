@@ -6,7 +6,7 @@ The NextGen ActionScript extension has the following prerequisites:
 * Java 8
 * Apache FlexJS 0.7
 
-The compiler in Apache FlexJS provides code intelligence data to power features like API auto-completion and function parameter hints. While this SDK is required for editing code, you are not required to compile your project with Apache FlexJS. See [Create `tasks.json` to compile an ActionScript project](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-tasks.json-to-compile-an-ActionScript-project) for complete details.
+The compiler in Apache FlexJS provides code intelligence data to power features like API auto-completion and function parameter hints. While this SDK is required for editing code, you are not required to compile your project with Apache FlexJS. See [Create `tasks.json` to compile an ActionScript project](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-tasks.json-to-compile-an-ActionScript-project) for complete details about how to compile.
 
 ## Installation
 
@@ -16,7 +16,7 @@ Run Visual Studio Code, and follow these steps to install the NextGen ActionScri
 2. Search for *NextGen ActionScript*.
 3. Click the **Install** button.
 
-## Configure the location Apache FlexJS
+## Configure the location of Apache FlexJS
 
 In some cases, the extension may be able to locate Apache FlexJS automatically. If the SDK cannot be found, it is also possible to specify its location manually in the settings.
 
