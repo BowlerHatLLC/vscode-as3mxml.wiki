@@ -31,7 +31,7 @@ In some cases, the extension may be able to locate Apache FlexJS automatically. 
 
 In the following cases, the location of Apache FlexJS does not need to be configured manually.
 
-* Adding the js/bin directory in Apache FlexJS to your `PATH` environment variable.
+* Adding the `js/bin` directory in Apache FlexJS to your `PATH` environment variable.
 * Setting the `FLEX_HOME` environment variable to the root directory of Apache FlexJS.
 
 If you installed Apache FlexJS with NPM (Node Package Manager), it will automatically be added to the `PATH` environment variable.
