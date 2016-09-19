@@ -1,0 +1,21 @@
+## Getting Started
+
+* [Installation](Install-the-NextGen-ActionScript-extension)
+* [Common issues](Common-issues)
+
+## Project Types
+
+* [HTML](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript)
+* [Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
+* [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
+* [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR)
+
+## Compile
+
+* [Compile a project](Create-tasks.json-to-compile-an-ActionScript-project)
+* [asconfig.json](asconfig.json)
+
+## Debugging
+
+* [Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
+* [Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
