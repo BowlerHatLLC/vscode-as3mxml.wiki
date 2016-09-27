@@ -57,7 +57,7 @@ The following values for `"type"` are supported:
 
 ### "files" (optional)
 
-The specified files, and all of their dependencies, will be compiled.
+The specified files will be compiled, including all of their dependencies. For an application, this field will typically contain the main class only.
 
 ``` json
 {
