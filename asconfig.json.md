@@ -82,6 +82,16 @@ Specify command line options to instruct the Apache FlexJS compiler how to compi
 }
 ```
 
+### "additionalOptions" (optional)
+
+Additional options to send to the compiler, formatted as command line arguments. Useful for testing new options that are not yet supported by the `"compilerOptions"` field of `asconfig.json`.
+
+``` json
+{
+	"additionalOptions": "-cool-new-option=true -another-option+=path/to/something"
+}
+```
+
 ## Compiler Options
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
