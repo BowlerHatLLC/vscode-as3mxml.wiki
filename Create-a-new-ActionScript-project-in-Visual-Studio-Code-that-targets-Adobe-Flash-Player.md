@@ -1,4 +1,4 @@
-1. Install the NextGen ActionScript extension for Visual Studio Code.
+1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
 
