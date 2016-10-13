@@ -7,7 +7,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 ## Create an ActionScript project
 
 * [Create a project that targets the FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS)
-* [Create a project that targets JavaScript and HTML (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
+* [Create a project that targets HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
 * [Create a project that targets Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Create a project that targets Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
 * [Create a project that targets Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR)
