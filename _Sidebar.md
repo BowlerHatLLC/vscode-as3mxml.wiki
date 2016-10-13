@@ -5,6 +5,7 @@
 
 ## Project Types
 
+* [FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS)
 * [Transpiled JS and HTML](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
 * [Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
