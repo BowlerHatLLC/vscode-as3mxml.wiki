@@ -39,6 +39,9 @@
 				<js:Label text="Hello World" x="100" y="100"/>
 			</js:View>
 		</js:initialView>
+		<js:valuesImpl>
+			<js:SimpleCSSValuesImpl />
+		</js:valuesImpl>
 	</js:Application>
 	```
 
