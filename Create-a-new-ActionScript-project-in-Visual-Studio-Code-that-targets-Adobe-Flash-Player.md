@@ -43,6 +43,6 @@
 
 ## Next Steps
 
-* Create `tasks.json` to compile an ActionScript project
+* [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
 
 Debugging Adobe Flash Player projects with the NextGen ActionScript extension for Visual Studio Code is not supported at this time.
