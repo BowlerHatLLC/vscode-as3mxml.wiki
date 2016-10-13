@@ -59,5 +59,5 @@
 
 ## Next Steps
 
-* Create `tasks.json` to compile an ActionScript project
+* [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
 * [Debug a transpiled ActionScript project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
