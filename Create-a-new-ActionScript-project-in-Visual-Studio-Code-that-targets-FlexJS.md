@@ -1,0 +1,43 @@
+1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+
+1. Create a new directory for your project, and open it in Visual Studio Code.
+
+	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
+
+1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+
+	``` json
+	{
+		"config": "flex",
+		"compilerOptions": {
+			"debug": true,
+			"js-output-type": "flexjs"
+		},
+		"files":
+		[
+			"src/Main.as"
+		]
+	}
+	```
+
+1. Create directory named `src`.
+
+1. Inside `src`, create a file named `Main.as`, and add the following code:
+
+	``` actionscript
+	package
+	{
+		public class Main
+		{
+			public function Main()
+			{
+				//TODO
+			}
+		}
+	}
+	```
+
+## Next Steps
+
+* Create `tasks.json` to compile an ActionScript project
+* [Debug a transpiled ActionScript project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
