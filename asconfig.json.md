@@ -108,6 +108,25 @@ The generated output of the build will contain extra debug data.
 }
 ```
 
+### "define"
+
+**Warning! This field is not yet supported by the VSCode extension**
+
+Defines a global constant at compile time.
+
+``` json
+"define": [
+	{
+		"name": "CONFIG::debugging",
+		"value": true
+	},
+	{
+		"name": "CONFIG::release",
+		"value": false
+	}
+]
+```
+
 ### "dump-config"
 
 Combines all configuration options and saves them to the specified file.
