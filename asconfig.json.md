@@ -84,6 +84,8 @@ Specify command line options to instruct the Apache FlexJS compiler how to compi
 
 ### "additionalOptions" (optional)
 
+**Warning! This field is not yet supported by the VSCode extension**
+
 Additional options to send to the compiler, formatted as command line arguments. Useful for testing new options that are not yet supported by the `"compilerOptions"` field of `asconfig.json`.
 
 ``` json
