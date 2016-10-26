@@ -27,4 +27,5 @@ Debugging projects targeting Adobe Flash Player or Adobe AIR using the NextGen A
 
 * [asconfig.json](asconfig.json)
 * [Common issues](Common-issues)
+* [Extension settings](Extension-settings)
 * [Contribute to the extension](Contribute-to-the-extension)
