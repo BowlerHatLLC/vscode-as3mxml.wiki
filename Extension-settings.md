@@ -20,6 +20,6 @@ By default, the extension attempts to locate the Java executable using the `JAVA
 
 ``` json
 {
-	"nextgenas.flexjssdk": "/path/to/sdk"
+	"nextgenas.java": "/usr/bin/java"
 }
 ```
