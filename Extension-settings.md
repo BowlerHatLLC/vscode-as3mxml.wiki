@@ -16,7 +16,7 @@ By default, the extension attempts to locate an Apache FlexJS SDK using `FLEX_HO
 
 **Warning! This setting is not yet supported by the VSCode extension. It will be available starting with version 0.2.0.**
 
-By default, the extension attempts to locate the Java executable using the `JAVA_HOME` and `PATH` environment variables. However, you may optionally specify the path to a specific SDK, if necessary.
+By default, the extension attempts to locate the `java` executable using the `JAVA_HOME` and `PATH` environment variables. However, you may optionally specify the path to a specific `java` executable, if necessary.
 
 ``` json
 {
