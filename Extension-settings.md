@@ -2,7 +2,7 @@ Add a file named `settings.json` inside your project's `.vscode` directory to co
 
 ## Settings
 
-### "nextgenas.flexjssdk"
+### nextgenas.flexjssdk
 
 By default, the extension attempts to locate an Apache FlexJS SDK using `FLEX_HOME` and `PATH` environment variables. However, you may optionally specify the path to a specific SDK, if necessary.
 
@@ -12,7 +12,7 @@ By default, the extension attempts to locate an Apache FlexJS SDK using `FLEX_HO
 }
 ```
 
-### "nextgenas.java"
+### nextgenas.java
 
 **Warning! This setting is not yet supported by the VSCode extension. It will be available starting with version 0.2.0.**
 
