@@ -1,0 +1,74 @@
+1. [Create a new ActionScript project that targets JavaScript.](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript)
+
+1. In your project's [`asconfig.json`](asconfig.json), specify the `source-map` compiler option.
+
+	``` json
+	"compilerOptions": {
+		"source-map": true,
+	}
+	```
+
+	This will allow you to debug using the original ActionScript code.
+
+1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
+
+1. Install the [Debugger for Firefox extension](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug) for Visual Studio Code.
+
+1. Create a directory named `.vscode`, if it doesn't already exist.
+
+1. In the `.vscode` directory, create a file named `launch.json`.
+
+	* To load from a web server, add the following content to `launch.json`:
+
+		``` json
+		{
+			"version": "0.2.0",
+			"configurations": [
+				{
+					"name": "Launch Firefox against localhost, with sourcemaps",
+					"type": "firefox",
+					"request": "launch",
+					"url": "http://localhost:8080",
+					"sourceMaps": true,
+					"webRoot": "${workspaceRoot}"
+				}
+			]
+		}
+		```
+
+	* To load a local HTML file, add the following content to `launch.json`:
+
+		``` json
+		{
+			"version": "0.2.0",
+			"configurations": [
+				{
+					"name": "Launch Firefox against debug.html, with sourcemaps",
+					"type": "firefox",
+					"request": "launch",
+					"file": "${workspaceRoot}/debug.html",
+					"sourceMaps": true
+				}
+			]
+		}
+		```
+
+1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
+
+1. Open Visual Studio Code's **Debug** pane, and press the button with the play icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
+
+## Build automatically before debugging
+
+Instead of building manually with `Ctrl+Shift+B`, you can configure `launch.json` to build your project automatically before debugging. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
+
+In the following example, `tasks.json` runs `asconfigc`, so that's what we set as the `"preLaunchTask"`:
+
+``` json
+"preLaunchTask": "asconfigc"
+```
+
+Note: If the `"command"` field in `tasks.json` contains an absolute path to an executable, you must include the full path.
+
+``` json
+"preLaunchTask": "/path/to/asconfigc"
+```
