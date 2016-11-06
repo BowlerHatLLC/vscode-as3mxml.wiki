@@ -6,9 +6,7 @@ Click inside the name of the type that is highlighted in red. Press `Ctrl + .` (
 
 ## NextGen ActionScript extension exited with error code 1
 
-This may indicate that the version of Java installed on your computer needs to be upgraded. The NextGen ActionScript extension requires Java 8.
-
-It may also indicate that files are missing or damaged in the Apache FlexJS SDK. Reinstalling Apache FlexJS may help.
+This error may indicate that files are missing or damaged in the Apache FlexJS SDK. Reinstalling Apache FlexJS may help.
 
 ## Rename class or interface does not work
 
