@@ -36,6 +36,8 @@
 		}
 		```
 
+		Customize the `url` field to point to the correct URL for your web server.
+
 	* To load a local HTML file, add the following content to `launch.json`:
 
 		``` json
@@ -53,7 +55,7 @@
 		}
 		```
 
-		If you are not using the `html-template` compiler option, change `${workspaceRoot}/bin/js-debug/index.html` to the path of a different HTML file.
+		If you are not using the `html-template` compiler option, change the `file` field so that it points to the path of a different HTML file.
 
 1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
 
