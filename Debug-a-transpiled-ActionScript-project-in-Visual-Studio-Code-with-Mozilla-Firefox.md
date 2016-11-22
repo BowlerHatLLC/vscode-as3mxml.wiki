@@ -46,12 +46,14 @@
 					"name": "Launch Firefox against debug.html, with sourcemaps",
 					"type": "firefox",
 					"request": "launch",
-					"file": "${workspaceRoot}/debug.html",
+					"file": "${workspaceRoot}/bin/js-debug/index.html",
 					"sourceMaps": true
 				}
 			]
 		}
 		```
+
+		If you are not using the `html-template` compiler option, change `${workspaceRoot}/bin/js-debug/index.html` to the path of a different HTML file.
 
 1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
 
