@@ -1,4 +1,4 @@
-1. Create a new ActionScript project targeting [HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript) or the [FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS).
+1. Create a new ActionScript project targeting [HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML) or the [FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS).
 
 1. In your project's [`asconfig.json`](asconfig.json), specify the `source-map` compiler option.
 
