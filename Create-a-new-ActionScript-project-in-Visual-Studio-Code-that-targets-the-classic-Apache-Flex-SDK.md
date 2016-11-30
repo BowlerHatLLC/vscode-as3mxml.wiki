@@ -1,0 +1,57 @@
+1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+
+1. [Install the Apache Flex SDK](http://flex.apache.org/installer.html).
+
+1. Create a new directory for your project, and open it in Visual Studio Code.
+
+	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
+
+1. Open the **File** menu (On macOS, open the **Code** menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
+
+	```
+	nextgenas.frameworksdk: "path/to/flex/sdk"
+	```
+
+	Change the path to point to the location where you installed the Apache Flex SDK.
+
+1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+
+	``` json
+	{
+		"config": "flex",
+		"compilerOptions": {
+			"debug": true
+		},
+		"files":
+		[
+			"src/Main.mxml"
+		]
+	}
+	```
+
+	An Adobe AIR project that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`.
+
+1. Create directory named `src`.
+
+1. Inside `src`, create a file named `Main.mxml`, and add the following code:
+
+	``` mxml
+	<?xml version="1.0" encoding="utf-8"?>
+	<s:Application xmlns:fx="http://ns.adobe.com/mxml/2009"
+	   xmlns:s="library://ns.adobe.com/flex/spark"
+	   xmlns:mx="library://ns.adobe.com/flex/mx">
+
+		<s:layout>
+			<s:BasicLayout/>
+		</s:layout>
+
+		<s:Label text="Hello World" horizontalCenter="0" verticalCenter="0"/>
+
+	</s:Application>
+	```
+
+## Next Steps
+
+* [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
+
+Debugging SWF projects with the NextGen ActionScript extension for Visual Studio Code is not supported at this time.
