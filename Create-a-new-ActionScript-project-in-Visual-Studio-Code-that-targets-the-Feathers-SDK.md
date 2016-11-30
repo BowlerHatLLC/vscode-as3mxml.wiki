@@ -6,7 +6,7 @@
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
 
-1. Open the **File** menu (On macOS, open the **Code** menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
+1. Open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
 
 	```
 	nextgenas.frameworksdk: "path/to/feathers/sdk"
