@@ -12,6 +12,8 @@
 	nextgenas.frameworksdk: "path/to/feathers/sdk"
 	```
 
+	Change the path to point to the location where you installed the Feathers SDK.
+
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
 	``` json
