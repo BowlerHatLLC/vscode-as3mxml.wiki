@@ -1,0 +1,46 @@
+1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+
+1. [Install the Feathers SDK](https://feathersui.com/sdk/download/).
+
+1. Create a new directory for your project, and open it in Visual Studio Code.
+
+	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
+
+1. Open the **File** menu (On macOS, open the **Code** menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
+
+```
+nextgenas.frameworksdk: "path/to/feathers/sdk"
+```
+
+1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+
+	``` json
+	{
+		"config": "flex",
+		"compilerOptions": {
+			"debug": true
+		},
+		"files":
+		[
+			"src/Main.mxml"
+		]
+	}
+	```
+
+1. Create directory named `src`.
+
+1. Inside `src`, create a file named `Main.mxml`, and add the following code:
+
+	``` mxml
+	<?xml version="1.0"?>
+	<f:Application xmlns:f="library://ns.feathersui.com/mxml"
+		xmlns:fx="http://ns.adobe.com/mxml/2009">
+		<f:Label text="Hello World" x="100" y="100"/>
+	</f:Application>
+	```
+
+## Next Steps
+
+* [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
+
+Debugging SWF projects with the NextGen ActionScript extension for Visual Studio Code is not supported at this time.
