@@ -2,7 +2,7 @@
 
 The NextGen ActionScript extension has the following prerequisites:
 
-* Visual Studio Code 1.5
+* Visual Studio Code 1.7
 * Java 8
 * Apache FlexJS 0.7
 
