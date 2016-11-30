@@ -8,9 +8,9 @@
 
 1. Open the **File** menu (On macOS, open the **Code** menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
 
-```
-nextgenas.frameworksdk: "path/to/feathers/sdk"
-```
+	```
+	nextgenas.frameworksdk: "path/to/feathers/sdk"
+	```
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
@@ -26,6 +26,8 @@ nextgenas.frameworksdk: "path/to/feathers/sdk"
 		]
 	}
 	```
+
+	An Adobe AIR project for targeting desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`.
 
 1. Create directory named `src`.
 
