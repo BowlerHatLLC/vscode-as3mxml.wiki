@@ -11,6 +11,7 @@
 * [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
 * [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR)
 * [Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
+* [Classic Flex SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-classic-Apache-Flex-SDK)
 
 ## Compile
 
