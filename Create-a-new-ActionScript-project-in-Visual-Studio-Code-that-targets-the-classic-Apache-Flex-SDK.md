@@ -1,4 +1,8 @@
-For Apache FlexJS, see [Create a project that targets the FlexJS framework](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS). The instructions below explain how to create a project for the classic Apache Flex SDK.
+-----
+
+For Apache FlexJS, see [Create a project that targets the FlexJS framework](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS) instead. The instructions below explain how to create a project for the classic Apache Flex SDK that runs on the Adobe Flash runtimes only.
+
+-----
 
 1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
 
