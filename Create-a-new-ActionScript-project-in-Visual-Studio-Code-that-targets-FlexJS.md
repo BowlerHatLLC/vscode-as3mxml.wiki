@@ -1,9 +1,3 @@
-----
-
-**Warning:** The extension does not support MXML yet. IntelliSense and other features will be available when editing ActionScript files only. The extension also does not support ActionScript that appears in MXML `<fx:Script>` elements.
-
----
-
 1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
