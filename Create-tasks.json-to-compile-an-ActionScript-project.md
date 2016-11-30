@@ -2,7 +2,7 @@
 
 	`npm install -g asconfigc`
 
-1. In Visual Studio Code, open the command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on Mac).
+1. In Visual Studio Code, open the command palette by pressing `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS).
 
 1. Type `tasks` and select **Tasks: Configure Task Runner (ActionScript - asconfig.json)**.
 
@@ -26,4 +26,4 @@
 
 	If transpiling to JavaScript, this path must point to an Apache FlexJS SDK. If building a SWF, other SDKs are supported. For instance, you may prefer to use the [Adobe AIR SDK & Compiler](http://www.adobe.com/go/air_sdk) or the [Feathers SDK](https://feathersui.com/sdk/).
 
-1. To build your project, press `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac). `asconfigc` will automatically load your project's [`asconfig.json`](asconfig.json) file to determine which compiler arguments to use.
+1. To build your project, press `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS). `asconfigc` will automatically load your project's [`asconfig.json`](asconfig.json) file to determine which compiler arguments to use.
