@@ -29,7 +29,6 @@
 					"type": "firefox",
 					"request": "launch",
 					"url": "http://localhost:8080",
-					"sourceMaps": true,
 					"webRoot": "${workspaceRoot}"
 				}
 			]
@@ -48,8 +47,7 @@
 					"name": "Launch Firefox against debug.html, with sourcemaps",
 					"type": "firefox",
 					"request": "launch",
-					"file": "${workspaceRoot}/bin/js-debug/index.html",
-					"sourceMaps": true
+					"file": "${workspaceRoot}/bin/js-debug/index.html"
 				}
 			]
 		}
