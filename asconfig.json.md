@@ -11,7 +11,7 @@ The [`asconfigc`](https://github.com/BowlerHatLLC/asconfigc) utility is also cap
 		"debug": true,
 		"library-path": [
 			"libs"
-		],
+		]
 	},
 	"files":
 	[
