@@ -22,10 +22,10 @@ In some cases, the extension may be able to locate Apache FlexJS automatically. 
 
 1. Open your **User Settings** or **Workspace Settings** in Visual Studio Code.
 
-1. Add the `"nextgenas.flexjssdk"` setting:
+1. Add the `"nextgenas.sdk.editor"` setting:
 
 	```json
-	"nextgenas.flexjssdk": "path/to/flexjs"
+	"nextgenas.sdk.editor": "path/to/flexjs"
 	```
 	Set it to the directory where Apache FlexJS is installed on your computer.
 
