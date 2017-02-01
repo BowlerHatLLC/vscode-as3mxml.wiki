@@ -18,7 +18,7 @@ Run Visual Studio Code, and follow these steps to install the NextGen ActionScri
 
 ## Configure the location of Apache FlexJS
 
-In some cases, the extension may be able to locate Apache FlexJS automatically. It will check both the `PATH` and `FLEX_HOME` environment variables. If the SDK cannot be found, it is also possible to specify its location manually in the settings.
+In some cases, the extension may be able to locate Apache FlexJS automatically. It will check both the `FLEX_HOME` and `PATH` environment variables. If the SDK cannot be found, it is also possible to specify its location manually in the settings.
 
 1. Open your **User Settings** or **Workspace Settings** in Visual Studio Code.
 
