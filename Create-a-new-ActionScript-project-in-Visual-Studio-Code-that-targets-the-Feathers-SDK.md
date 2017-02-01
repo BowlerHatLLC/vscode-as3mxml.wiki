@@ -9,7 +9,7 @@
 1. Open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
 
 	```
-	nextgenas.frameworksdk: "path/to/feathers/sdk"
+	nextgenas.sdk.framework: "path/to/feathers/sdk"
 	```
 
 	Change the path to point to the location where you installed the Feathers SDK.
