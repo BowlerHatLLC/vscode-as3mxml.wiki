@@ -2,23 +2,23 @@ To configure the NextGen ActionScript extension for Visual Studio Code, open the
 
 ## Settings
 
-### nextgenas.frameworksdk
+### nextgenas.sdk.framework
 
 Specifies the folder path of an ActionScript SDK to load a different framework than the one in the Apache FlexJS SDK. This setting may be optionally used to create a project using the Feathers SDK or the classic Apache Flex SDK.
 
 ``` json
 {
-	"nextgenas.frameworksdk": "/path/to/sdk"
+	"nextgenas.sdk.framework": "/path/to/sdk"
 }
 ```
 
-### nextgenas.flexjssdk
+### nextgenas.sdk.editor
 
 The path to an Apache FlexJS SDK. The ActionScript extension uses this SDK to power the code intelligence features of Visual Studio Code. By default, the extension will attempt to locate an Apache FlexJS SDK using the `FLEX_HOME` and `PATH` environment variables. You may use this setting to specify the path to a specific SDK, if necessary.
 
 ``` json
 {
-	"nextgenas.flexjssdk": "/path/to/sdk"
+	"nextgenas.sdk.editor": "/path/to/sdk"
 }
 ```
 
