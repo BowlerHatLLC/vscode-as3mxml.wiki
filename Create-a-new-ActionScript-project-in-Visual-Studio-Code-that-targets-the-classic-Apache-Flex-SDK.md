@@ -20,7 +20,7 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 
 	Change the path to point to the location where you installed the Apache Flex SDK.
 
-	Note: Don't pass the Feathers SDK to the `nextgenas.sdk.editor` setting. `nextgenas.sdk.editor` must continue to point to an Apache FlexJS SDK.
+	Note: Don't pass the classic Flex SDK to the `nextgenas.sdk.editor` setting. `nextgenas.sdk.editor` must continue to point to an Apache FlexJS SDK.
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
