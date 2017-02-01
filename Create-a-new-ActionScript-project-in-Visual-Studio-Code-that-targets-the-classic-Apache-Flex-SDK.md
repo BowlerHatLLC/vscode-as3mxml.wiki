@@ -15,7 +15,7 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 1. Open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
 
 	```
-	nextgenas.frameworksdk: "path/to/flex/sdk"
+	nextgenas.sdk.framework: "path/to/flex/sdk"
 	```
 
 	Change the path to point to the location where you installed the Apache Flex SDK.
