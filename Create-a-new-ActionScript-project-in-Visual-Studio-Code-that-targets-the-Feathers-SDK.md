@@ -12,7 +12,7 @@
 	nextgenas.sdk.framework: "path/to/feathers/sdk"
 	```
 
-	Change the path to point to the location where you installed the Feathers SDK.
+	Change the path to point to the location where you installed the Feathers SDK. Note: `nextgenas.sdk.editor` should continue to point to an Apache FlexJS SDK.
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
