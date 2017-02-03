@@ -55,7 +55,7 @@
 		}
 		```
 
-		If you are not using the `html-template` compiler option, change the `file` field so that it points to the path of a different HTML file.
+		If you are using the `html-template` compiler option with a nightly build of Apache FlexJS 0.8, you can set the `file` field to `${workspaceRoot}/bin/js-debug/index.html`.
 
 1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
 
