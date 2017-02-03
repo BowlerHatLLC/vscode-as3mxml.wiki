@@ -78,3 +78,9 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 ``` json
 "preLaunchTask": "/path/to/asconfigc"
 ```
+
+## Common issues
+
+### Cannot connect to runtime process, timeout after 10000 ms
+
+The Chrome debugging extension needs to launch Chrome with a special command line option. If Chrome is already open, you may get this error. Close Chrome before you start debugging. If Chrome is your primary web browser, consider debugging with [Firefox](./Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome) instead.
