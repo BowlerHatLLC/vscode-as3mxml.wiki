@@ -48,7 +48,7 @@
 					"name": "Launch Chrome against debug.html, with sourcemaps",
 					"type": "chrome",
 					"request": "launch",
-					"file": "${workspaceRoot}/bin/js-debug/index.html",
+					"file": "${workspaceRoot}/debug.html",
 					"sourceMaps": true
 				}
 			]
