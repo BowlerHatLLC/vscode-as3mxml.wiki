@@ -1,4 +1,4 @@
-1. Create a new ActionScript project targeting [HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML) or the [FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS).
+1. Create a new ActionScript project targeting [HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML) or the [Apache FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS).
 
 1. In your project's [`asconfig.json`](asconfig.json), specify the `source-map` compiler option.
 
@@ -47,13 +47,13 @@
 					"name": "Launch Firefox against debug.html, with sourcemaps",
 					"type": "firefox",
 					"request": "launch",
-					"file": "${workspaceRoot}/bin/js-debug/index.html"
+					"file": "${workspaceRoot}/debug.html"
 				}
 			]
 		}
 		```
 
-		If you are not using the `html-template` compiler option, change the `file` field so that it points to the path of a different HTML file.
+		If you are using the `html-template` compiler option with a nightly build of Apache FlexJS 0.8, you can set the `file` field to `${workspaceRoot}/bin/js-debug/index.html`.
 
 1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
 
