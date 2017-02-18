@@ -59,7 +59,7 @@
 
 1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
 
-1. Open Visual Studio Code's **Debug** pane, and press the button with the play icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
+1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
 
 	**Warning:** If Chrome is already running, be sure to exit completely before you start debugging. Visual Studio Code must start Chrome with special command line options that enable Chrome and the debugger to communicate.
 
