@@ -57,7 +57,7 @@
 
 1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
 
-1. Open Visual Studio Code's **Debug** pane, and press the button with the play icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
+1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
 
 ## Build automatically before debugging
 
