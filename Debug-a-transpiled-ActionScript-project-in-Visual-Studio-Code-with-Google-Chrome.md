@@ -57,7 +57,7 @@
 
 		If you are using the `html-template` compiler option with a nightly build of Apache FlexJS 0.8, you can set the `file` field to `${workspaceRoot}/bin/js-debug/index.html`.
 
-1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
+1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
 
