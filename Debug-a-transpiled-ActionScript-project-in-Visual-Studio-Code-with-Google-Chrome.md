@@ -65,7 +65,7 @@
 
 ## Build automatically before debugging
 
-Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure `launch.json` to build your project automatically before debugging. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
+Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure `launch.json` to build your project automatically before starting the debugger. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
 
 In the following example, `tasks.json` runs `asconfigc`, so that's what we set as the `"preLaunchTask"`:
 
