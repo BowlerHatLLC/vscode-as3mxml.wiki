@@ -49,13 +49,13 @@ Before debugging a SWF file, you will need to download a special version of the 
 				"type": "swf",
 				"request": "launch",
 				"name": "Launch SWF",
-				"program": "bin/MyProject-app.xml"
+				"program": "bin/MyProject.swf"
 			}
 		]
 	}
 	```
 
-	The `program` field in `launch.json` should be populated automatically, based on the `application` field specified in [`asconfig.json`](asconfig.json).
+	The `program` field in `launch.json` should be populated automatically, based on the `output` compiler option or the name of the main class name specified in [`asconfig.json`](asconfig.json).
 
 1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
@@ -75,4 +75,35 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 
 ``` json
 "preLaunchTask": "/path/to/asconfigc"
+```
+
+## Launch in a specific version of standalone Adobe Flash Player
+
+Depending on your operating system, starting a debugging session may automatically open standalone Flash Player. If it does not — or if you prefer to test SWF content in a different version of Adobe Flash Player — you may add the `runtimeExecutable` field in `launch.json` to customize which executable is launched.
+
+On Windows, set `runtimeExecutable` to the absolute path of the `.exe` file:
+
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"program": "bin/index.html",
+	"runtimeExecutable": "c:\\Downloads\\flashplayer_sa_debug.exe"
+}
+```
+
+On macOS, set `runtimeExecutable` to the absolute path of the `.app` file:
+
+
+``` json
+"runtimeExecutable": "/Applications/Flash Player.app"
+```
+
+On Linux, set `runtimeExecutable` to the absolute path of the executable file:
+
+
+``` json
+"runtimeExecutable": "/usr/bin/flashplayer_sa_debug"
 ```
