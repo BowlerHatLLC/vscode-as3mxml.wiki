@@ -26,7 +26,7 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 
 1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
 
-1. In Visual Studio Code, open the command palette by pressing Ctrl+Shift+P (Cmd+Shift+P on macOS).
+1. In Visual Studio Code, open the command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
 1. Type `launch` and select **Debug: Open launch.json**.
 
@@ -61,13 +61,13 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 
 		"program": "bin/index.html"
 
-1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS).
+1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
 
 ## Build automatically before debugging
 
-Instead of building manually with `Ctrl+Shift+B`, you can configure `launch.json` to build your project automatically before debugging. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
+Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure `launch.json` to build your project automatically before debugging. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
 
 In the following example, `tasks.json` runs `asconfigc`, so that's what we set as the `"preLaunchTask"`:
 
