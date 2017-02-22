@@ -57,7 +57,7 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 	}
 	```
 
-	The `program` field should be populated based on the `output` compiler option specified in [`asconfig.json`](asconfig.json). Modify this value to point to an HTML file that embeds this SWF instead. The new value might look something like this:
+	The `program` field in `launch.json` should be populated automatically, based on the `output` compiler option or the main class name specified in [`asconfig.json`](asconfig.json). Modify this value to point to an HTML file that embeds this SWF instead. The new value might look something like this:
 
 		"program": "bin/index.html"
 
