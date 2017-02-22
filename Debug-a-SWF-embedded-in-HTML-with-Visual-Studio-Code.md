@@ -83,7 +83,7 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 
 ## Launch in a specific web browser
 
-Depending on your operating system, starting a debugging session may automatically open your default web browser. If it does not — or if you prefer to test SWF content in a different browser — you may add `runtimeExecutable` field in `launch.json` to customize which browser is launched.
+Depending on your operating system, starting a debugging session may automatically open your default web browser. If it does not — or if you prefer to test SWF content in a different browser — you may add the `runtimeExecutable` field in `launch.json` to customize which browser is launched.
 
 On Windows, set `runtimeExecutable` to the absolute path of the browser's `.exe` file:
 
