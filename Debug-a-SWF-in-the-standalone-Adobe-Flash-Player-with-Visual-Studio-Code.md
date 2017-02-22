@@ -55,7 +55,7 @@ Before debugging a SWF file, you will need to download a special version of the 
 	}
 	```
 
-	The `program` field should be populated automatically, based on the `output` compiler option or the name of the main class name specified in [`asconfig.json`](asconfig.json).
+	The `program` field in `launch.json` should be populated automatically, based on the `output` compiler option or the name of the main class name specified in [`asconfig.json`](asconfig.json).
 
 1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
