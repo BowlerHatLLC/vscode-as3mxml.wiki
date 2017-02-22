@@ -61,7 +61,7 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 
 		"program": "bin/index.html"
 
-1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on Mac).
+1. Build the project by pressing `Ctrl+Shift+B` (`Cmd+Shift+B` on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
 
@@ -98,15 +98,16 @@ On Windows, set `runtimeExecutable` to the absolute path of the browser's `.exe`
 }
 ```
 
-On macOS, you may point to the browser's `.app` file:
+On macOS, set `runtimeExecutable` to the absolute path of the browser's `.app` file:
 
 
 ``` json
-{
-	"type": "swf",
-	"request": "launch",
-	"name": "Launch SWF",
-	"program": "bin/index.html",
-	"runtimeExecutable": "/Applications/Firefox.app"
-}
+"runtimeExecutable": "/Applications/Firefox.app"
+```
+
+On Linux, set `runtimeExecutable` to the absolute path of the browser's executable file:
+
+
+``` json
+"runtimeExecutable": "/usr/bin/firefox"
 ```
