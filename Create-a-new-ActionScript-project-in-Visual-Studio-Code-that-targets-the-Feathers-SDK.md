@@ -31,7 +31,7 @@
 	}
 	```
 
-	An Adobe AIR project that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`.
+	An [Adobe AIR project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR) that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`.
 
 1. Create directory named `src`.
 
