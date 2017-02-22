@@ -40,20 +40,22 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 
 1. A new editor will open with a `launch.json` file that looks something like this:
 
-		{
-			// Use IntelliSense to learn about possible SWF debug attributes.
-			// Hover to view descriptions of existing attributes.
-			// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
-			"version": "0.2.0",
-			"configurations": [
-				{
-					"type": "swf",
-					"request": "launch",
-					"name": "Launch SWF",
-					"program": "bin/MyProject.swf"
-				}
-			]
-		}
+	```
+	{
+		// Use IntelliSense to learn about possible SWF debug attributes.
+		// Hover to view descriptions of existing attributes.
+		// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"type": "swf",
+				"request": "launch",
+				"name": "Launch SWF",
+				"program": "bin/MyProject.swf"
+			}
+		]
+	}
+	```
 
 	The `program` field should be populated based on the `output` compiler option specified in [`asconfig.json`](asconfig.json). Modify this value to point to an HTML file that embeds this SWF instead. The new value might look something like this:
 
@@ -77,4 +79,34 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 
 ``` json
 "preLaunchTask": "/path/to/asconfigc"
+```
+
+## Launch in a specific web browser
+
+Depending on your operating system, starting a debugging session may automatically open your default web browser. If it does not — or if you prefer to test SWF content in a different browser — you may add `runtimeExecutable` field in `launch.json` to customize which browser is launched.
+
+On Windows, set `runtimeExecutable` to the absolute path of the browser's `.exe` file:
+
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"program": "bin/index.html",
+	"runtimeExecutable": "c:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe"
+}
+```
+
+On macOS, you may point to the browser's `.app` file:
+
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"program": "bin/index.html",
+	"runtimeExecutable": "/Applications/Firefox.app"
+}
 ```
