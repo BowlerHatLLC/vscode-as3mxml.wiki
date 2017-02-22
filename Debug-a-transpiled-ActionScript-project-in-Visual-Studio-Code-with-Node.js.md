@@ -18,7 +18,7 @@
 
 1. It will ask you to select an environment. Select **NextGenAS Node.js**.
 
-1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the `F5` keyboard shortcut to start debugging.
 
