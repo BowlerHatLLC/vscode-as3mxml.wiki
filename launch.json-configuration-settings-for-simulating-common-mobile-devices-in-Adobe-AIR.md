@@ -1,4 +1,6 @@
-For convenience, this page collects `launch.json` configuration settings for simulating a number of common mobile devices in the Adobe AIR Debug Launcher. To learn how to use these settings, visit [Debug an Adobe AIR mobile application with Visual Studio Code](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code).
+For convenience, this page collects `launch.json` configuration settings for simulating a number of common mobile devices in the Adobe AIR Debug Launcher. Please note that this page is not intended to provide a complete list of all available mobile devices on the market.
+
+To learn how to use these settings in `launch.json`, visit [Debug an Adobe AIR mobile application with Visual Studio Code](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code).
 
 ## Operating Systems
 
