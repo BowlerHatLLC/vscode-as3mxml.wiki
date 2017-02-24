@@ -68,7 +68,7 @@ Debugging Adobe AIR mobile applications will be supported in the upcoming versio
 	}
 	```
 
-	Setting the `profile` option to `"mobileDevice"` is required for all mobile projects. The other three options, `screensize`, `screenDPI` and `versionPlatform`, may be customized to simulate a variety of mobile devices.
+	Setting the `profile` option to `"mobileDevice"` is required for all mobile projects. The other three options, `screensize`, `screenDPI` and `versionPlatform`, may be customized to simulate a variety of mobile devices. See [launch.json configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR) for some sample configuration options to use.
 
 1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
