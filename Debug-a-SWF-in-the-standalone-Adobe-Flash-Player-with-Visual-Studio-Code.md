@@ -90,7 +90,7 @@ On Windows, set `runtimeExecutable` to the absolute path of the `.exe` file:
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"program": "bin/index.html",
+	"program": "bin/MyProject.swf",
 	"runtimeExecutable": "c:\\Downloads\\flashplayer_sa_debug.exe"
 }
 ```
