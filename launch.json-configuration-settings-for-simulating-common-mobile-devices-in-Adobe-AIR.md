@@ -88,3 +88,39 @@ To learn how to use these settings in `launch.json`, visit [Debug an Adobe AIR m
 	"screensize": "1080x1776:1080x1701",
 	"screenDPI": 424,
 	"versionPlatform": "AND"
+
+### Nexus 6 (xxxhdpi)
+
+	"screensize": "1440x2560:1440x2392",
+	"screenDPI": 493,
+	"versionPlatform": "AND"
+
+### Nexus 6P (xxxhdpi)
+
+	"screensize": "1440x2560:1440x2392",
+	"screenDPI": 515,
+	"versionPlatform": "AND"
+
+### Nexus 7 (2012) (tvdpi)
+
+	"screensize": "800x1280:800x1183",
+	"screenDPI": 216,
+	"versionPlatform": "AND"
+
+### Nexus 7 (2013) (xhdpi)
+
+	"screensize": "1200x1920:1200x1824",
+	"screenDPI": 323,
+	"versionPlatform": "AND"
+
+### Nexus 9 (xhdpi)
+
+	"screensize": "1536x2048:1536x1952",
+	"screenDPI": 288,
+	"versionPlatform": "AND"
+
+### Nexus 10 (xhdpi)
+
+	"screensize": "1600x2560:1600x2464",
+	"screenDPI": 300,
+	"versionPlatform": "AND"
