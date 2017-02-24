@@ -57,31 +57,31 @@ For convenience, this page collects `launch.json` configuration settings for sim
 
 ## Android
 
-### Nexus One and Nexus S
+### Nexus One and Nexus S (hdpi)
 
 	"screensize": "NexusOne",
 	"screenDPI": 252,
 	"versionPlatform": "AND"
 
-### Galaxy Nexus
+### Galaxy Nexus (xhdpi)
 
 	"screensize": "720x1280:720x1232",
 	"screenDPI": 316,
 	"versionPlatform": "AND"
 
-### Nexus 4
+### Nexus 4 (xhdpi)
 
 	"screensize": "768x1280:768x1232",
 	"screenDPI": 318,
 	"versionPlatform": "AND"
 
-### Nexus 5
+### Nexus 5 (xxhdpi)
 
 	"screensize": "1080x1776:1080x1701",
 	"screenDPI": 445,
 	"versionPlatform": "AND"
 
-### Nexus 5X
+### Nexus 5X (xxhdpi)
 
 	"screensize": "1080x1776:1080x1701",
 	"screenDPI": 424,
