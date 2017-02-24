@@ -101,25 +101,25 @@ To learn how to use these settings in `launch.json`, visit [Debug an Adobe AIR m
 	"screenDPI": 515,
 	"versionPlatform": "AND"
 
-### Nexus 7 (2012) (tvdpi)
+### Nexus 7 tablet (2012) (tvdpi)
 
 	"screensize": "800x1280:800x1183",
 	"screenDPI": 216,
 	"versionPlatform": "AND"
 
-### Nexus 7 (2013) (xhdpi)
+### Nexus 7 tablet (2013) (xhdpi)
 
 	"screensize": "1200x1920:1200x1824",
 	"screenDPI": 323,
 	"versionPlatform": "AND"
 
-### Nexus 9 (xhdpi)
+### Nexus 9 tablet (xhdpi)
 
 	"screensize": "1536x2048:1536x1952",
 	"screenDPI": 288,
 	"versionPlatform": "AND"
 
-### Nexus 10 (xhdpi)
+### Nexus 10 tablet (xhdpi)
 
 	"screensize": "1600x2560:1600x2464",
 	"screenDPI": 300,
