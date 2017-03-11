@@ -13,6 +13,7 @@
 			"debug": true,
 			"output": "bin/Main.swf"
 		},
+		"application": "src/Main-app.xml",
 		"files":
 		[
 			"src/Main.as"
