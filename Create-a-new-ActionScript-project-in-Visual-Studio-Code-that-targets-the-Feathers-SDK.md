@@ -26,12 +26,26 @@
 		},
 		"files":
 		[
-			"src/Main.mxml"
+			"src/MyProject.mxml"
 		]
 	}
 	```
 
-	An Adobe AIR project that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`.
+	An Adobe AIR project that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`. Additionally, you should specify the path to your AIR application descriptor. Here's an example for an AIR desktop project:
+
+	``` json
+	{
+		"config": "air",
+		"compilerOptions": {
+			"debug": true
+		},
+		"application": "src/MyProject-app.xml",
+		"files":
+		[
+			"src/MyProject.mxml"
+		]
+	}
+	```
 
 1. Create directory named `src`.
 
