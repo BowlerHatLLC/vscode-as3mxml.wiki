@@ -10,7 +10,8 @@
 	{
 		"config": "air",
 		"compilerOptions": {
-			"debug": true
+			"debug": true,
+			"output": "bin/Main.swf"
 		},
 		"files":
 		[
