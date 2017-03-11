@@ -28,7 +28,8 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 	{
 		"config": "flex",
 		"compilerOptions": {
-			"debug": true
+			"debug": true,
+			"output": "bin/Main.swf"
 		},
 		"files":
 		[
