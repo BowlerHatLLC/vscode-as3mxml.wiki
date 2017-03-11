@@ -10,7 +10,8 @@
 	{
 		"config": "flex",
 		"compilerOptions": {
-			"debug": true
+			"debug": true,
+			"output": "bin/Main.swf"
 		},
 		"files":
 		[
