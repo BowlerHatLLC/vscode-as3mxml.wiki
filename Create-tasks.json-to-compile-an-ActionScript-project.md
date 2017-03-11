@@ -26,4 +26,4 @@
 
 	If transpiling to JavaScript, this path must point to an Apache FlexJS SDK. If building a SWF, other SDKs are supported. For instance, you may prefer to use the [Adobe AIR SDK & Compiler](http://www.adobe.com/go/air_sdk) or the [Feathers SDK](https://feathersui.com/sdk/).
 
-1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS). `asconfigc` will automatically load your project's [`asconfig.json`](asconfig.json) file to determine which compiler arguments to use.
+1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). `asconfigc` will automatically load your project's [`asconfig.json`](asconfig.json) file to determine which compiler arguments to use.
