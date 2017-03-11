@@ -73,9 +73,7 @@ Optional path to an Adobe AIR application descriptor file. The descriptor's `<co
 
 ``` json
 {
-	"files": [
-		"src/MyProject-app.xml"
-	]
+	"application": "src/MyProject-app.xml"
 }
 ```
 
