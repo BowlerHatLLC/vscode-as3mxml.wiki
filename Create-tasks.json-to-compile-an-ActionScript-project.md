@@ -1,4 +1,4 @@
-1. Install [`asconfigc`](/BowlerHatLLC/asconfigc) using Node Package Manager.
+1. Install [`asconfigc`](https://www.npmjs.com/package/asconfigc) using Node Package Manager.
 
 	`npm install -g asconfigc`
 
