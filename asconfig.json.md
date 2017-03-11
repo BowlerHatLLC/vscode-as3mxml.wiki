@@ -104,7 +104,7 @@ Additional options to send to the compiler, formatted as command line arguments.
 
 ### "copySourcePathAssets" (optional)
 
-May be used to copy any files in the source path that don't have `.as` or `.mxml` extensions to the output directory.
+Copies all files in the source path that don't have `.as` or `.mxml` extensions into the output directory.
 
 ``` json
 {
