@@ -15,7 +15,7 @@ The [`asconfigc`](https://github.com/BowlerHatLLC/asconfigc) utility is also cap
 	},
 	"files":
 	[
-		"src/Main.as"
+		"src/MyProject.as"
 	]
 }
 ```
@@ -62,7 +62,7 @@ The specified files will be compiled, including all of their dependencies. For a
 ``` json
 {
 	"files": [
-		"src/Main.as"
+		"src/MyProject.as"
 	]
 }
 ```
@@ -70,6 +70,14 @@ The specified files will be compiled, including all of their dependencies. For a
 ### "application" (optional)
 
 Optional path to an Adobe AIR application descriptor file. The descriptor's `<content>` element will be populated, and the file will be copied into the output directory.
+
+``` json
+{
+	"files": [
+		"src/MyProject-app.xml"
+	]
+}
+```
 
 ### "compilerOptions" (optional)
 
@@ -90,13 +98,19 @@ Specify command line options to instruct the Apache FlexJS compiler how to compi
 
 Additional options to send to the compiler, formatted as command line arguments. Useful for testing new options that are not yet supported by the `"compilerOptions"` field of `asconfig.json`.
 
+``` json
+{
+	"additionalOptions": "-cool-new-option=true -another-option+=path/to/something"
+}
+```
+
 ### "copySourcePathAssets" (optional)
 
 May be used to copy any files in the source path that don't have `.as` or `.mxml` extensions to the output directory.
 
 ``` json
 {
-	"additionalOptions": "-cool-new-option=true -another-option+=path/to/something"
+	"copySourcePathAssets": true
 }
 ```
 
