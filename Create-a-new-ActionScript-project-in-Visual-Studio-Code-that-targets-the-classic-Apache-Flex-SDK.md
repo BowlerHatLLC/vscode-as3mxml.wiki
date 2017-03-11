@@ -58,6 +58,8 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 	</s:Application>
 	```
 
+	Note: An Adobe AIR project should used `WindowedApplication` instead of `Application`.
+
 ## Next Steps
 
 * [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
