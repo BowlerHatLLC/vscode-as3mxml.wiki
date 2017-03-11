@@ -1,12 +1,12 @@
 ## Prerequisites
 
-The NextGen ActionScript extension has the following prerequisites:
+The NextGen ActionScript extension has the following minimum requirements:
 
 * Visual Studio Code 1.7
 * Java 8
 * Apache FlexJS 0.7
 
-The compiler in Apache FlexJS provides data to power Visual Studio Code's features like IntelliSense, find all references, goto definition, and more. While this particular SDK is required for the code editor to function, you are not required to compile your project with Apache FlexJS, and you can load frameworks from other ActionScript SDKs. See [Create `tasks.json` to compile an ActionScript project](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-tasks.json-to-compile-an-ActionScript-project) for complete details about how to compile a project with any SDK.
+The compiler in Apache FlexJS provides data to power Visual Studio Code's features like IntelliSense, find all references, goto definition, and more. While this particular SDK is required for the code editor to function, you are not required to compile your project with Apache FlexJS, and you can load frameworks from other ActionScript SDKs. See [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project) for complete details about how to compile a project with any SDK.
 
 ## Installation
 
