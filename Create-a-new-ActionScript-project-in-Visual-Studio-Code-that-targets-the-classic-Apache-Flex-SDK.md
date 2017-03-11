@@ -32,7 +32,7 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 		},
 		"files":
 		[
-			"src/MyProject.mxml"
+			"src/Main.mxml"
 		]
 	}
 	```
@@ -43,12 +43,13 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 	{
 		"config": "air",
 		"compilerOptions": {
-			"debug": true
+			"debug": true,
+			"output": "bin/Main.swf"
 		},
-		"application": "src/MyProject-app.xml",
+		"application": "src/Main-app.xml",
 		"files":
 		[
-			"src/MyProject.mxml"
+			"src/Main.mxml"
 		]
 	}
 	```
