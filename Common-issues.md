@@ -1,6 +1,6 @@
 ## NextGen ActionScript extension exited with error code 1
 
-This error may indicate that files are missing or damaged in the Apache FlexJS SDK. Reinstalling Apache FlexJS may help.
+This error may indicate that files are missing or damaged in the Apache FlexJS SDK. It may help to reinstall Apache FlexJS.
 
 ## Rename class or interface does not work
 
