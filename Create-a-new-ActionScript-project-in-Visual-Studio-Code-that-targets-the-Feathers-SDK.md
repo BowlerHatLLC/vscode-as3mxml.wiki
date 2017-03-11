@@ -26,7 +26,7 @@
 		},
 		"files":
 		[
-			"src/MyProject.mxml"
+			"src/Main.mxml"
 		]
 	}
 	```
@@ -39,10 +39,10 @@
 		"compilerOptions": {
 			"debug": true
 		},
-		"application": "src/MyProject-app.xml",
+		"application": "src/Main-app.xml",
 		"files":
 		[
-			"src/MyProject.mxml"
+			"src/Main.mxml"
 		]
 	}
 	```
