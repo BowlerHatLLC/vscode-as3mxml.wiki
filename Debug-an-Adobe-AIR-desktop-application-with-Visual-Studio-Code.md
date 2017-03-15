@@ -1,5 +1,3 @@
-## Instructions
-
 1. Create a new ActionScript project targeting [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR).
 
 1. In your project's [`asconfig.json`](asconfig.json), be sure to add the `debug` compiler option.
