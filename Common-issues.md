@@ -8,7 +8,7 @@ Currently, while Visual Studio Code can rename a symbol, the extension API does 
 
 ## Debugger will not stop at breakpoints on startup
 
-If you're launching your app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
+If you're launching your Apache FlexJS app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
 
 As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML file:
 
