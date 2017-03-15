@@ -7,7 +7,7 @@ Use the following compatibility table to determine which version of the [Adobe F
 |                  | Chrome             | Flash Player content debugger for Opera and Chromium based applications – PPAPI | Follow Adobe's instructions at [Enable Flash Player Content Debugger in Google Chrome](https://helpx.adobe.com/flash-player/kb/enable-flash-player-content-debugger-in-google-chrome.html) |
 | macOS            | Safari             | Flash player content debugger for Firefox, Safari - NPAPI | |
 |                  | Firefox            | Flash player content debugger for Firefox, Safari - NPAPI | |
-|                  | Chrome             | Flash Player content debugger for Opera and Chromium based applications – PPAPI | Follow Adobe's instructions to [Enable Flash Player Content Debugger in Google Chrome](https://helpx.adobe.com/flash-player/kb/enable-flash-player-content-debugger-in-google-chrome.html) |
+|                  | Chrome             | Flash Player content debugger for Opera and Chromium based applications – PPAPI | Follow Adobe's instructions at [Enable Flash Player Content Debugger in Google Chrome](https://helpx.adobe.com/flash-player/kb/enable-flash-player-content-debugger-in-google-chrome.html) |
 | Linux            | Firefox (x86)      | Flash Player Plugin content debugger (32-bit) - NPAPI | |
 |                  | Firefox (x64)      | Flash Player Plugin content debugger (64-bit) - NPAPI | |
 |                  | Chrome             | Flash Player Plugin content debugger (64-bit) - PPAPI | [This page](https://helpx.adobe.com/flash-player/kb/enable-flash-player-content-debugger-in-google-chrome.html) does not include instructions for Linux, but it may be helpful. |
