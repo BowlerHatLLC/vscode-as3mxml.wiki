@@ -1,9 +1,3 @@
------
-
-Debugging SWF files in the standalone Adobe Flash Player will be supported in the upcoming version 0.4.0 of the NextGen ActionScript extension. This version is still in development, and it has not yet been released yet.
-
------
-
 ## Prerequisites
 
 Before debugging a SWF file, you will need to download a special version of the Adobe Flash Player that supports debugging. Visit the [Adobe Flash Player Debug Downloads](http://www.adobe.com/support/flashplayer/debug_downloads.html) page to download the **Flash Player projector content debugger** for your operating system.
