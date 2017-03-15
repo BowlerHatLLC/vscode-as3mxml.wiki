@@ -1,9 +1,3 @@
------
-
-Debugging Adobe AIR desktop applications will be supported in the upcoming version 0.4.0 of the NextGen ActionScript extension. This version is still in development, and it has not yet been released yet.
-
------
-
 ## Instructions
 
 1. Create a new ActionScript project targeting [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR).
