@@ -61,6 +61,8 @@
 	</application>
 	```
 
+	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
+
 ## Next Steps
 
 * [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
