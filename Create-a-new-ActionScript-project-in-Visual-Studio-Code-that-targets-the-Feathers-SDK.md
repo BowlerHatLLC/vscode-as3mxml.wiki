@@ -73,6 +73,7 @@
 		<initialWindow>
 			<content>[Content will be replaced by asconfigc]</content> 
 			<visible>true</visible>
+			<renderMode>direct</renderMode>
 		</initialWindow>
 	</application>
 	```
