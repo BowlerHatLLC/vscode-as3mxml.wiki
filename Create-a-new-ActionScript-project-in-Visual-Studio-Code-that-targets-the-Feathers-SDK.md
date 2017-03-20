@@ -32,7 +32,7 @@
 	}
 	```
 
-	An Adobe AIR project that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`. Additionally, you should specify the path to your AIR application descriptor. Here's an example for an AIR desktop project:
+	An Adobe AIR project that targets desktop should set `config` to `"air"` instead, and a mobile project should set `config` to `"airmobile"`. Additionally, you should specify the path to your AIR application descriptor (which we'll create in a moment). Here's an example for an AIR desktop project:
 
 	``` json
 	{
