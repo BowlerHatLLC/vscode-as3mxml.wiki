@@ -28,7 +28,7 @@
 	package
 	{
 		import flash.display.Sprite;
-		import flash.display.TextField;
+		import flash.text.TextField;
 
 		public class Main extends Sprite
 		{
@@ -36,7 +36,7 @@
 			{
 				var tf:TextField = new TextField();
 				tf.text = "Hello World";
-				addChild( tf );
+				addChild(tf);
 			}
 		}
 	}
