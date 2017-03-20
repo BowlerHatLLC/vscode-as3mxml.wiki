@@ -61,7 +61,7 @@
 	</f:Application>
 	```
 
-1. If you are building an AIR application, then create an [AIR application descriptor]((http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html)) file named `Main-app.xml` inside `src`. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
+1. If you are building an AIR application, then create an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html) file named `Main-app.xml` inside `src`. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
 
 	``` xml
 	<?xml version="1.0" encoding="utf-8" ?> 
