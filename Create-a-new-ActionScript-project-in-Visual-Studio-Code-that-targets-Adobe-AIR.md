@@ -45,7 +45,23 @@
 	}
 	```
 
-1. Inside `src`, create a file named `Main-app.xml`, and populate with appropriate content for an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html).
+1. Inside `src`, create an [AIR application descriptor]((http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html)) file named `Main-app.xml`. AIR application descriptors support a wide variety of options, but you may use the following simple content as a starting point:
+
+	``` xml
+	<?xml version="1.0" encoding="utf-8" ?> 
+	<application xmlns="http://ns.adobe.com/air/application/24.0"> 
+		<id>com.example.Main</id> 
+		<versionNumber>0.0.0</versionNumber> 
+		<filename>Main</filename> 
+		<name>Main</name> 
+		<initialWindow>
+			<content>[Content will be replaced by asconfigc]</content> 
+			<visible>true</visible>
+		</initialWindow>
+	</application>
+	```
+
+	See [Adobe Help: AIR application descriptor elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html) for more information about this file.
 
 ## Next Steps
 
