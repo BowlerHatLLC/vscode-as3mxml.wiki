@@ -55,7 +55,7 @@
 		<filename>Main</filename> 
 		<name>Main</name> 
 		<initialWindow>
-			<content>[Content will be replaced by asconfigc]</content> 
+			<content>[Path to content will be replaced by asconfigc]</content> 
 			<visible>true</visible>
 		</initialWindow>
 	</application>
