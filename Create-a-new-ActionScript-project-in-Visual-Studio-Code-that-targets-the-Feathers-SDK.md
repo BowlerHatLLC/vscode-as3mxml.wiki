@@ -61,6 +61,24 @@
 	</f:Application>
 	```
 
+1. If you are building an AIR application, then create an [AIR application descriptor]((http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html)) file named `Main-app.xml` inside `src`. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
+
+	``` xml
+	<?xml version="1.0" encoding="utf-8" ?> 
+	<application xmlns="http://ns.adobe.com/air/application/24.0"> 
+		<id>com.example.Main</id> 
+		<versionNumber>0.0.0</versionNumber> 
+		<filename>Main</filename> 
+		<name>Main</name> 
+		<initialWindow>
+			<content>[Content will be replaced by asconfigc]</content> 
+			<visible>true</visible>
+		</initialWindow>
+	</application>
+	```
+
+	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
+
 ## Next Steps
 
 * [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
