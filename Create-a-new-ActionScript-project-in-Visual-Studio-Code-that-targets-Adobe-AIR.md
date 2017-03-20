@@ -45,6 +45,8 @@
 	}
 	```
 
+1. Inside `src`, create a file named `Main-app.xml`, and populate with appropriate content for an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html).
+
 ## Next Steps
 
 * [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
