@@ -64,3 +64,7 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 ``` json
 "preLaunchTask": "/path/to/asconfigc"
 ```
+
+## Further Reading
+
+* [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
