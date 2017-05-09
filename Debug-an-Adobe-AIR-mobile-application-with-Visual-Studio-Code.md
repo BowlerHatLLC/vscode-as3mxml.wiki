@@ -85,3 +85,4 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 ## Further Reading
 
 * [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
+* [Adobe: AIR Debug Launcher (ADL)](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
