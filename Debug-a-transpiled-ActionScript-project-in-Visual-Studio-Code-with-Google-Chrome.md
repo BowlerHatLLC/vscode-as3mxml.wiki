@@ -61,8 +61,6 @@
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
-	**Warning:** If Chrome is already running, be sure to exit completely before you start debugging. Visual Studio Code must start Chrome with special command line options that enable Chrome and the debugger to communicate.
-
 ## Build automatically before debugging
 
 Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure `launch.json` to build your project automatically before starting the debugger. If you set the `"preLaunchTask"` field in `launch.json` to the same value as the `"command"` field from `tasks.json`, it will automatically run that task before debugging.
@@ -78,9 +76,3 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 ``` json
 "preLaunchTask": "/path/to/asconfigc"
 ```
-
-## Common issues
-
-### Error: Cannot connect to runtime process, timeout after 10000 ms
-
-The Chrome debugging extension needs to launch Chrome with a special command line option. If Chrome is already open, you may get this error. You must quit Chrome before you start debugging. If Chrome is your primary web browser, consider debugging with [Firefox](./Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox) instead.
