@@ -100,3 +100,7 @@ On Linux, set `runtimeExecutable` to the absolute path of the executable file:
 ``` json
 "runtimeExecutable": "/home/Downloads/flashplayerdebugger"
 ```
+
+## Further Reading
+
+* [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
