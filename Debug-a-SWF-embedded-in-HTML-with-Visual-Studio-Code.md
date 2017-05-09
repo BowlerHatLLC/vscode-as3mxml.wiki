@@ -104,3 +104,8 @@ On Linux, set `runtimeExecutable` to the absolute path of the browser's executab
 ``` json
 "runtimeExecutable": "/usr/bin/firefox"
 ```
+
+## Further Reading
+
+* [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
+* [Adobe Flash Player content debugger compatibility table](Adobe-Flash-Player-content-debugger-compatibility-table)
