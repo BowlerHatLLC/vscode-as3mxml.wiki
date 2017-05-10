@@ -20,6 +20,8 @@ The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility is also capab
 }
 ```
 
+Typically, it's best to omit the `debug` compiler option in `asconfig.json`. Instead, pass the `--debug=true` option to [`asconfigc`](https://www.npmjs.com/package/asconfigc).
+
 ## Properties
 
 ### "config" (required)
