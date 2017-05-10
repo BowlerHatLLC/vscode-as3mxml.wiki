@@ -77,6 +77,8 @@ Optional path to an Adobe AIR application descriptor file. The descriptor's `<co
 }
 ```
 
+**Warning:** If the output directory overlaps with the source path, the application descriptor will not be copied.
+
 ### "compilerOptions" (optional)
 
 Specify command line options to instruct the Apache FlexJS compiler how to compile the project.
@@ -111,6 +113,8 @@ Copies all files in the source path that don't have `.as` or `.mxml` extensions 
 	"copySourcePathAssets": true
 }
 ```
+
+**Warning:** If the output directory overlaps with the source path, no files will be copied.
 
 ## Compiler Options
 
