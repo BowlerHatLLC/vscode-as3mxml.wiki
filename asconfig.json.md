@@ -24,7 +24,7 @@ The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility is also capab
 
 ### "config" (required)
 
-The default configuration file to use from the SDK. Most SDKs support `"flex"`, `"air"`, and `"airmobile"`. Apache FlexJS additionally supports `"js"` and `"node"`.
+The default configuration file to use from the SDK.
 
 ``` json
 {
@@ -34,11 +34,11 @@ The default configuration file to use from the SDK. Most SDKs support `"flex"`, 
 
 The following values for `"config"` are supported:
 
-* `"js"`
-* `"node"`
 * `"flex"`
 * `"air"`
 * `"airmobile"`
+* `"js"` (Apache FlexJS only)
+* `"node"` (Apache FlexJS only)
 
 ### "type" (optional)
 
