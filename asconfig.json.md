@@ -128,7 +128,7 @@ The generated output of the build will contain extra debug data.
 
 ### "define"
 
-Defines a global constant at compile time.
+Defines a global constant at compile time. May be a boolean, number, string, or expression.
 
 ``` json
 "define": [
@@ -142,6 +142,8 @@ Defines a global constant at compile time.
 	}
 ]
 ```
+
+For details, see [Flex: Using conditional compilation](http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7abd.html)
 
 ### "dump-config"
 
