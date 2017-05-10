@@ -24,7 +24,7 @@ The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility is also capab
 
 ### "config" (required)
 
-The default configuration file to use from the SDK.
+The default configuration file to use from the SDK. Most SDKs support `"flex"`, `"air"`, and `"airmobile"`. Apache FlexJS additionally supports `"js"` and `"node"`.
 
 ``` json
 {
@@ -298,6 +298,22 @@ Emits source maps in the debug build for each ActionScript file. The default val
 ``` json
 "compilerOptions": {
 	"source-map": true
+}
+```
+
+### "targets"
+
+~~~
+**Warning**: The `targets` compiler option requires version 0.4.3 of the ActionScript and MXML extension.
+~~~
+
+Specifies which targets to build. Valid options include `"JSFlex"`, `"JS"` `"JSNode"`, and `"SWF"`.
+
+``` json
+"compilerOptions": {
+	"targets": [
+		"JSFlex"
+	]
 }
 ```
 
