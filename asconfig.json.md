@@ -295,6 +295,22 @@ Specifies classes or directories to add to the SWC file. When specifying classes
 
 The following options apply only when transpiling ActionScript to JavaScript.
 
+### "js-output-type"
+
+-----
+
+**Warning**: The `js-output-type` compiler option is replaced by `targets` in Apache FlexJS 0.8. Use `js-output-type` with Apache FlexJS 0.7 only.
+
+-----
+
+Specifies which targets to build. Valid options include `"JSFlex"`, `"JS"` `"JSNode"`, and `"SWF"`.
+
+``` json
+"compilerOptions": {
+	"js-output-type": "flexjs"
+}
+```
+
 ### "source-map"
 
 Emits source maps in the debug build for each ActionScript file. The default value is `false`.
