@@ -81,7 +81,7 @@ Optional path to an Adobe AIR application descriptor file. The descriptor's `<co
 
 ### "compilerOptions" (optional)
 
-Specify command line options to instruct the Apache FlexJS compiler how to compile the project.
+Specify command line options to instruct the compiler how to build the project.
 
 ``` json
 {
