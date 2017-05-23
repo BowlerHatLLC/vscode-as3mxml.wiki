@@ -34,3 +34,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 * [Common issues](Common-issues)
 * [Extension settings](Extension-settings)
 * [Contribute to the extension](Contribute-to-the-extension)
+
+## External Resources
+
+* [Video: Apache FlexJS Web Application Development with Visual Studio Code by Josh Tynjala at ApacheCon Miami 2017](https://www.youtube.com/watch?v=cpZ5XT_cLPI&list=PL4EsaSA9xpnnraJX7NzpX6eh_P95RO8Pj&index=2)
