@@ -10,7 +10,7 @@
 	{
 		"config": "js",
 		"compilerOptions": {
-			"debug": true
+			"html-template": "template.html"
 		},
 		"files":
 		[
@@ -38,21 +38,18 @@
 	}
 	```
 
-1. Inside the project's root directory, create a file named `debug.html`, and add the following code:
+1. Inside the project's root directory, create a file named `template.html`, and add the following code:
 
 	``` html
 	<!doctype html>
 	<html>
 	<head>
-		<meta charset="utf-8"/>
-		<title>Debug</title>
-		<script src="bin/js-debug/library/closure/goog/base.js"></script>
-		<script src="bin/js-debug/Main-dependencies.js"></script>
+	<meta charset="utf-8"/>
+	<title>FlexJS Project</title>
+	${head}
 	</head>
 	<body>
-	<script>
-		new Main();
-	</script>
+	${body}
 	</body>
 	</html>
 	```
