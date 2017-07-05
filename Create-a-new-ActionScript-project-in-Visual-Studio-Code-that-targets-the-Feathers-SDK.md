@@ -20,9 +20,7 @@
 
 	``` json
 	{
-		"config": "flex",
 		"compilerOptions": {
-			"debug": true,
 			"output": "bin/Main.swf"
 		},
 		"files":
@@ -38,7 +36,6 @@
 	{
 		"config": "air",
 		"compilerOptions": {
-			"debug": true,
 			"output": "bin/Main.swf"
 		},
 		"application": "src/Main-app.xml",
