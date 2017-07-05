@@ -8,9 +8,7 @@
 
 	``` json
 	{
-		"config": "flex",
 		"compilerOptions": {
-			"debug": true,
 			"output": "bin/Main.swf"
 		},
 		"files":
@@ -19,6 +17,8 @@
 		]
 	}
 	```
+
+	Note: If you are compiling your SWF with Apache FlexJS, you should specify the [`targets` compiler option](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#targets). Compiling with other SDKs does not require `targets` to be specified.
 
 1. Create directory named `src`.
 
