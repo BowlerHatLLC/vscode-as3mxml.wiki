@@ -16,6 +16,7 @@
 		"command": "asconfigc",
 		"isShellCommand": true,
 		"args": [
+			--debug=true
 			//"--flexHome=path/to/sdk"
 		],
 		"showOutput": "always"
