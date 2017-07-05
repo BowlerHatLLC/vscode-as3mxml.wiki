@@ -2,7 +2,7 @@
 
 The NextGen ActionScript extension has the following minimum requirements:
 
-* [Visual Studio Code 1.10](https://code.visualstudio.com)
+* [Visual Studio Code 1.11](https://code.visualstudio.com)
 * [Java 8](https://java.com/)
 * [Apache FlexJS 0.7](https://cwiki.apache.org/confluence/display/FLEX/Getting+Started+With+FlexJS)
 
