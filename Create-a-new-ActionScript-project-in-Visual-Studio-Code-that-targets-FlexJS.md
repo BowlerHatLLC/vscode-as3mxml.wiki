@@ -8,7 +8,6 @@
 
 	``` json
 	{
-		"config": "flex",
 		"compilerOptions": {
 			"targets": [
 				"JSFlex"
