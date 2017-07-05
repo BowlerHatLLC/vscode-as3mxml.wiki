@@ -6,17 +6,7 @@ Before debugging a SWF file, you will need to download a special version of the 
 
 1. Create a new ActionScript project targeting [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player).
 
-1. In your project's [`asconfig.json`](asconfig.json), be sure to add the `debug` compiler option.
-
-	``` json
-	"compilerOptions": {
-		"debug": true,
-	}
-	```
-
-	This will tell the compiler to create a SWF file that is compatible with the debugger.
-
-1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
+1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project). Be sure to double-check that the `--debug=true` option is passed to `asconfigc` so that the SWF file is compatible with the debugger.
 
 1. In Visual Studio Code, open the command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
