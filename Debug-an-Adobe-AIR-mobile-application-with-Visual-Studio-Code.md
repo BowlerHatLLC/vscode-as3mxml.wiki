@@ -1,6 +1,6 @@
 1. Create a new ActionScript project targeting [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR).
 
-1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project). Be sure to double-check that the `"--debug=true"` option is passed to `asconfigc`.
+1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project). Be sure to double-check that the `--debug=true` option is passed to `asconfigc`.
 
 1. In Visual Studio Code, open the command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
