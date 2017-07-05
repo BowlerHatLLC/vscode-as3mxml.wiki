@@ -10,7 +10,6 @@
 	{
 		"config": "air",
 		"compilerOptions": {
-			"debug": true,
 			"output": "bin/Main.swf"
 		},
 		"application": "src/Main-app.xml",
@@ -22,6 +21,8 @@
 	```
 
 	A mobile AIR project targeting iOS or Android should set `config` to `"airmobile"` instead. The `"air"` value is for a desktop AIR project that targets Windows or Mac.
+
+	Note: If you are compiling your SWF with Apache FlexJS, you should specify the [`targets` compiler option](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#targets). Compiling with other SDKs does not require `targets` to be specified.
 
 1. Create directory named `src`.
 
