@@ -10,7 +10,6 @@
 	{
 		"config": "node",
 		"compilerOptions": {
-			"debug": true
 		},
 		"files":
 		[
