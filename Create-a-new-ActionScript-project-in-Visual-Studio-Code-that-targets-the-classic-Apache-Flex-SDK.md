@@ -28,7 +28,6 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 	{
 		"config": "flex",
 		"compilerOptions": {
-			"debug": true,
 			"output": "bin/Main.swf"
 		},
 		"files":
@@ -44,7 +43,6 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 	{
 		"config": "air",
 		"compilerOptions": {
-			"debug": true,
 			"output": "bin/Main.swf"
 		},
 		"application": "src/Main-app.xml",
