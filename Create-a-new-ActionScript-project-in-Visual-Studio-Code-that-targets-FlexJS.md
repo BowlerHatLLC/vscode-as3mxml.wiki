@@ -10,8 +10,9 @@
 	{
 		"config": "flex",
 		"compilerOptions": {
-			"debug": true,
-			"js-output-type": "flexjs"
+			"targets": [
+				"JSFlex"
+			]
 		},
 		"files":
 		[
@@ -27,15 +28,12 @@
 	``` mxml
 	<?xml version="1.0" encoding="utf-8"?>
 	<js:Application xmlns:fx="http://ns.adobe.com/mxml/2009"
-		xmlns:js="library://ns.apache.org/flexjs/basic">
+		xmlns:js="library://ns.apache.org/flexjs/express">
 		<js:initialView>
 			<js:View>
 				<js:Label text="Hello World" x="100" y="100"/>
 			</js:View>
 		</js:initialView>
-		<js:valuesImpl>
-			<js:SimpleCSSValuesImpl />
-		</js:valuesImpl>
 	</js:Application>
 	```
 
