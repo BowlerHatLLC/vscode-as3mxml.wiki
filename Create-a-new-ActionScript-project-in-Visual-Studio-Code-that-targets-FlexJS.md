@@ -13,8 +13,7 @@
 				"JSFlex"
 			]
 		},
-		"files":
-		[
+		"files": [
 			"src/Main.mxml"
 		]
 	}
