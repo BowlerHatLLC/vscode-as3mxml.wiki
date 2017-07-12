@@ -22,7 +22,7 @@ The path to an Apache FlexJS SDK. The ActionScript extension uses this SDK to po
 }
 ```
 
-Note: Projects are not required to compile using the Apache FlexJS SDK specified by the `nextgenas.flexjssdk` setting. To learn how to compile your project, see [Create tasks.json to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project).
+Note: Projects are not required to compile using the Apache FlexJS SDK specified by the `nextgenas.sdk.editor` setting. Other SDKs may be used to compile instead, if needed. To learn how to compile your project, see [Create tasks.json to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project).
 
 ### nextgenas.java
 
