@@ -1,6 +1,6 @@
 To configure the NextGen ActionScript extension for Visual Studio Code, open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**.
 
-> Alternatively, you may manually create a file named `settings.json` inside your project's `.vscode/` directory.
+> Alternatively, you may manually create a file named `settings.json` inside your workspace's `.vscode/` directory (you'll need to create this directory, if it doesn't exist yet).
 
 ## Settings
 
