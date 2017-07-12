@@ -2,6 +2,7 @@
 
 * [Installation](Install-the-NextGen-ActionScript-extension)
 * [Common issues](Common-issues)
+* [Settings](Extension-settings)
 
 ## Project Types
 
