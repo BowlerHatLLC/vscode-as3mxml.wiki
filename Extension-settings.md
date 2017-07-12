@@ -38,7 +38,7 @@ On macOS or Linux, you might specify a path like this:
 }
 ```
 
-On Windows, you should specify the path to `java.exe`:
+On Windows, you should specify the path to `java.exe` (the exact path may be different on your system):
 
 ``` json
 {
