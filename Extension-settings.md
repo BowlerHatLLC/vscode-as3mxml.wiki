@@ -26,7 +26,9 @@ Note: Projects are not required to compile using the Apache FlexJS SDK specified
 
 ### nextgenas.java
 
-By default, the extension attempts to locate the `java` executable using the `JAVA_HOME` and `PATH` environment variables. However, you may optionally specify the path to a specific `java` executable, if necessary.
+If the extension cannot find Java automatically, this setting may be used to specify the exact path to the `java` executable that the extension should use (Note: it must be an executable, and not directory).
+
+On macOS or Linux, you might specify a path like this:
 
 ``` json
 {
@@ -34,4 +36,10 @@ By default, the extension attempts to locate the `java` executable using the `JA
 }
 ```
 
-This setting must point to an executable, and it cannot be a directory.
+On Windows, you should specify the path to `java.exe`:
+
+``` json
+{
+	"nextgenas.java": "c:\\Program Files\\Java\\jre1.8.0_131\\bin\\java.exe"
+}
+```
