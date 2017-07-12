@@ -33,3 +33,5 @@ By default, the extension attempts to locate the `java` executable using the `JA
 	"nextgenas.java": "/usr/bin/java"
 }
 ```
+
+This setting must point to an executable, and it cannot be a directory.
