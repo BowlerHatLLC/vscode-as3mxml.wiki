@@ -1,4 +1,4 @@
-1. Install [`asconfigc`](https://www.npmjs.com/package/asconfigc) using Node Package Manager.
+1. Install the [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility using Node Package Manager.
 
 	`npm install -g asconfigc`
 
