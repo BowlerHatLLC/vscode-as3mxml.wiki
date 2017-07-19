@@ -1,6 +1,8 @@
+To build a project in Visual Studio Code, you will need to [configure your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) and to create an [`asconfig.json`](asconfig.json) file.
+
 ## Prerequisites
 
-To build your project, you will need to install the [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/).
+Install the [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/).
 
 ``` bash
 npm install -g asconfigc
