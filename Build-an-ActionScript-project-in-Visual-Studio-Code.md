@@ -23,11 +23,11 @@ Select one of the following two task, depending on the type of output that you n
 
 The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using `asconfigc`.
 
-In the following section, we'll learn how to make one of these options the default build task.
+In the following section, you'll learn how to make one of these options into the default build task so that you don't need to select one every time.
 
 ## Set the default build task
 
-We're going to choose one of the tasks to run automatically with the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Go to the **Tasks** menu and select **Configure Default Build Task**.
 
@@ -59,7 +59,7 @@ We're going to choose one of the tasks to run automatically with the <kbd>Ctrl</
 	"identifier": "build-debug",
 	```
 
-	We can use this identifier later, when we tell Visual Studio Code to build the project before launching the debugger.
+	You can use this identifier later to tell Visual Studio Code to build the project before launching the debugger.
 
 1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). You will no longer be prompted to choose between a debug and release build.
 
