@@ -13,6 +13,8 @@ Run Visual Studio Code, and follow these steps to install the NextGen ActionScri
 1. Search for *NextGen ActionScript*.
 1. Click the **Install** button.
 
+You will be asked to restart Visual Studio Code, and then you're ready to create your first project.
+
 ## Configure the location of your ActionScript and MXML SDK
 
 ![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar.png)
