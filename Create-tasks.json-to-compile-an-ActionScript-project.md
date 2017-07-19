@@ -14,7 +14,7 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-Select one of the following two options, depending on the type of build that you need:
+Select one of the following two options, depending on the type of output that you need:
 
 * ActionScript: debug build using asconfig.json
 * ActionScript: release build using asconfig.json
