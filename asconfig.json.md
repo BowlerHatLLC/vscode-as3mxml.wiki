@@ -1,6 +1,6 @@
-Add a file named `asconfig.json` to the root of your project to enable the [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/). This file is used to configure the project and to specify compiler arguments.
+Add a file named `asconfig.json` to the root of your project to enable the [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/). This file configures the project for code intelligence in the editor, and it stores the compiler options used to [build the project](Build-an-ActionScript-project-in-Visual-Studio-Code).
 
-The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility is also capable of parsing `asconfig.json` to compile the same project from the command line.
+> The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility is also capable of parsing `asconfig.json` to compile the same project from the command line.
 
 ## Examples
 
