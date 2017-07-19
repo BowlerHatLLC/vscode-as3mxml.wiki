@@ -3,7 +3,6 @@
 * [Installation](Install-the-NextGen-ActionScript-extension)
 * [Choose an SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 * [Common issues](Common-issues)
-* [Settings](Extension-settings)
 
 ## Project Types
 
@@ -18,7 +17,6 @@
 ## Compile
 
 * [Compile a project](Create-tasks.json-to-compile-an-ActionScript-project)
-* [asconfig.json](asconfig.json)
 
 ## Debugging
 
@@ -29,3 +27,8 @@
 * [SWF: AIR Mobile](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
 * [SWF: Standalone Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
 * [SWF: Embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
+
+## Reference
+
+* [Settings](Extension-settings)
+* [asconfig.json](asconfig.json)
