@@ -30,5 +30,5 @@
 
 ## Reference
 
-* [Settings](Extension-settings)
 * [asconfig.json](asconfig.json)
+* [Available settings](Extension-settings)
