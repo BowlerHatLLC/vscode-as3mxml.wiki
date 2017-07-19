@@ -59,7 +59,7 @@ We're going to choose one of the tasks to run automatically with the <kbd>Ctrl</
 	"identifier": "build-debug",
 	```
 
-We'll use this identifier later, when we debug the project.
+	We'll use this identifier later, when we debug the project.
 
 1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). You will no longer be prompted to choose between a debug and release build.
 
