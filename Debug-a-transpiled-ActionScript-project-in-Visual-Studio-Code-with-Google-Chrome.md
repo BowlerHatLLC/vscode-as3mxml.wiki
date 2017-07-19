@@ -45,7 +45,7 @@
 			"version": "0.2.0",
 			"configurations": [
 				{
-					"name": "Launch Chrome against debug.html, with sourcemaps",
+					"name": "Launch Chrome, debug build with sourcemaps",
 					"type": "chrome",
 					"request": "launch",
 					"file": "${workspaceRoot}/bin/js-debug/index.html",
