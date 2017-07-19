@@ -38,7 +38,7 @@ Here's another `asconfig.json` file that might be used for a pure ActionScript p
 
 ## Properties
 
-### "config" (optional)
+### "config"
 
 The default configuration file to use from the SDK.
 
@@ -56,7 +56,7 @@ The following values for `"config"` are supported:
 * `"js"` (Apache FlexJS only)
 * `"node"` (Apache FlexJS only)
 
-### "type" (optional)
+### "type"
 
 The type of project being built. Defaults to `"app"`.
 
@@ -71,9 +71,9 @@ The following values for `"type"` are supported:
 * `"app"` - an application
 * `"lib"` - a library
 
-### "files" (optional)
+### "files"
 
-The specified files will be compiled, including all of their dependencies. For an application, this field will typically contain the main class only.
+The specified files will be compiled into the output, including all of their dependencies. For a project of type "`app`", this field must contain the main class as the final item.
 
 ``` json
 {
@@ -83,7 +83,7 @@ The specified files will be compiled, including all of their dependencies. For a
 }
 ```
 
-### "application" (optional)
+### "application"
 
 Optional path to an Adobe AIR application descriptor file. The descriptor's `<content>` element will be populated, and the file will be copied into the output directory.
 
@@ -95,7 +95,7 @@ Optional path to an Adobe AIR application descriptor file. The descriptor's `<co
 
 **Warning:** If the output directory overlaps with the source path, the application descriptor will not be copied.
 
-### "compilerOptions" (optional)
+### "compilerOptions"
 
 Specify command line options to instruct the compiler how to build the project.
 
@@ -110,9 +110,9 @@ Specify command line options to instruct the compiler how to build the project.
 }
 ```
 
-### "additionalOptions" (optional)
+### "additionalOptions"
 
-Additional options to send to the compiler, formatted as command line arguments. Useful for testing new options that are not yet supported by the `"compilerOptions"` field of `asconfig.json`.
+Additional options to send to the compiler, formatted as command line arguments. Useful for testing new compiler options that are not yet supported by the `"compilerOptions"` field of `asconfig.json`.
 
 ``` json
 {
@@ -120,7 +120,7 @@ Additional options to send to the compiler, formatted as command line arguments.
 }
 ```
 
-### "copySourcePathAssets" (optional)
+### "copySourcePathAssets"
 
 Copies all files in the source path that don't have `.as` or `.mxml` extensions into the output directory.
 
