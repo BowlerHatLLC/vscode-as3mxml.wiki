@@ -2,7 +2,7 @@ The [ActionScript and MXML extension for Visual Studio Code](https://nextgenacti
 
 ## The workspace's current SDK
 
-displays your workspace's currently selected SDK on the right side of the status bar at the bottom of the window.
+Your workspace's currently selected SDK is displayed on the right side of the status bar at the bottom of the window.
 
 ![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar.png)
 
