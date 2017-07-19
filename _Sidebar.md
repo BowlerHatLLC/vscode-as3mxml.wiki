@@ -31,4 +31,4 @@
 ## Reference
 
 * [asconfig.json](asconfig.json)
-* [Available settings](Extension-settings)
+* [List of settings](Extension-settings)
