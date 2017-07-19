@@ -1,8 +1,10 @@
-1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+1. [Install the ActionScript and MXML extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
+
+1. [Set your workspace's SDK to Apache FlexJS](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
