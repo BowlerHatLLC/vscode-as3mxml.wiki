@@ -1,7 +1,5 @@
 1. Create a new ActionScript project targeting [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR).
 
-1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project). Be sure to double-check that the `--debug=true` option is passed to `asconfigc` so that the SWF file can connect to the debugger.
-
 1. In Visual Studio Code, open the command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
 1. Type `launch` and select **Debug: Open launch.json**.
@@ -52,7 +50,7 @@
 
 	Setting the `profile` option to `"mobileDevice"` is required for all mobile projects. The other three options, `screensize`, `screenDPI` and `versionPlatform`, may be customized to simulate a variety of mobile devices. See [launch.json configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR) for some sample configuration options to use.
 
-1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+1. [Run the build task](Create-tasks.json-to-compile-an-ActionScript-project) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
