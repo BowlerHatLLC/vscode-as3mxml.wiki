@@ -31,6 +31,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 
 * [asconfig.json](asconfig.json)
 * [List of extension settings](Extension-settings)
+* [List of extension commands](Commands-defined-by-the-ActionScript-extension-in-Visual-Studio-Code)
 * [Contribute to the extension](Contribute-to-the-extension)
 
 ## External Resources
