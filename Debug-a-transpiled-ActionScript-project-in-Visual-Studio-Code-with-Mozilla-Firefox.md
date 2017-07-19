@@ -44,7 +44,7 @@
 			"version": "0.2.0",
 			"configurations": [
 				{
-					"name": "Launch Firefox against debug.html, with sourcemaps",
+					"name": "Launch Firefox, debug build with sourcemaps",
 					"type": "firefox",
 					"request": "launch",
 					"file": "${workspaceRoot}/bin/js-debug/index.html"
