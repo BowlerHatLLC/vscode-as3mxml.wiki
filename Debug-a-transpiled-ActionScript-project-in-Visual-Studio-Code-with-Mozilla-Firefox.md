@@ -47,13 +47,11 @@
 					"name": "Launch Firefox against debug.html, with sourcemaps",
 					"type": "firefox",
 					"request": "launch",
-					"file": "${workspaceRoot}/debug.html"
+					"file": "${workspaceRoot}/bin/js-debug/index.html"
 				}
 			]
 		}
 		```
-
-		If you are using the `html-template` compiler option with a nightly build of Apache FlexJS 0.8, you can set the `file` field to `${workspaceRoot}/bin/js-debug/index.html`.
 
 1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
