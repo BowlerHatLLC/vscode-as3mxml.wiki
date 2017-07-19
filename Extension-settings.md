@@ -18,7 +18,7 @@ This setting may also be customized by clicking the name of the currently select
 
 ### nextgenas.sdk.searchPaths
 
-Specifies a folder path containing one or more SDKs to add as custom options in the SDK picker.
+Specifies a folder path containing one or more SDKs to add as custom options in [the SDK picker](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code).
 
 ``` json
 {
