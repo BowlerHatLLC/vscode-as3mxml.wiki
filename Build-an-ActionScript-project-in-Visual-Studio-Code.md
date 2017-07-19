@@ -16,12 +16,54 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-Select one of the following two options, depending on the type of output that you need:
+Select one of the following two task, depending on the type of output that you need:
 
-* ActionScript: debug build using asconfig.json
-* ActionScript: release build using asconfig.json
+* *ActionScript: debug build using asconfig.json*
+* *ActionScript: release build using asconfig.json*
 
 The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using `asconfigc`.
+
+In the following section, we'll learn how to make one of these options the default build task.
+
+## Set the default build task
+
+We're going to choose one of the tasks to run automatically with the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+
+1. Go to the **Tasks** menu and select **Configure Default Build Task**.
+
+1. From the list of available tasks, choose *ActionScript: debug build using asconfig.json*
+
+1. The following document will open in your editor:
+
+	``` json5
+	{
+		// See https://go.microsoft.com/fwlink/?LinkId=733558
+		// for the documentation about the tasks.json format
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"type": "actionscript",
+				"debug": true,
+				"group": {
+					"kind": "build",
+					"isDefault": true
+				}
+			}
+		]
+	}
+	```
+
+1. Above the line where it says `"type": "actionscript"`, insert the following field:
+
+	``` json
+	"identifier": "build-debug"
+	```
+
+We'll use this identifier later, when we debug the project.
+
+1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). You will no longer be prompted to choose between a debug and release build.
+
+If you need to run a release build, go to the **Tasks** menu and choose **Run Task...**. You will be given the list of all available tasks to choose from.
 
 ## Further Reading
 
