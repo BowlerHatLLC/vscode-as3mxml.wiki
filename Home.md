@@ -16,10 +16,6 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 * [Create a project that targets the Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
 * [Create a project that targets the classic Apache Flex SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-classic-Apache-Flex-SDK)
 
-## Compile an ActionScript project
-
-* [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project)
-
 ## Launch and Debug
 
 * [Debug an Apache FlexJS project with Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
@@ -33,8 +29,8 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 ## Reference
 
 * [asconfig.json](asconfig.json)
+* [List of extension settings](Extension-settings)
 * [Common issues](Common-issues)
-* [Extension settings](Extension-settings)
 * [Contribute to the extension](Contribute-to-the-extension)
 
 ## External Resources
