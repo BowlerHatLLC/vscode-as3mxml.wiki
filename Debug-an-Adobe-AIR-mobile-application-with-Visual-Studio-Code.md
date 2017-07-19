@@ -74,3 +74,4 @@ Note: If the `"command"` field in `tasks.json` contains an absolute path to an e
 
 * [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
 * [Adobe: AIR Debug Launcher (ADL)](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
+* [launch.json configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR)
