@@ -4,6 +4,7 @@ Learn to use the NextGen ActionScript extension for Visual Studio Code.
 
 * [Install the NextGen ActionScript extension](Install-the-NextGen-ActionScript-extension)
 * [Choose an ActionScript SDK for your workspace](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+* [Build an ActionScript project]
 
 ## Project Types
 
