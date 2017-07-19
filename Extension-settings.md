@@ -35,16 +35,6 @@ Alternatively, you can use an array of paths, if you happen store SDKs in more t
 }
 ```
 
-### nextgenas.sdk.editor
-
-**(Advanced)** Specifies the folder path of the Apache FlexJS SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
-
-``` json
-{
-	"nextgenas.sdk.editor": "/path/to/sdk"
-}
-```
-
 ### nextgenas.java
 
 If the extension cannot find Java automatically, this setting may be used to specify the exact path to the `java` executable that the extension should use (Note: it must be an executable, and not directory).
@@ -62,5 +52,15 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 ``` json
 {
 	"nextgenas.java": "c:\\Program Files\\Java\\jre1.8.0_131\\bin\\java.exe"
+}
+```
+
+### nextgenas.sdk.editor
+
+**(Advanced)** Specifies the folder path of the Apache FlexJS SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
+
+``` json
+{
+	"nextgenas.sdk.editor": "/path/to/sdk"
 }
 ```
