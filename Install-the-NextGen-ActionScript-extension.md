@@ -2,36 +2,26 @@
 
 The NextGen ActionScript extension has the following minimum requirements:
 
-* [Visual Studio Code 1.11](https://code.visualstudio.com)
-* [Java 8](https://java.com/)
-* [Apache FlexJS 0.7](https://cwiki.apache.org/confluence/display/FLEX/Getting+Started+With+FlexJS)
-
-The compiler in Apache FlexJS provides data to power Visual Studio Code's features like IntelliSense, find all references, goto definition, and more. While this particular SDK is required for the code editor to function, you are not required to compile your project with Apache FlexJS, and you can load frameworks from other ActionScript SDKs. See [Create `tasks.json` to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project) for complete details about how to compile a project with any SDK.
+* [Visual Studio Code 1.14](https://code.visualstudio.com)
+* [Java 1.8 runtime](https://java.com/)
 
 ## Installation
 
 Run Visual Studio Code, and follow these steps to install the NextGen ActionScript extension:
 
 1. Open the **Extensions** view.
-2. Search for *NextGen ActionScript*.
-3. Click the **Install** button.
+1. Search for *NextGen ActionScript*.
+1. Click the **Install** button.
 
-## Configure the location of Apache FlexJS
+## Configure the location of your ActionScript and MXML SDK
 
-In some cases, the extension may be able to locate Apache FlexJS automatically. It will check both the `FLEX_HOME` and `PATH` environment variables. If the SDK cannot be found, it is also possible to specify its location manually in the settings.
+![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar.png)
 
-1. Open your **User Settings** or **Workspace Settings** in Visual Studio Code.
+1. Go to the **File** menu and choose **Open...**.
+1. Create a new, empty folder or select an existing folder to use for your new project.
+1. On the right side of the status bar, click the name of the currently selected SDK. The status bar item may say *No SDK* if the extension could not find a default SDK automatically.
+1. The SDK picker will be displayed. Choose an SDK for your current workspace.
 
-1. Add the `"nextgenas.sdk.editor"` setting:
+![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker.png)
 
-	```json
-	"nextgenas.sdk.editor": "path/to/flexjs"
-	```
-	Set it to the directory where Apache FlexJS is installed on your computer.
-
-In the following cases, the location of Apache FlexJS does not need to be configured manually.
-
-* Adding the `js/bin` directory in Apache FlexJS to your `PATH` environment variable.
-* Setting the `FLEX_HOME` environment variable to the root directory of Apache FlexJS.
-
-If you installed Apache FlexJS with NPM (Node Package Manager), it will automatically be added to the `PATH` environment variable.
+You may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder). There should also be an option that says *Add more SDKs to this list...*. You can select this option to open the settings and tell the extension where to find your SDKs using the [`nextgenas.sdk.searchPaths`](./Extension-settings#nextgenassdksearchpaths) setting.
