@@ -38,7 +38,7 @@ Here's another `asconfig.json` file that might be used for a pure ActionScript p
 
 ## Properties
 
-### "config" (required)
+### "config" (optional)
 
 The default configuration file to use from the SDK.
 
@@ -50,7 +50,7 @@ The default configuration file to use from the SDK.
 
 The following values for `"config"` are supported:
 
-* `"flex"`
+* `"flex"` (default)
 * `"air"`
 * `"airmobile"`
 * `"js"` (Apache FlexJS only)
