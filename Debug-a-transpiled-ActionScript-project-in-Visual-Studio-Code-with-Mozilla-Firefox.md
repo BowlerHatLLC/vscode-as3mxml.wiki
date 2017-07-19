@@ -10,8 +10,6 @@
 
 	This will allow you to debug using the original ActionScript code.
 
-1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
-
 1. Install the [Debugger for Firefox extension](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug) for Visual Studio Code.
 
 1. Create a directory named `.vscode`, if it doesn't already exist.
@@ -53,7 +51,7 @@
 		}
 		```
 
-1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+1. [Run the build task](Create-tasks.json-to-compile-an-ActionScript-project) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
