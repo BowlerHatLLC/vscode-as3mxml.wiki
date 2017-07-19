@@ -21,7 +21,7 @@ Select one of the following two options, depending on the type of output that yo
 * ActionScript: debug build using asconfig.json
 * ActionScript: release build using asconfig.json
 
-The extension will run run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using `asconfigc`.
+The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using `asconfigc`.
 
 ## Further Reading
 
