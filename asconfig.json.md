@@ -2,20 +2,36 @@ Add a file named `asconfig.json` to the root of your project to enable the [Acti
 
 The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility is also capable of parsing `asconfig.json` to compile the same project from the command line.
 
-## Example
+## Examples
+
+An example `asconfig.json` file for an Apache FlexJS project appears below:
 
 ``` json
 {
-	"config": "js",
 	"compilerOptions": {
-		"debug": true,
-		"library-path": [
-			"libs"
+		"targets": [
+			"JSFlex",
 		]
 	},
 	"files":
 	[
-		"src/MyProject.as"
+		"src/HelloFlexJS.mxml"
+	]
+}
+```
+
+Here's another `asconfig.json` file that might be used for a pure ActionScript project targeting Adobe AIR on mobile:
+
+``` json
+{
+	"config": "airmobile",
+	"compilerOptions": {
+		"output": "bin/HelloAIR.swf"
+	},
+	"application": "src/HelloAIR-app.xml",
+	"files":
+	[
+		"src/HelloAIR.as"
 	]
 }
 ```
