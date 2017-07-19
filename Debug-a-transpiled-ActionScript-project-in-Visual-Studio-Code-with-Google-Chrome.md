@@ -63,7 +63,7 @@ Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>,
 
 If you set the `preLaunchTask` field in `launch.json` to the same value as the `identifier` field of the [default build task from `tasks.json`](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
 
-In the following example, we tell our configuration to run the task with the `"build-debug"` identifier:
+In the following example, the the task with the `"build-debug"` identifier is run before launching in the debugger:
 
 ``` json
 "preLaunchTask": "build-debug"
