@@ -1,7 +1,5 @@
 1. Create a new ActionScript project targeting [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR).
 
-1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project). Be sure to double-check that the `--debug=true` option is passed to `asconfigc` so that the SWF file can connect to the debugger.
-
 1. In Visual Studio Code, open the command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
 1. Type `launch` and select **Debug: Open launch.json**.
@@ -35,7 +33,7 @@
 
 	The `program` field in `launch.json` should be populated automatically, based on the `application` field specified in [`asconfig.json`](asconfig.json).
 
-1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+1. [Run the build task](Create-tasks.json-to-compile-an-ActionScript-project) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
