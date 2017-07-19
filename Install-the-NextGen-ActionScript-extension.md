@@ -20,7 +20,7 @@ Run Visual Studio Code, and follow these steps to install the NextGen ActionScri
 1. Go to the **File** menu and choose **Open...**.
 1. Create a new, empty folder, or select an existing folder to use for your project workspace.
 1. On the right side of the status bar, click the name of the currently selected SDK. The status bar item may say *No SDK* if the extension could not find a default SDK automatically.
-1. The SDK picker will be displayed. Choose an SDK for your current workspace.
+1. The SDK picker will be displayed. Choose an SDK from the list for your current workspace.
 
 ![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker.png)
 
