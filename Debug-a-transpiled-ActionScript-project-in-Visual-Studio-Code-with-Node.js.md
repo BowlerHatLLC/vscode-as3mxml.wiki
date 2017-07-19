@@ -10,15 +10,13 @@
 
 	This will allow you to debug using the original ActionScript code.
 
-1. [Create `tasks.json` to compile your project.](Create-tasks.json-to-compile-an-ActionScript-project)
-
 1. Open the Visual Studio Code command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
 
 1. Type `launch` and select **Debug: Open launch.json**.
 
 1. It will ask you to select an environment. Select **NextGenAS Node.js**.
 
-1. Build the project by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+1. [Run the build task](Create-tasks.json-to-compile-an-ActionScript-project) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
