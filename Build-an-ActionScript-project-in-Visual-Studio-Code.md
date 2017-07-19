@@ -56,7 +56,7 @@ We're going to choose one of the tasks to run automatically with the <kbd>Ctrl</
 1. Above the line where it says `"type": "actionscript"`, insert the following field:
 
 	``` json
-	"identifier": "build-debug"
+	"identifier": "build-debug",
 	```
 
 We'll use this identifier later, when we debug the project.
