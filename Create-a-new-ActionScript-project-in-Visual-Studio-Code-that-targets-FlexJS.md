@@ -42,3 +42,7 @@
 * [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
 * [Debug a transpiled ActionScript project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
 * [Debug a transpiled ActionScript project with Mozilla Firefox](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox)
+
+## External Resources
+
+* [Scaffold an Apache FlexJS project using a Yeoman Generator](https://www.npmjs.com/package/generator-flexjs)
