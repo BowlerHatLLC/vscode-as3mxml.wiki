@@ -25,3 +25,7 @@ The first time that you open the SDK picker, you may see several SDKs populated 
 	"nextgenas.sdk.searchPaths": "/path/to/downloaded/sdks"
 }
 ```
+
+## Next Steps
+
+* [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
