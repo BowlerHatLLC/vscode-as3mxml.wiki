@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [Installation](Install-the-NextGen-ActionScript-extension)
-* [Select an SDK](Select-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+* [Choose an SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 * [Common issues](Common-issues)
 * [Settings](Extension-settings)
 
