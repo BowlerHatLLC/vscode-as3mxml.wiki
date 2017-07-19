@@ -2,6 +2,7 @@
 
 * [Installation](Install-the-NextGen-ActionScript-extension)
 * [Choose an SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+* [Build a project](Build-an-ActionScript-project-in-Visual-Studio-Code)
 * [Common issues](Common-issues)
 
 ## Project Types
@@ -13,10 +14,6 @@
 * [Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR)
 * [Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
 * [Classic Flex SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-classic-Apache-Flex-SDK)
-
-## Compile
-
-* [Compile a project](Create-tasks.json-to-compile-an-ActionScript-project)
 
 ## Debugging
 
