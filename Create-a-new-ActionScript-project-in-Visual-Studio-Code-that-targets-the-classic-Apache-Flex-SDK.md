@@ -6,13 +6,13 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 
 1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
 
-1. [Install the Apache Flex SDK](http://flex.apache.org/installer.html).
+1. [Install the Apache Flex SDK](http://flex.apache.org/installer.html) (or you may use the legacy [Adobe Flex SDK](http://www.adobe.com/devnet/flex/flex-sdk-download.html) instead).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
 
-1. [Set your workspace's SDK to the Apache Flex SDK that you installed.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+1. [Set your workspace's SDK to the Flex SDK that you installed.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
