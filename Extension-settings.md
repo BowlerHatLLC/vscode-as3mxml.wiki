@@ -1,4 +1,4 @@
-To configure the NextGen ActionScript extension for Visual Studio Code, open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**.
+To configure the ActionScript and MXML extension for Visual Studio Code, open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**.
 
 > Alternatively, you may manually create a file named `settings.json` inside your workspace's `.vscode/` directory (you'll need to create this directory, if it doesn't exist yet).
 
@@ -6,7 +6,7 @@ To configure the NextGen ActionScript extension for Visual Studio Code, open the
 
 ### nextgenas.sdk.framework
 
-Specifies the folder path of an ActionScript SDK to load a different framework than the one in the Apache FlexJS SDK. This setting may be optionally used to create a project using the Feathers SDK or the classic Apache Flex SDK.
+Specifies the folder path of the ActionScript SDK used by the current workspace. Supports Apache FlexJS, the Adobe AIR SDK &  Compiler, the Apache Flex SDK, Adobe Flex SDK, and the Feathers SDK.
 
 ``` json
 {
@@ -14,17 +14,36 @@ Specifies the folder path of an ActionScript SDK to load a different framework t
 }
 ```
 
+### nextgenas.sdk.searchPaths
+
+Specifies a folder path containing one or more SDKs to add as custom options in the SDK picker.
+
+``` json
+{
+	"nextgenas.sdk.searchPaths": "/path/to/custom/sdks"
+}
+```
+
+Alternatively, you can use an array of paths, if you happen store SDKs in more than one location:
+
+``` json
+{
+	"nextgenas.sdk.searchPaths": [
+		"/path/to/custom/sdks",
+		"/more/custom/sdks"
+	]
+}
+```
+
 ### nextgenas.sdk.editor
 
-The path to an Apache FlexJS SDK. The ActionScript extension uses this SDK to power the code intelligence features of Visual Studio Code. By default, the extension will attempt to locate an Apache FlexJS SDK using the `FLEX_HOME` and `PATH` environment variables. You may use this setting to specify the path to a specific SDK, if necessary.
+**(Advanced)** Specifies the folder path of the Apache FlexJS SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
 
 ``` json
 {
 	"nextgenas.sdk.editor": "/path/to/sdk"
 }
 ```
-
-Note: Projects are not required to compile using the Apache FlexJS SDK specified by the `nextgenas.sdk.editor` setting. Other SDKs may be used to compile instead, if needed. To learn how to compile your project, see [Create tasks.json to compile an ActionScript project](Create-tasks.json-to-compile-an-ActionScript-project).
 
 ### nextgenas.java
 
