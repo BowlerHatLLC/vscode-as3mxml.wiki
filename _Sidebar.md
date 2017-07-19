@@ -29,4 +29,4 @@
 
 * [asconfig.json](asconfig.json)
 * [List of settings](Extension-settings)
-* [List of commands](Commands-defined-by-the-ActionScript-extension-in-Visual-Studio-Code)
+* [List of commands](Commands-defined-by-the-ActionScript-and-MXML-extension-in-Visual-Studio-Code)
