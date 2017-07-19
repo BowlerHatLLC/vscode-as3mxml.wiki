@@ -14,6 +14,8 @@ Specifies the folder path of the ActionScript SDK used by the current workspace.
 }
 ```
 
+This setting may be customized by clicking the name of the currently selected SDK in the status bar to [open the SDK picker](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code).
+
 ### nextgenas.sdk.searchPaths
 
 Specifies a folder path containing one or more SDKs to add as custom options in the SDK picker.
