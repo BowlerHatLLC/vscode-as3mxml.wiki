@@ -4,7 +4,7 @@
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
 
-1. [Set your workspace's SDK to Apache FlexJS](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+1. [Set your workspace's SDK to Apache FlexJS.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
