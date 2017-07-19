@@ -47,7 +47,7 @@ In the following `tasks.json`, the default build task has a `"build-debug"` iden
 }
 ```
 
-Use that identifier as the `preLaunchTasks` in `launch.json`:
+Specify that identifier as the `preLaunchTask` in `launch.json` to run that task automatically when launching in the debugger:
 
 ``` json
 "preLaunchTask": "build-debug"
