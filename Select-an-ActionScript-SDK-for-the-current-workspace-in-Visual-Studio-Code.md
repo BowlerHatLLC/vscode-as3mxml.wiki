@@ -1,0 +1,27 @@
+The [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports a variety of SDKs, including Apache FlexJS, the Adobe AIR SDK & Compiler, the classic Apache Flex or Adobe Flex SDKs, and the Feathers SDK.
+
+## The workspace's current SDK
+
+displays your workspace's currently selected SDK on the right side of the status bar at the bottom of the window.
+
+![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar.png)
+
+The item in the status bar may display *No SDK* if you haven't manually selected an SDK for your workspace, and if no other SDKs were discovered automatically.
+
+## Choose a different SDK
+
+Click the name of the currently selected SDK in the status bar to open the SDK picker. A list of available SDKs will be displayed:
+
+![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker.png)
+
+When you choose one of the SDKs from this list, it will update the [`nextgenas.sdk.framework`](./Extension-settings#nextgenassdkframework) setting in your current workspace. The extension will load the framework from the selected SDK to provide API completion and other code intelligence features for that particular SDK.
+
+## Add more SDKs to the list
+
+The first time that you open the SDK picker, you may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder or defined on your `PATH` or `FLEX_HOME` environment variables). There should also be an option that says **Add more SDKs to this list...**. You can select this option to open Visual Studio Code's settings. Add a directory containing one or more downloaded SDKs by configuring the [`nextgenas.sdk.searchPaths`](./Extension-settings#nextgenassdksearchpaths) setting:
+
+``` json
+{
+	"nextgenas.sdk.searchPaths": "/path/to/downloaded/sdks"
+}
+```
