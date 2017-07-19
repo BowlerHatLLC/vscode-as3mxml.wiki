@@ -6,15 +6,7 @@
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
 
-1. Open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**, and add the following setting to the file:
-
-	```
-	nextgenas.sdk.framework: "path/to/feathers/sdk"
-	```
-
-	Change the path to point to the location where you installed the Feathers SDK.
-
-	Note: Don't pass the Feathers SDK to the `nextgenas.sdk.editor` setting. `nextgenas.sdk.editor` must continue to point to an Apache FlexJS SDK.
+1. [Set your workspace's SDK to the Feathers SDK that you installed.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
 1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
 
