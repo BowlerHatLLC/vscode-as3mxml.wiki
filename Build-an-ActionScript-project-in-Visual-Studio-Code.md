@@ -16,7 +16,7 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-A list of available tasks for ActionScript projects will allow you to choose between a debug or release build.
+A list of available tasks for ActionScript projects will appear, and you can choose between a debug or release build.
 
 ![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
 
