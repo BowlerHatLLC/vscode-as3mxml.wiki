@@ -1,6 +1,6 @@
 The [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports a variety of SDKs, including Apache FlexJS, the Adobe AIR SDK & Compiler, the classic Apache Flex or Adobe Flex SDKs, and the Feathers SDK.
 
-To choose an SDK, you must open a folder to use as your project's workspace.
+> To choose an SDK, you must open a folder in Visual Studio Code to use it as your project's workspace.
 
 ## The workspace's current SDK
 
