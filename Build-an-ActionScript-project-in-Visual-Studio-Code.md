@@ -20,7 +20,7 @@ A list of available tasks for ActionScript projects will allow you to choose bet
 
 ![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
 
-The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using `asconfigc`.
+The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [`asconfigc`](https://www.npmjs.com/package/asconfigc).
 
 In the following section, you'll learn how to make one of these options into the default build task so that you don't need to select one every time.
 
