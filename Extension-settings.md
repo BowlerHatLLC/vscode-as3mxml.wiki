@@ -66,3 +66,5 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 	"nextgenas.sdk.editor": "/path/to/sdk"
 }
 ```
+
+> If you are using a pre-release nightly build of Apache FlexJS, you may need to use the `nextgenas.sdk.editor` setting.
