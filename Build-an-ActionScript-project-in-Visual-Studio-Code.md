@@ -16,10 +16,9 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-Select one of the following two task, depending on the type of output that you need:
+Choose between the debug and release build tasks, depending on the type of output that you need.
 
-* *ActionScript: debug build using asconfig.json*
-* *ActionScript: release build using asconfig.json*
+![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar.png)
 
 The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using `asconfigc`.
 
