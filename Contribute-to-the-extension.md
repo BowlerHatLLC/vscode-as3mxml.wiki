@@ -45,7 +45,7 @@ Open the root folder of the repository in Visual Studio Code. Switch to the **De
 To build from the command line, run the following command in the root folder of the repository:
 
 ```
-mvn clean package
+mvn clean package -s settings-template.xml
 ```
 
 ## Running the extension during development
