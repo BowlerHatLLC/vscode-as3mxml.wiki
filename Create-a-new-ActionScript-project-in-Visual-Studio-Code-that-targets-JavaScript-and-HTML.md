@@ -6,7 +6,7 @@
 
 1. [Set your workspace's SDK to Apache FlexJS.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) at the root of your project, and add the following content:
 
 	``` json
 	{
@@ -40,7 +40,7 @@
 	}
 	```
 
-1. Inside the project's root directory, create a file named `template.html`, and add the following code:
+1. Inside the project's root directory, create a file named *template.html*, and add the following code:
 
 	``` html
 	<!doctype html>
