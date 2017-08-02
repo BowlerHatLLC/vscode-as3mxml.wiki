@@ -8,7 +8,7 @@ Install the [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility from 
 npm install -g asconfigc
 ```
 
-The extension will use `asconfigc` to read the project's [`asconfig.json`](./asconfig.json) file and run the compiler using the specified options.
+The extension will use `asconfigc` to read the project's [*asconfig.json*](./asconfig.json) file and run the compiler using the specified options.
 
 ## Quick build
 
@@ -19,6 +19,8 @@ Go to the **Tasks** menu and select **Run Build Task...**
 A list of available tasks for ActionScript projects will appear, and you can choose between a debug or release build.
 
 ![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
+
+> If you don't see these tasks, you may have forgotten to create an *asconfig.json* file for your project.
 
 The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [`asconfigc`](https://www.npmjs.com/package/asconfigc).
 
