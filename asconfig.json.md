@@ -1,6 +1,6 @@
 Add a file named *asconfig.json* to the root of your project to enable the [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/). This file configures the project for code intelligence in the editor, and it stores the compiler options used to [build the project](Build-an-ActionScript-project-in-Visual-Studio-Code).
 
-> The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility can also use the same *asconfig.json* file to compile your project from the command line.
+> The [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility can also use the same *asconfig.json* file to compile your project from the command line.
 
 ## Examples
 
@@ -146,7 +146,7 @@ The generated output of the build will contain extra debug data.
 }
 ```
 
-Typically, it's best to omit the `debug` compiler option in *asconfig.json*. Instead, pass the `--debug=true` option to [`asconfigc`](https://www.npmjs.com/package/asconfigc).
+Typically, it's best to omit the `debug` compiler option in *asconfig.json*. Instead, pass the `--debug=true` option to [**asconfigc**](https://www.npmjs.com/package/asconfigc).
 
 ### "define"
 
