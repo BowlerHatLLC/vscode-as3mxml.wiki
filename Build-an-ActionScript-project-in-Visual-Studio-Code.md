@@ -2,13 +2,13 @@ To build a project in Visual Studio Code, you will need to [configure your works
 
 ## Prerequisites
 
-Install the [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/).
+Install the [*asconfigc*](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/).
 
 ``` bash
 npm install -g asconfigc
 ```
 
-The extension will use `asconfigc` to read the project's [*asconfig.json*](./asconfig.json) file and run the compiler using the specified options.
+The extension will use *asconfigc* to read the project's [*asconfig.json*](./asconfig.json) file and run the compiler using the specified options.
 
 ## Quick build
 
@@ -22,7 +22,7 @@ A list of available tasks for ActionScript projects will appear, and you can cho
 
 > If you don't see these tasks, you may have forgotten to create an *asconfig.json* file for your project.
 
-The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [`asconfigc`](https://www.npmjs.com/package/asconfigc).
+The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [*asconfigc*](https://www.npmjs.com/package/asconfigc).
 
 In the following section, you'll learn how to make one of these options into the default build task so that you don't need to select one every time.
 
