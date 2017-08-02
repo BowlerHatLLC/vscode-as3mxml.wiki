@@ -21,9 +21,9 @@
 	}
 	```
 
-1. Create directory named `src`.
+1. Create directory named *src*.
 
-1. Inside `src`, create a file named `Main.mxml`, and add the following code:
+1. Inside *src*, create a file named *Main.mxml*, and add the following code:
 
 	``` mxml
 	<?xml version="1.0" encoding="utf-8"?>
