@@ -17,7 +17,7 @@ The name of an executable program or a full command with arguments should use bo
 
 ## Keyboard shortcuts
 
-Each separate key in a keyboard shortcut should be given a border to make it look like a button. Separate each key with a `+` symbol.
+Each individual key in a keyboard shortcut should be given a border to make it look like a button. Separate each key with a `+` symbol.
 
 * <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
 * <kbd>Alt</kbd>+<kbd>F4</kbd>
