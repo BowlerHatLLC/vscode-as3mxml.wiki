@@ -21,3 +21,10 @@ Each individual key in a keyboard shortcut should be given a border to make it l
 
 * <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
 * <kbd>Alt</kbd>+<kbd>F4</kbd>
+
+## Menus
+
+Each menu item should use bold formatting. Separate nested menu items with a `→` symbol.
+
+* **Edit** → **Copy**
+* **File** → **Open...**
