@@ -6,7 +6,7 @@
 
 1. [Choose an ActionScript SDK for your workspace.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) at the root of your project, and add the following content:
 
 	``` json
 	{
@@ -22,9 +22,9 @@
 
 	Note: If you are compiling your SWF with Apache FlexJS, you should specify the [`targets` compiler option](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#targets). Compiling with other SDKs does not require `targets` to be specified.
 
-1. Create directory named `src`.
+1. Create directory named *src*.
 
-1. Inside `src`, create a file named `Main.as`, and add the following code:
+1. Inside *src*, create a file named *Main.as*, and add the following code:
 
 	``` actionscript
 	package
