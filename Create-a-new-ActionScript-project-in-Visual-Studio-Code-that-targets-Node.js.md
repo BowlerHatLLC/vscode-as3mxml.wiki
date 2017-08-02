@@ -6,7 +6,7 @@
 
 1. [Set your workspace's SDK to Apache FlexJS.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) at the root of your project, and add the following content:
 
 	``` json
 	{
@@ -20,9 +20,9 @@
 	}
 	```
 
-1. Create directory named `src`.
+1. Create directory named *src*.
 
-1. Inside `src`, create a file named `Main.as`, and add the following code:
+1. Inside *src*, create a file named *Main.as*, and add the following code:
 
 	``` actionscript
 	package
