@@ -1,10 +1,10 @@
-Add a file named `asconfig.json` to the root of your project to enable the [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/). This file configures the project for code intelligence in the editor, and it stores the compiler options used to [build the project](Build-an-ActionScript-project-in-Visual-Studio-Code).
+Add a file named *asconfig.json* to the root of your project to enable the [ActionScript and MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/). This file configures the project for code intelligence in the editor, and it stores the compiler options used to [build the project](Build-an-ActionScript-project-in-Visual-Studio-Code).
 
-> The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility can also use the same `asconfig.json` file to compile your project from the command line.
+> The [`asconfigc`](https://www.npmjs.com/package/asconfigc) utility can also use the same *asconfig.json* file to compile your project from the command line.
 
 ## Examples
 
-An example `asconfig.json` file for an Apache FlexJS project appears below:
+An example *asconfig.json* file for an Apache FlexJS project appears below:
 
 ``` json
 {
@@ -20,7 +20,7 @@ An example `asconfig.json` file for an Apache FlexJS project appears below:
 }
 ```
 
-Here's another `asconfig.json` file that might be used for a pure ActionScript project targeting Adobe AIR on mobile:
+Here's another *asconfig.json* file that might be used for a pure ActionScript project targeting Adobe AIR on mobile:
 
 ``` json
 {
@@ -112,7 +112,7 @@ Specify command line options to instruct the compiler how to build the project.
 
 ### "additionalOptions"
 
-Additional options to send to the compiler, formatted as command line arguments. Useful for testing new compiler options that are not yet supported by the `"compilerOptions"` field of `asconfig.json`.
+Additional options to send to the compiler, formatted as command line arguments. Useful for testing new compiler options that are not yet supported by the `"compilerOptions"` field of *asconfig.json*.
 
 ``` json
 {
@@ -146,7 +146,7 @@ The generated output of the build will contain extra debug data.
 }
 ```
 
-Typically, it's best to omit the `debug` compiler option in `asconfig.json`. Instead, pass the `--debug=true` option to [`asconfigc`](https://www.npmjs.com/package/asconfigc).
+Typically, it's best to omit the `debug` compiler option in *asconfig.json*. Instead, pass the `--debug=true` option to [`asconfigc`](https://www.npmjs.com/package/asconfigc).
 
 ### "define"
 
