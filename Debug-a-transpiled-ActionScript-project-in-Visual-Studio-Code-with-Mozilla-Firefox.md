@@ -12,11 +12,11 @@
 
 1. Install the [Debugger for Firefox extension](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug) for Visual Studio Code.
 
-1. Create a directory named `.vscode`, if it doesn't already exist.
+1. Create a directory named *.vscode*, if it doesn't already exist.
 
-1. In the `.vscode` directory, create a file named `launch.json`.
+1. In the *.vscode* directory, create a file named *launch.json*.
 
-	* To load from a web server, add the following content to `launch.json`:
+	* To load from a web server, add the following content to *launch.json*:
 
 		``` json
 		{
@@ -35,7 +35,7 @@
 
 		Customize the `url` field to point to the correct URL for your web server.
 
-	* To load a local HTML file, add the following content to `launch.json`:
+	* To load a local HTML file, add the following content to *launch.json*:
 
 		``` json
 		{
@@ -57,11 +57,11 @@
 
 ## Build automatically before debugging
 
-Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure `launch.json` to build your project automatically when you ask it to start debugging.
+Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure *launch.json* to build your project automatically when you ask it to start debugging.
 
-If you set the `preLaunchTask` field in `launch.json` to the same value as the `identifier` field of the [default build task from `tasks.json`](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
+If you set the `preLaunchTask` field in *launch.json* to the same value as the `identifier` field of the [default build task from *tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
 
-In the following `tasks.json`, the default build task has a `"build-debug"` identifier:
+In the following *tasks.json*, the default build task has a `"build-debug"` identifier:
 
 ``` json5
 {
@@ -82,7 +82,7 @@ In the following `tasks.json`, the default build task has a `"build-debug"` iden
 }
 ```
 
-Specify that identifier as the `preLaunchTask` in `launch.json` to run that task automatically when launching in the debugger:
+Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
 
 ``` json
 "preLaunchTask": "build-debug"
