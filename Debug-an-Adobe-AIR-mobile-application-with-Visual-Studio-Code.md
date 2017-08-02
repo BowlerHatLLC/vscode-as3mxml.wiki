@@ -8,11 +8,11 @@
 
 	-----
 
-	If `.vscode/launch.json` already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
+	If *.vscode/launch.json* already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
 
 	-----
 
-1. A new editor will open with a `launch.json` file that looks something like this:
+1. A new editor will open with a *launch.json* file that looks something like this:
 
 	```
 	{
@@ -31,7 +31,7 @@
 	}
 	```
 
-	The `program` field in `launch.json` should be populated automatically, based on the `application` field specified in [`asconfig.json`](asconfig.json).
+	The `program` field in *launch.json* should be populated automatically, based on the `application` field specified in [*asconfig.json*](asconfig.json).
 
 1. Specify some extra launch configuration options to simulate a mobile device in the AIR Debug Launcher:
 
@@ -56,11 +56,11 @@
 
 ## Build automatically before debugging
 
-Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure `launch.json` to build your project automatically when you ask it to start debugging.
+Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure *launch.json* to build your project automatically when you ask it to start debugging.
 
-If you set the `preLaunchTask` field in `launch.json` to the same value as the `identifier` field of the [default build task from `tasks.json`](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
+If you set the `preLaunchTask` field in *launch.json* to the same value as the `identifier` field of the [default build task from *tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
 
-In the following `tasks.json`, the default build task has a `"build-debug"` identifier:
+In the following *tasks.json*, the default build task has a `"build-debug"` identifier:
 
 ``` json5
 {
@@ -81,7 +81,7 @@ In the following `tasks.json`, the default build task has a `"build-debug"` iden
 }
 ```
 
-Specify that identifier as the `preLaunchTask` in `launch.json` to run that task automatically when launching in the debugger:
+Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
 
 ``` json
 "preLaunchTask": "build-debug"
