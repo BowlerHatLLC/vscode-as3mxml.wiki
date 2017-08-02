@@ -14,7 +14,7 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 
 1. [Set your workspace's SDK to the Flex SDK that you installed.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) at the root of your project, and add the following content:
 
 	``` json
 	{
@@ -45,9 +45,9 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 	}
 	```
 
-1. Create directory named `src`.
+1. Create directory named *src*.
 
-1. Inside `src`, create a file named `Main.mxml`, and add the following code:
+1. Inside *src*, create a file named *Main.mxml*, and add the following code:
 
 	``` mxml
 	<?xml version="1.0" encoding="utf-8"?>
@@ -66,7 +66,7 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 
 	Note: An Adobe AIR project that targets desktop should used `WindowedApplication` instead of `Application`.
 
-1. If you are building an AIR application, then create an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html) file named `Main-app.xml` inside `src`. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
+1. If you are building an AIR application, then create an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html) file named *Main-app.xml* inside *src*. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
 
 	``` xml
 	<?xml version="1.0" encoding="utf-8" ?> 
