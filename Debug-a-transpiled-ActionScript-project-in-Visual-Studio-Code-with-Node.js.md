@@ -1,6 +1,6 @@
 1. [Create a new ActionScript project that targets Node.js.](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 
-1. In your project's [`asconfig.json`](asconfig.json), specify the `source-map` compiler option.
+1. In your project's [*asconfig.json*](asconfig.json), specify the `source-map` compiler option.
 
 	``` json
 	"compilerOptions": {
