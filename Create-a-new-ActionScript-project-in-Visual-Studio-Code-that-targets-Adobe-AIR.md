@@ -6,7 +6,7 @@
 
 1. [Choose an ActionScript SDK for your workspace.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [`asconfig.json`](asconfig.json) at the root of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) at the root of your project, and add the following content:
 
 	``` json
 	{
@@ -26,9 +26,9 @@
 
 	Note: If you are compiling your SWF with Apache FlexJS, you should specify the [`targets` compiler option](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#targets). Compiling with other SDKs does not require `targets` to be specified.
 
-1. Create directory named `src`.
+1. Create directory named *src*.
 
-1. Inside `src`, create a file named `Main.as`, and add the following code:
+1. Inside *src*, create a file named *Main.as*, and add the following code:
 
 	``` actionscript
 	package
@@ -48,7 +48,7 @@
 	}
 	```
 
-1. Inside `src`, create an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html) file named `Main-app.xml`. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
+1. Inside `src`, create an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html) file named *Main-app.xml*. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
 
 	``` xml
 	<?xml version="1.0" encoding="utf-8" ?> 
