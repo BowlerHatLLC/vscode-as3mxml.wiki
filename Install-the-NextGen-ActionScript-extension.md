@@ -1,6 +1,6 @@
 ## Prerequisites
 
-The NextGen ActionScript extension has the following minimum requirements:
+The [NextGen ActionScript extension](https://nextgenactionscript.com/vscode/) has the following minimum requirements:
 
 * [Visual Studio Code 1.14](https://code.visualstudio.com)
 * [Java 1.8 runtime](https://java.com/)
