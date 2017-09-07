@@ -1,4 +1,4 @@
-Learn to use the NextGen ActionScript extension for Visual Studio Code.
+Learn to use the [NextGen ActionScript extension for Visual Studio Code](https://nextgenactionscript.com/vscode/).
 
 ## Getting Started
 
