@@ -4,6 +4,7 @@ The [NextGen ActionScript extension for Visual Studio Code](https://nextgenactio
 
 * [Visual Studio Code 1.14](https://code.visualstudio.com)
 * [Java 1.8 runtime](https://java.com/)
+* [Node.js 6](https://nodejs.org/)
 
 ## Installation
 
