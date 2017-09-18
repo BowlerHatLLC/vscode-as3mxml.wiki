@@ -4,7 +4,7 @@ To build a project in Visual Studio Code, you will need to [configure your works
 
 ## Prerequisites
 
-Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/).
+Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/) version 6 or newer.
 
 ``` bash
 npm install -g asconfigc
