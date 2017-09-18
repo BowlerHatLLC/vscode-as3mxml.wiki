@@ -16,7 +16,7 @@ Learn to use the [NextGen ActionScript extension for Visual Studio Code](https:/
 * [Create a project that targets Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Create a project that targets the Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
 * [Create a project that targets the classic Apache Flex SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-classic-Apache-Flex-SDK)
-* [Create a library (SWC) project](Create-a-new-ActionScript-library-project-in-Visual-Studio-Code)
+* [Create a library project (SWC)](Create-a-new-ActionScript-library-project-in-Visual-Studio-Code)
 
 ## Launch and Debug
 
