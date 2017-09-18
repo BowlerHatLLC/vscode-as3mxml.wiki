@@ -17,14 +17,17 @@
 			],
 			"include-sources": [
 				"src"
-			]
+			],
+			"output": "bin/MyLibrary.swc"
 		}
 	}
 	```
 
+	Alternatively, you may use the `include-classes` or `include-namespaces` compiler options to include code in your library. See [Library Compiler Options for asconfig.json](asconfig.json#library-compiler-options) for details.
+
 1. Create directory named *src*.
 
-1. Inside *src*, places any classes that you want to include in the library.
+1. Inside *src*, create any classes that you want to include in the library SWC.
 
 ## Next Steps
 
