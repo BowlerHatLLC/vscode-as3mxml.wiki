@@ -1,6 +1,6 @@
-## Rename class or interface does not work
+## Unknown argument: air
 
-Currently, while Visual Studio Code can rename a symbol, the extension API does not expose a way to rename a file at the same time. Once this is available, the extension will be updated to support renaming types. There is no workaround, except to do the modifications manually. To follow progress, see [issue #3](https://github.com/BowlerHatLLC/vscode-nextgenas/issues/3).
+Please update [**asconfigc**](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
 
 ## Debugger will not stop at breakpoints on startup
 
