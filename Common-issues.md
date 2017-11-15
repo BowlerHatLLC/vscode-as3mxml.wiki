@@ -2,6 +2,10 @@
 
 Please update [**asconfigc**](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
 
+## The compilerOptions field in asconfig.json is missing a valid option
+
+As a workaround, add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string in *asconfig.json* instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
+
 ## Debugger will not stop at breakpoints on startup
 
 If you're launching your Apache FlexJS app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
