@@ -6,6 +6,10 @@ Please update [**asconfigc**](https://www.npmjs.com/package/asconfigc) to versio
 
 As a workaround, add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string in *asconfig.json* instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
 
+## The AIR Debug Launcher crashes immediately on startup
+
+Check that the XML namespace in your AIR application descriptor matches the SDK version you are using to compile the SWF. For example, if you are using AIR SDK & Compiler 27 to compile your project, the XML namespace should be `http://ns.adobe.com/air/application/27.0`.
+
 ## Debugger will not stop at breakpoints on startup
 
 If you're launching your Apache FlexJS app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
