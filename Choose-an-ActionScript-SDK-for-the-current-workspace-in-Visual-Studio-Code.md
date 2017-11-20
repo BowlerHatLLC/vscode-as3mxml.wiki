@@ -30,7 +30,7 @@ When you choose one of the SDKs from this list, it will update the [`nextgenas.s
 
 The first time that you open the SDK picker, you may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder or defined on your `PATH` or `FLEX_HOME` environment variables). You should also see an option that says **Add more SDKs to this list...**. You can select this option to activate an dialog that allows you to select any directory from your computer that contains one or more SDKs.
 
-Alternatively, you may open Visual Studio Code's settings and modify the [`nextgenas.sdk.searchPaths`](./Extension-settings#nextgenassdksearchpaths) setting:
+Alternatively, you may open Visual Studio Code's settings and modify the [`nextgenas.sdk.searchPaths`](./Extension-settings#nextgenassdksearchpaths) setting manually:
 
 ``` json
 {
