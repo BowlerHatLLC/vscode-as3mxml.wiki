@@ -12,8 +12,6 @@ The item in the status bar may display *No SDK* if you haven't selected an SDK f
 
 ## Choose a different SDK
 
-The extension provides a helpful SDK picker that you can open by running the **ActionScript: Select Workspace SDK** command.
-
 Open the command palette by going to the **View** menu and selecting **Command Palette...**.
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
