@@ -1,0 +1,1 @@
+[This page has moved!](Install-the-ActionScript-%26-MXML-extension)
