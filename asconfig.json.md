@@ -44,7 +44,7 @@ The default configuration file to use from the SDK.
 
 ``` json
 {
-	"config": "node"
+	"config": "airmobile"
 }
 ```
 
