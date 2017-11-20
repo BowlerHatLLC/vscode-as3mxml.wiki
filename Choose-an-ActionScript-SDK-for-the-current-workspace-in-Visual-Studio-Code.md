@@ -18,7 +18,9 @@ Open the command palette by going to the **View** menu and selecting **Command P
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
 
-Run the **ActionScript: Select Workspace SDK** command. Simply start typing its name to filter the list of availabel commands.
+Run the **ActionScript: Select Workspace SDK** command. Simply start typing its name to filter the list of available commands.
+
+![Screenshot of the ActionScript: Select Workspace SDK command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/select-workspace-sdk-command.png)
 
 > Alternatively, if the currently selected SDK is displayed in the status bar, you can click its name to open the SDK picker and choose a different SDK.
 
