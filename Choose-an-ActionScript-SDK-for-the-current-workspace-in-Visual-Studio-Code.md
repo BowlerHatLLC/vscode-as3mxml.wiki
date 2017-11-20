@@ -12,15 +12,15 @@ The item in the status bar may display *No SDK* if you haven't selected an SDK f
 
 ## Choose a different SDK
 
-If the current SDK is displayed 
+The extension provides a helpful SDK picker that you can open by running the **ActionScript: Select Workspace SDK** command.
 
 Open the command palette by going to the **View** menu and selecting **Command Palette...**.
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
 
-Run the **ActionScript: Select Workspace SDK** command.
+Run the **ActionScript: Select Workspace SDK** command. Simply start typing its name to filter the list of availabel commands.
 
-> Alternatively, click the currently selected SDK in the status bar to open the SDK picker.
+> Alternatively, if the currently selected SDK is displayed in the status bar, you can click its name to open the SDK picker and choose a different SDK.
 
 A list of available SDKs will be displayed:
 
