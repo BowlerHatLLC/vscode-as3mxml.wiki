@@ -20,7 +20,7 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 
 ## Launch and Debug
 
-* [Debug an Adobe AIR mobile application](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
+* [Debug an Adobe AIR mobile application on desktop with the simulator](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
 * [Debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [Debug a SWF in the standalone Adobe Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
 * [Debug a SWF embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
