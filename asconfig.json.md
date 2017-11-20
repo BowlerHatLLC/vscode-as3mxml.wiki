@@ -136,9 +136,21 @@ Copies all files in the source path that don't have `.as` or `.mxml` extensions 
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
 
+### "benchmark"
+
+Prints detailed compile times to the standard output. The default value is `true`.
+
+``` json
+"compilerOptions": {
+	"benchmark": true
+}
+```
+
 ### "debug"
 
 The generated output of the build will contain extra debug data.
+
+> **Note:** Generally, this option should not be set in *asconfig.json*. Instead pass the `--debug=true` option to the **asconfigc** utility.
 
 ``` json
 "compilerOptions": {
@@ -242,6 +254,16 @@ The path where the generated output should be saved.
 }
 ```
 
+### "size-report"
+
+Generates a report that summarizes the size of each type of data in the application and saves it to the specified output file.
+
+``` json
+"compilerOptions": {
+	"size-report": "path/to/size-report.xml"
+}
+```
+
 ### "source-path"
 
 Adds directories or files to the source path. The compiler searches directories in the source path for MXML, AS, or CSS source files that are used in your applications and includes those that are required at compile time.
@@ -261,6 +283,16 @@ Performs compile-time type checking on assignments and options supplied to metho
 ``` json
 "compilerOptions": {
 	"strict": false
+}
+```
+
+### "warnings"
+
+Enables or disables all warnings.
+
+``` json
+"compilerOptions": {
+	"warnings": false
 }
 ```
 
@@ -412,6 +444,16 @@ The following values for `"targets"` are supported:
 
 The following options apply only when compiling ActionScript to SWF.
 
+### "advanced-telemetry"
+
+In a SWF project, enables advanced telemetry for Adobe Scout. The default value is `false`.
+
+``` json
+"compilerOptions": {
+	"advanced-telemetry": true
+}
+```
+
 ### "default-frame-rate"
 
 Sets the SWF application's frame rate. The default value is `24`.
@@ -432,6 +474,36 @@ Defines the default application size, in pixels.
 		"width": 960,
 		"height": 640
 	}
+}
+```
+
+### "keep-generated-actionscript"
+
+Determines whether to keep the generated ActionScript class files. The default value is `false`.
+
+``` json
+"compilerOptions": {
+	"keep-generated-actionscript": true
+}
+```
+
+### "preloader"
+
+In a Flex project, specify a download progress bar for your application. The value must be the name of a class that implements the IPreloaderDisplay interface.
+
+``` json
+"compilerOptions": {
+	"preloader": "com.example.CustomPreloader"
+}
+```
+
+### "static-link-runtime-shared-libraries"
+
+In a SWF project, determines whether to compile against libraries statically or use RSLs.
+
+``` json
+"compilerOptions": {
+	"static-link-runtime-shared-libraries": true
 }
 ```
 
