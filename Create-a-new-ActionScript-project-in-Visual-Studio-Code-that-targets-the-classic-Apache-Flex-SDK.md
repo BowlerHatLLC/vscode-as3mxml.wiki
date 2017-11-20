@@ -1,6 +1,6 @@
 -----
 
-For Apache FlexJS, see [Create a project that targets the FlexJS framework](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS) instead. The instructions below explain how to create a project for the classic Apache Flex SDK that runs on the Adobe Flash runtimes only.
+The instructions below explain how to create a project for the classic Apache Flex SDK that runs on the Adobe AIR and Flash Player only. For Apache FlexJS, see [Create a project that targets the FlexJS framework](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS) instead.
 
 -----
 
