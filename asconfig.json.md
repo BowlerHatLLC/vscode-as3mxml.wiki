@@ -2,7 +2,9 @@ Add a file named *asconfig.json* to the root of your project to enable the [Acti
 
 > The [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility can also use the same *asconfig.json* file to compile your project from the command line.
 
+## Table of Contents
 
+* [Examples](#examples)
 * [Top Level Properties](#top-level-properties)
 * [Compiler Options](#compiler-options)
   * [SWF Compiler Options](#swf-compiler-options)
