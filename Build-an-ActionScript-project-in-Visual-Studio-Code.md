@@ -34,9 +34,9 @@ If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<
 
 1. Go to the **Tasks** menu and select **Configure Default Build Task**.
 
-1. From the list of available tasks, choose *ActionScript: debug build using asconfig.json*
+1. From the list of available tasks, choose *ActionScript: compile debug build*
 
-1. The following document will open in your editor:
+1. The document similar to the following will open in your editor:
 
 	``` json5
 	{
