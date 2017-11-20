@@ -417,7 +417,7 @@ Emits source maps in the debug build for each ActionScript file. The default val
 
 -----
 
-**Warning**: The `targets` compiler option requires Apache FlexJS 0.8 and version 0.4.3 of the ActionScript and MXML extension.
+**Warning**: The `targets` compiler option requires Apache FlexJS 0.8 or newer.
 
 -----
 
