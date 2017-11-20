@@ -1,4 +1,4 @@
-1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-%26-MXML-extension).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
 
