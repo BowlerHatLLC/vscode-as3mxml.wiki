@@ -4,7 +4,7 @@ For Apache FlexJS, see [Create a project that targets the FlexJS framework](http
 
 -----
 
-1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-%26-MXML-extension).
 
 1. [Install the Apache Flex SDK](http://flex.apache.org/installer.html) (or you may use the legacy [Adobe Flex SDK](http://www.adobe.com/devnet/flex/flex-sdk-download.html) instead).
 
