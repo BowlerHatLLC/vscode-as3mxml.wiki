@@ -1,4 +1,4 @@
-1. [Install the NextGen ActionScript extension for Visual Studio Code](Install-the-NextGen-ActionScript-extension).
+1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-%26-MXML-extension).
 
 1. [Install the Feathers SDK](https://feathersui.com/sdk/download/).
 
