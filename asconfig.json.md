@@ -111,6 +111,8 @@ Specify command line options to instruct the compiler how to build the project.
 }
 ```
 
+See [Compiler Options](#compiler-options) below for complete details.
+
 ### "additionalOptions"
 
 Additional options to send to the compiler, formatted as command line arguments. Useful for testing new compiler options that are not yet supported by the `"compilerOptions"` field of *asconfig.json*.
@@ -120,6 +122,24 @@ Additional options to send to the compiler, formatted as command line arguments.
 	"additionalOptions": "-cool-new-option=true -another-option+=path/to/something"
 }
 ```
+
+### "airOptions"
+
+Specify command line options to instruct the AIR Developer Tool (ADT) how to package an Adobe AIR application.
+
+``` json
+{
+	"airOptions": {
+		"output": "bin/MyApp.air",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "path/to/certificate.p12"
+		}
+	}
+}
+```
+
+See [Adobe AIR Options](#adobe-air-options) below for complete details.
 
 ### "copySourcePathAssets"
 
@@ -527,3 +547,7 @@ Specifies the SWF runtime version. Features requiring a later version of the run
 	"target-player": 21
 }
 ```
+
+## Adobe AIR Options
+
+Documentation in progress! Thank you for your patience.
