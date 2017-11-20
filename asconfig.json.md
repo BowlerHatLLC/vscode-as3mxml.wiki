@@ -5,6 +5,8 @@ Add a file named *asconfig.json* to the root of your project to enable the [Acti
 
 * [Top Level Properties](#top-level-properties)
 * [Compiler Options](#compiler-options)
+  * [SWF Compiler Options](#swf-compiler-options)
+  * [JavaScript Compiler Options](#javascript-compiler-options)
 * [Adobe AIR Options](#adobe-air-options)
 
 ## Examples
