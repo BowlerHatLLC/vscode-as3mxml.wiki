@@ -10,9 +10,9 @@ Sometimes, when trying to use a valid compiler option in the [`compilerOptions`]
 
 Check that the XML namespace in your AIR application descriptor matches the SDK version you are using to compile the SWF. For example, if you are using AIR SDK & Compiler 27 to compile your project, the XML namespace should be `http://ns.adobe.com/air/application/27.0`.
 
-## Debugger will not stop at breakpoints on startup
+## Debugger will not stop at breakpoints on startup with Apache Royale
 
-If you're launching your Apache FlexJS app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
+If you're launching your Apache Royale (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
 
 As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML file:
 
