@@ -2,7 +2,7 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 
 ## Getting Started
 
-* [Install the ActionScript & MXML extension](Install-the-ActionScript-%26-MXML-extension)
+* [Install the ActionScript & MXML extension](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code)
 * [Choose an ActionScript SDK for your workspace](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 * [Build an ActionScript project](Build-an-ActionScript-project-in-Visual-Studio-Code)
 * [Common issues](Common-issues)
