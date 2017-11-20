@@ -1,4 +1,4 @@
-The [NextGen ActionScript extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports building SWF files for Adobe AIR and Flash Player, and it can also build Apache FlexJS applications that run in web browsers without a plugin.
+The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports building SWF files for Adobe AIR and Flash Player, and it can also build Apache FlexJS applications that run in web browsers without a plugin.
 
 To build a project in Visual Studio Code, you will need to [configure your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) and to create an [*asconfig.json*](asconfig.json) file for one of the supported project types.
 
