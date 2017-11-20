@@ -12,7 +12,17 @@ The item in the status bar may display *No SDK* if you haven't selected an SDK f
 
 ## Choose a different SDK
 
-Click the name of the currently selected SDK in the status bar to open the SDK picker. A list of available SDKs will be displayed:
+If the current SDK is displayed 
+
+Open the command palette by going to the **View** menu and selecting **Command Palette...**.
+
+> You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
+
+Run the **ActionScript: Select Workspace SDK** command.
+
+> Alternatively, click the currently selected SDK in the status bar to open the SDK picker.
+
+A list of available SDKs will be displayed:
 
 ![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker.png)
 
