@@ -26,6 +26,8 @@ A list of available SDKs will be displayed:
 
 When you choose one of the SDKs from this list, it will update the [`nextgenas.sdk.framework`](./Extension-settings#nextgenassdkframework) setting in your current workspace. The extension will load the framework from the selected SDK to provide API completion and other code intelligence features for that particular SDK.
 
+> **Tip:** You can also select the workspace SDK by clicking the name of the current SDK in the status bar, if it is currently displayed.
+
 ## Add more SDKs to the list
 
 The first time that you open the SDK picker, you may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder or defined on your `PATH` or `FLEX_HOME` environment variables). You should also see an option that says **Add more SDKs to this list...**. You can select this option to activate an dialog that allows you to select any directory from your computer that contains one or more SDKs.
