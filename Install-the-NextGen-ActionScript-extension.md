@@ -1,1 +1,1 @@
-[This page has moved!](Install-the-ActionScript-%26-MXML-extension)
+[This page has moved!](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code)
