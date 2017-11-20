@@ -2,9 +2,9 @@
 
 Please update [**asconfigc**](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
 
-## The compilerOptions field in asconfig.json is missing a valid option
+## Unknown compiler option error
 
-As a workaround, add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string in *asconfig.json* instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
+Sometimes, when trying to use a valid compiler option in the [`compilerOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#compileroptions) field of *asconfig.json*, a build will fail with an "Unknown compiler option" error. As a workaround, try to add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
 
 ## The AIR Debug Launcher crashes immediately on startup
 
