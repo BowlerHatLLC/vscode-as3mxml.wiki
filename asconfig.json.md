@@ -2,6 +2,11 @@ Add a file named *asconfig.json* to the root of your project to enable the [Acti
 
 > The [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility can also use the same *asconfig.json* file to compile your project from the command line.
 
+
+* [Top Level Properties](#top-level-properties)
+* [Compiler Options](#compiler-options)
+* [Adobe AIR Options](#adobe-air-options)
+
 ## Examples
 
 An example *asconfig.json* file for an Apache FlexJS project appears below:
@@ -36,7 +41,7 @@ Here's another *asconfig.json* file that might be used for a pure ActionScript p
 }
 ```
 
-## Properties
+## Top-Level Properties
 
 ### "config"
 
