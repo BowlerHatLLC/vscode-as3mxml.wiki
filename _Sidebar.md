@@ -18,13 +18,13 @@
 
 ## Debugging
 
-* [JS: Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
-* [JS: Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
-* [JS: Mozilla Firefox](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox)
-* [SWF: AIR Desktop](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [SWF: AIR Mobile](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
+* [SWF: AIR Desktop](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [SWF: Standalone Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
 * [SWF: Embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
+* [JS: Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
+* [JS: Mozilla Firefox](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox)
+* [JS: Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
 
 ## Reference
 
