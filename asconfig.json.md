@@ -53,8 +53,9 @@ The following values for `"config"` are supported:
 * `"flex"` (default)
 * `"air"`
 * `"airmobile"`
-* `"js"` (Apache FlexJS only)
-* `"node"` (Apache FlexJS only)
+* `"royale"` (Apache Royale only)
+* `"js"` (Apache Royale and FlexJS only)
+* `"node"` (Apache Royale and FlexJS only)
 
 ### "type"
 
