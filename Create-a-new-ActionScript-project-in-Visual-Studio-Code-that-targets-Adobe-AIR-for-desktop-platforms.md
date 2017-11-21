@@ -65,13 +65,15 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 
 	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
 
+See [How to build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code) to learn how to run a task to compile the SWF file for your AIR application.
+
 ## Debugging Setup
 
-Please see [How to debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code) for complete details.
+See [How to debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code) for complete details about debugging.
 
 ## Packaging Setup
 
-To export a release build of our AIR application that may be installed by users, we need to configure the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) options. We're going to add a new `airOptions` section in *asconfig.json*:
+To export a release build of our AIR application that may be installed by users, we first need to configure the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) options. We're going to add a new `airOptions` section in *asconfig.json*:
 
 ``` json
 {
@@ -132,7 +134,9 @@ Finally, we may have some files (and folders) to include, including icons and ot
 }
 ```
 
-The `file` property refers to a file (or folder) on your computer's local filesystem. The `path` property is the location where the file will be added to the application package.
+The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the location where it will be added to the application package.
+
+See [How to package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) to learn how run a task to package your application using these new options.
 
 ## Next Steps
 
