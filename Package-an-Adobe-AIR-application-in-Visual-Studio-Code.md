@@ -2,6 +2,12 @@ The [ActionScript & MXML extension for Visual Studio Code](https://nextgenaction
 
 To package an Adobe AIR application in Visual Studio Code, you first need to create an [AIR desktop](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms) project or an [AIR mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms) project.
 
+-----
+
+Under construction!
+
+-----
+
 ## Prerequisites
 
 Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/) version 6 or newer.
@@ -10,13 +16,7 @@ Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility fro
 npm install -g asconfigc
 ```
 
-The extension will use **asconfigc** to read the project's [*asconfig.json*](./asconfig.json) file and run both the compiler and the AIR Developer Tool (adt) using the specified options.
-
------
-
-Under construction!
-
------
+The extension will use **asconfigc** to read the project's [*asconfig.json*](./asconfig.json) file and run both the compiler and the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) using the specified options.
 
 ## AIR Desktop
 
