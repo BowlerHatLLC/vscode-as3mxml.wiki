@@ -37,7 +37,7 @@ Use the following notation to manually configure this task in *.vscode/tasks.jso
 
 ## Adobe AIR tasks
 
-The following tasks package an Adobe AIR application for various platforms.
+The following tasks package Adobe AIR applications for a variety of platforms.
 
 ### Adobe AIR: package debug desktop application (shared runtime)
 
