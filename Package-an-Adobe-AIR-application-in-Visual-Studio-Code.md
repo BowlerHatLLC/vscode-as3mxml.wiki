@@ -2,6 +2,16 @@ The [ActionScript & MXML extension for Visual Studio Code](https://nextgenaction
 
 To package an Adobe AIR application in Visual Studio Code, you first need to create an [AIR desktop](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms) or [AIR mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)  project.
 
+## Prerequisites
+
+Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/) version 6 or newer.
+
+``` bash
+npm install -g asconfigc
+```
+
+The extension will use **asconfigc** to read the project's [*asconfig.json*](./asconfig.json) file and run both the compiler and the AIR Developer Tool (adt) using the specified options.
+
 -----
 
 Under construction!
@@ -18,9 +28,11 @@ A list of available tasks for your current workspace will appear, and you should
 
 ![Screenshot of packaging tasks for AIR desktop in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider-air-desktop.png)
 
-> If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project.
+> If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project, or it may not be configured correctly for a desktop application.
 
 You may choose to package an *.air* file that can be deployed to both Windows or macOS and runs on the shared Adobe AIR runtime, or you create a fully self-contained *captive runtime* bundle for your current operating system that doesn't require Adobe AIR to be installed separately.
+
+The extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
 
 ## AIR Mobile
 
@@ -28,4 +40,14 @@ Start by [creating a new project for an Adobe AIR mobile application](Create-a-n
 
 Go to the **Tasks** menu and select **Run Task...**
 
+A list of available tasks for your current workspace will appear, and you should see several tasks for Adobe AIR.
+
 ![Screenshot of packaging tasks for AIR mobile in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider-air-mobile.png)
+
+> If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project, or it may not be configured correctly for a mobile application.
+
+The extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
+
+## Further Reading
+
+* [Visual Studio Code: Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
