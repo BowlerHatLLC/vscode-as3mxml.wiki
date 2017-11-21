@@ -10,7 +10,7 @@ Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility fro
 npm install -g asconfigc
 ```
 
-The extension will use **asconfigc** to read the project's [*asconfig.json*](./asconfig.json) file and run the compiler using the specified options.
+The extension will use **asconfigc** to read the project's [*asconfig.json*](./asconfig.json) file and run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the specified options.
 
 ## Quick build
 
