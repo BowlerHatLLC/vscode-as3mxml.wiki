@@ -1,4 +1,4 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) automatically provides a number of tasks to build your projects.
+The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) automatically provides a number of tasks to build various types of projects.
 
 ## Compile tasks
 
