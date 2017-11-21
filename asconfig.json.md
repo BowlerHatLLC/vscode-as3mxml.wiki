@@ -83,7 +83,7 @@ The following values for `"type"` are supported:
 
 ### "files"
 
-The specified files will be compiled into the output, including all of their dependencies. For a project of type "`app`", this field must contain the main class as the final item.
+The specified source files will be compiled into the output, including all of their dependencies. For a project of type "`app`", the final item in this array must be the entry point of the application (the main class).
 
 ``` json
 {
@@ -92,6 +92,8 @@ The specified files will be compiled into the output, including all of their dep
 	]
 }
 ```
+
+The `files` property is for source files only (*.as* and *.mxml* files). If you are building an Adobe AIR application and you want to include extra asset files in your package, they should not be added here. See [Adobe AIR options](#adobe-air-options) for details about how to include extra asset files with your application.
 
 ### "application"
 
