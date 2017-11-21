@@ -1,5 +1,7 @@
 Learn to set up a project in Visual Studio Code to create an Adobe AIR application that runs on desktop operating systems, including Windows and macOS.
 
+## Development Setup
+
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
@@ -17,8 +19,7 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 			"output": "bin/Main.swf"
 		},
 		"application": "src/Main-app.xml",
-		"files":
-		[
+		"files": [
 			"src/Main.as"
 		]
 	}
@@ -64,8 +65,77 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 
 	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
 
+## Debugging Setup
+
+Please see [How to debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code) for complete details.
+
+## Packaging Setup
+
+To export a release build of our AIR application that may be installed by users, we need to configure the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) options. We're going to add a new `airOptions` section in *asconfig.json*:
+
+``` json
+{
+	"config": "air",
+	"compilerOptions": {
+		"output": "bin/Main.swf"
+	},
+	"application": "src/Main-app.xml",
+	"files": [
+		"src/Main.as"
+	],
+	"airOptions": {
+	}
+}
+```
+
+First, we need to specify the output path for the *.air* file:
+
+``` json
+"airOptions": {
+	"output": "bin/Main.air"
+}
+```
+
+Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html), such as the type of certificate and its path on the filesystem:
+
+``` json
+"airOptions": {
+	"output": "bin/Main.air",
+	"signingOptions": {
+		"storetype": "pkcs12",
+		"keystore": "path/to/certificate.p12"
+	}
+}
+```
+
+> **Note:** We don't specify the certificate password in *asconfig.json*. We'll be asked for the password later!
+
+Finally, we may have some files (and folders) to include, including icons and other assets:
+
+``` json
+"airOptions": {
+	"output": "bin/Main.air",
+	"signingOptions": {
+		"storetype": "pkcs12",
+		"keystore": "path/to/certificate.p12"
+	},
+	"files": [
+		{
+			"file": "icons/icon48.png",
+			"path": "icon48.png"
+		},
+		{
+			"file": "icons/icon128.png",
+			"path": "icon128.png"
+		}
+	]
+}
+```
+
+The `file` property refers to a file (or folder) on your computer's local filesystem. The `path` property is the location where the file will be added to the application package.
+
 ## Next Steps
 
 * [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
-* [Debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
+* [Debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
