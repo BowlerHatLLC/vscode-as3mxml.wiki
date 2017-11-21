@@ -9,7 +9,8 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 
 ## Project Types
 
-* [Create a project that targets Adobe AIR](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR)
+* [Create a project that targets Adobe AIR (Mobile)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)
+* [Create a project that targets Adobe AIR (Desktop)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms)
 * [Create a project that targets Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
 * [Create a project that targets the FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS)
 * [Create a project that targets HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
