@@ -26,7 +26,7 @@ A list of available tasks for your current workspace will appear, and you should
 
 You may choose to package an *.air* file that can be deployed to both Windows or macOS and runs on the shared Adobe AIR runtime, or you create a fully self-contained *captive runtime* bundle for your current operating system that doesn't require Adobe AIR to be installed separately.
 
-The extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
+When you select a task, the extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
 
 ## AIR Mobile
 
@@ -42,7 +42,7 @@ A list of available tasks for your current workspace will appear, and you should
 
 You may choose to package an application for either Android or iOS. A debug build can be configured to attach to the debugger in Visual Studio Code over either wi-fi or USB while the app is running on a mobile device. Packaging a release build produces an application that may be published to app stores.
 
-The extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
+When you select a task, the extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
 
 ## Further Reading
 
