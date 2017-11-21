@@ -97,7 +97,7 @@ The `files` property is for source files only (*.as* and *.mxml* files). If you 
 
 ### "application"
 
-Optional path to an Adobe AIR application descriptor file. The descriptor's `<content>` element will be populated, and the file will be copied into the output directory.
+Optional path to an Adobe AIR application descriptor file. The descriptor's `<content>` element will be automatically populated, and the file will be copied into the output directory.
 
 ``` json
 {
@@ -126,7 +126,7 @@ See [Compiler Options](#compiler-options) below for complete details.
 
 ### "additionalOptions"
 
-Additional options to send to the compiler, formatted as command line arguments. Useful for testing new compiler options that are not yet supported by the `"compilerOptions"` field of *asconfig.json*.
+Additional options to send to the compiler, formatted as command line arguments. Useful for testing new or advanced compiler options that are not yet supported within the `compilerOptions` field of *asconfig.json*.
 
 ``` json
 {
