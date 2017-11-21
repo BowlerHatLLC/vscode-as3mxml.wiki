@@ -69,9 +69,9 @@ Use the following notation to manually configure this task in *.vscode/tasks.jso
 
 ### Adobe AIR: package release macOS application (captive runtime)
 
-Produces an *.app* file suitable for distribution to end users. The application is fully self-contained, and end users do not need to install Adobe AIR separately.
+Produces an *.app* file suitable for distribution to end users on the macOS operating system. The application is fully self-contained, and end users do not need to install Adobe AIR separately.
 
-This task is only available on a computer running the macOS operating system. Developers cannot run this task on Windows.
+This task is only available on a computer running macOS. Developers cannot run this task on Windows.
 
 Use the following notation to manually configure this task in *.vscode/tasks.json*:
 
@@ -85,9 +85,9 @@ Use the following notation to manually configure this task in *.vscode/tasks.jso
 
 ### Adobe AIR: package release Windows application (captive runtime)
 
-Produces an *.exe* file suitable for distribution to end users. The application is fully self-contained, and end users do not need to install Adobe AIR separately.
+Produces an *.exe* file suitable for distribution to end users on the Windows operating system. The application is fully self-contained, and end users do not need to install Adobe AIR separately.
 
-This task is only available on a computer running the Windows operating system. Developers cannot run this task on macOS.
+This task is only available on a computer running Windows. Developers cannot run this task on macOS.
 
 Use the following notation to manually configure this task in *.vscode/tasks.json*:
 
