@@ -68,6 +68,10 @@ If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<
 
 If you need to run a release build, go to the **Tasks** menu and choose **Run Task...**. You will be given the list of all available tasks to choose from.
 
+## Next Steps
+
+* [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
+
 ## Further Reading
 
 * [Visual Studio Code: Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
