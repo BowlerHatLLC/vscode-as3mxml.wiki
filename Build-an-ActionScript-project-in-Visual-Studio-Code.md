@@ -20,7 +20,7 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 A list of available tasks for ActionScript projects will appear, and you can choose between a debug or release build.
 
-![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
+![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
 
 > If you don't see these tasks, you may have forgotten to create an *asconfig.json* file for your project.
 
