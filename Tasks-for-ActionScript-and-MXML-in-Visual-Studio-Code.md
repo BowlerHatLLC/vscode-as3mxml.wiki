@@ -1,8 +1,13 @@
 The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) automatically provides a number of tasks to build various types of projects.
 
+## Table of Contents
+
+* [Compile tasks](#compile-tasks)
+* [Adobe AIR tasks](#adobe-air-tasks)
+
 ## Compile tasks
 
-The following tasks compile an ActionScript project. For projects targeting Adobe AIR or Flash Player, the task will compile a SWF file only. For Apache FlexJS projects, the task will compile by generating JavaScript that can be run without a browser plug-in. To package an Adobe AIR application see [Adobe AIR tasks](#adobe-air-tasks) below.
+The following tasks compile an ActionScript project. For projects targeting Adobe AIR or Flash Player, the task will compile a SWF file only. For Apache FlexJS projects, the task will compile by generating JavaScript that can be run without a browser plug-in.
 
 ### ActionScript: compile debug build
 
