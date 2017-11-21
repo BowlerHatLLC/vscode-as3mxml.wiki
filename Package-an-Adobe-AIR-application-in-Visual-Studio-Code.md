@@ -2,12 +2,6 @@ The [ActionScript & MXML extension for Visual Studio Code](https://nextgenaction
 
 To package an Adobe AIR application in Visual Studio Code, you first need to create an [AIR desktop](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms) project or an [AIR mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms) project.
 
------
-
-Under construction!
-
------
-
 ## Prerequisites
 
 Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/) version 6 or newer.
@@ -45,6 +39,8 @@ A list of available tasks for your current workspace will appear, and you should
 ![Screenshot of packaging tasks for AIR mobile in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider-air-mobile.png)
 
 > If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project, or it may not be configured correctly for a mobile application.
+
+You may choose to package an application for either Android or iOS. A debug build can be configured to attach to the debugger in Visual Studio Code over either wi-fi or USB while the app is running on a mobile device. Packaging a release build produces an application that may be published to app stores.
 
 The extension will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
 
