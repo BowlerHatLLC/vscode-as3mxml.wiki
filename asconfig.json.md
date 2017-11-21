@@ -79,7 +79,7 @@ The type of project being built. Defaults to `"app"`.
 The following values for `"type"` are supported:
 
 * `"app"` - an application
-* `"lib"` - a library
+* `"lib"` - a library (SWC)
 
 ### "files"
 
