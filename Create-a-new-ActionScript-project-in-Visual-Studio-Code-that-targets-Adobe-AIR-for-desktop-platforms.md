@@ -73,7 +73,7 @@ See [How to debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-a
 
 ## Packaging Setup
 
-To export a release build of our AIR application that may be installed by users, we first need to configure the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) options. We're going to add a new `airOptions` section in [*asconfig.json*](asconfig.json):
+To export a release build of our AIR application that may be installed by users, we first need to configure the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) options. We're going to add a new [`airOptions`](asconfig.json#adobe-air-options) section in [*asconfig.json*](asconfig.json):
 
 ``` json
 {
