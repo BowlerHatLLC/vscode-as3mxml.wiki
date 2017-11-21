@@ -66,12 +66,9 @@ If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<
 
 1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). You will no longer be prompted to choose between a debug and release build.
 
-If you need to run a release build, go to the **Tasks** menu and choose **Run Task...**. You will be given the list of all available tasks to choose from.
-
-## Next Steps
-
-* [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
+If you need to create a release build instead, go to the **Tasks** menu and choose **Run Task...**. You will be given the list of all available tasks to choose from.
 
 ## Further Reading
 
+* [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
 * [Visual Studio Code: Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
