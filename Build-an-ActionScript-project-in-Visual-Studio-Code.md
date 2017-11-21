@@ -66,7 +66,9 @@ If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<
 
 1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). You will no longer be prompted to choose between a debug and release build.
 
-If you need to create a release build instead, go to the **Tasks** menu and choose **Run Task...**. You will be given the list of all available tasks to choose from.
+## Release builds and all other tasks
+
+After you've made compiling a debug build your default task, you may still occasionally need to run other tasks, such as compiling a release build or [packaging an Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). To see the complete list of tasks again, go to the **Tasks** menu and choose **Run Task...**.
 
 ## Further Reading
 
