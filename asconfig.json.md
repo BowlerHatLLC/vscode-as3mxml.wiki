@@ -651,7 +651,93 @@ See [Signing Options](#signing-options) below for complete details.
 
 ## iOS Options
 
-**UNDER CONSTRUCTION**
+The following Adobe AIR options apply to iOS only, and they must be specified in the `ios` field of the `airOptions` section.
+
+### "embedBitcode"
+
+Specify whether to embed iOS bitcode or not.
+
+``` json
+"airOptions": {
+	"ios": {
+		"embedBitcode": true
+	}
+}
+```
+
+### "hideAneLibSymbols"
+
+Specify whether iOS ANE library symbols are visible only to that library's sources or globally.
+
+``` json
+"airOptions": {
+	"ios": {
+		"hideAneLibSymbols": true
+	}
+}
+```
+
+### "sampler"
+
+Enables the telemetry-based ActionScript sampler in iOS applications.
+
+``` json
+"airOptions": {
+	"ios": {
+		"sampler": true
+	}
+}
+```
+
+### "connect"
+
+Specifies if the app will attempt to connect to a remote debugger (usually over Wi-Fi). Set to true or false, or optionally specify the host string of the computer running the debugger.
+
+``` json
+"airOptions": {
+	"ios": {
+		"connect": true
+	}
+}
+```
+
+For a debug build, `connect` defaults to `true`, unless another value for `connect` or `listen` is provided to override the default behavior.
+
+### "listen"
+
+Specifies if the app will listen for an incoming connection to a debugger over USB. Set to true or false, or optionally specify the port to listen on.
+
+``` json
+"airOptions": {
+	"ios": {
+		"listen": true
+	}
+}
+```
+
+### "platformsdk"
+
+The path to the iOS SDK.
+
+``` json
+"airOptions": {
+	"ios": {
+		"listen": true
+	}
+}
+```
+
+### "target"
+
+The package target for iOS.
+
+``` json
+"airOptions": {
+	"ios": {
+		"target": "ipa-app-store"
+	}
+}
+```
 
 ## Android Options
 
