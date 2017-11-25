@@ -10,10 +10,10 @@ Add a file named *asconfig.json* to the root of your project to enable the [Acti
   * [SWF Compiler Options](#swf-compiler-options)
   * [JavaScript Compiler Options](#javascript-compiler-options)
 * [Adobe AIR Options](#adobe-air-options)
-  * [Signing Options](#signing-options)
   * [iOS Options](#ios-options)
   * [Android Options](#android-options)
   * [Desktop Options](#desktop-options)
+  * [Signing Options](#signing-options)
 
 ## Examples
 
@@ -118,7 +118,7 @@ Specify command line options to instruct the compiler how to build the project.
 ``` json
 {
 	"compilerOptions": {
-		"debug": true,
+		"output": "bin/MyApp.swf",
 		"library-path": [
 			"libs"
 		]
@@ -286,7 +286,7 @@ The path where the generated output should be saved.
 
 ``` json
 "compilerOptions": {
-	"output": "bin"
+	"output": "bin/MyApp.swf"
 }
 ```
 
@@ -571,7 +571,7 @@ One or more sets of Adobe AIR options may be specified. If only one set of optio
 
 ``` json
 {
-	"airOptions: {
+	"airOptions": {
 		"output": "bin/MyApp.air",
 		"signingOptions": {
 			"keystore": "certificate.p12",
@@ -585,7 +585,7 @@ If required, you may specify Adobe AIR options for each platform separately:
 
 ``` json
 {
-	"airOptions: {
+	"airOptions": {
 		"ios": {
 			"output": "bin/MyApp.ipa",
 			"signingOptions": {
@@ -647,7 +647,7 @@ Specify signing options to instruct the compiler how to sign the application pac
 }
 ```
 
-See [Compiler Options](#compiler-options) below for complete details.
+See [Signing Options](#signing-options) below for complete details.
 
 ## Signing Options
 
@@ -675,7 +675,7 @@ If required, you may specify different signing options for debug and release bui
 			"debug": {
 				"keystore": "debug_certificate.p12",
 				"storetype": "pkcs12"
-			}
+			},
 			"release": {
 				"keystore": "release_certificate.p12",
 				"storetype": "pkcs12"
