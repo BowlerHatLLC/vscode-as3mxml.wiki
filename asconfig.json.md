@@ -12,7 +12,6 @@ Add a file named *asconfig.json* to the root of your project to enable the [Acti
 * [Adobe AIR Options](#adobe-air-options)
   * [iOS Options](#ios-options)
   * [Android Options](#android-options)
-  * [Desktop Options](#desktop-options)
   * [Signing Options](#signing-options)
 
 ## Examples
@@ -729,23 +728,91 @@ The path to the iOS SDK.
 
 ### "target"
 
-The package target for iOS.
+The package target for iOS. Defaults to `ipa-debug` for debug builds and `ipa-app-store` for release builds.
 
 ``` json
 "airOptions": {
 	"ios": {
-		"target": "ipa-app-store"
+		"target": "ipa-ad-hoc"
 	}
 }
 ```
 
 ## Android Options
 
-**UNDER CONSTRUCTION**
+### "arch"
 
-## Desktop Options
+Specifies the CPU architecture to target on Android.
 
-**UNDER CONSTRUCTION**
+``` json
+"airOptions": {
+	"android": {
+		"arch": "x86"
+	}
+}
+```
+
+### "airDownloadURL"
+
+Specifies an alternate URL for downloading and installing the AIR runtime on Android devices.
+
+``` json
+"airOptions": {
+	"android": {
+		"airDownloadURL": "http://www.amazon.com/gp/mas/dl/android?p=com.adobe.air"
+	}
+}
+```
+
+### "connect"
+
+Specifies if the app will attempt to connect to a remote debugger (usually over Wi-Fi). Set to true or false, or optionally specify the host string of the computer running the debugger.
+
+``` json
+"airOptions": {
+	"android": {
+		"connect": true
+	}
+}
+```
+
+For a debug build, `connect` defaults to `true`, unless another value for `connect` or `listen` is provided to override the default behavior.
+
+### "listen"
+
+Specifies if the app will listen for an incoming connection to a debugger over USB. Set to true or false, or optionally specify the port to listen on.
+
+``` json
+"airOptions": {
+	"android": {
+		"listen": true
+	}
+}
+```
+
+### "platformsdk"
+
+The path to the Android SDK.
+
+``` json
+"airOptions": {
+	"android": {
+		"listen": true
+	}
+}
+```
+
+### "target"
+
+The package target for Android. Defaults to `apk-debug` for debug builds and `apk-captive-runtime` for release builds.
+
+``` json
+"airOptions": {
+	"android": {
+		"target": "apk-profile"
+	}
+}
+```
 
 ## Signing Options
 
