@@ -649,6 +649,18 @@ Specify signing options to instruct the compiler how to sign the application pac
 
 See [Signing Options](#signing-options) below for complete details.
 
+## iOS Options
+
+**UNDER CONSTRUCTION**
+
+## Android Options
+
+**UNDER CONSTRUCTION**
+
+## Desktop Options
+
+**UNDER CONSTRUCTION**
+
 ## Signing Options
 
 Specifies signing options for an Adobe AIR application, such as the path to a certificate file and its type. For complete details about each of the available options, see [ADT code signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) in the official Adobe AIR documentation.
