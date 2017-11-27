@@ -10,7 +10,7 @@ Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility fro
 npm install -g asconfigc
 ```
 
-The ActionScript & MXML extension will run **asconfigc**, which reads the project's [*asconfig.json*](./asconfig.json) file and run both the compiler and the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the specified options.
+Visual Studio Code will run **asconfigc**, which reads the project's [*asconfig.json*](./asconfig.json) file and run both the compiler and the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the specified options.
 
 ## AIR Desktop
 
