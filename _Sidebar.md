@@ -21,6 +21,7 @@
 ## Debugging
 
 * [SWF: AIR Mobile (Simulator)](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
+* [SWF: AIR Mobile (Device)](Debug-an-Adobe-AIR-application-running-on-a-mobile-device-with-Visual-Studio-Code)
 * [SWF: AIR Desktop](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [SWF: Standalone Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
 * [SWF: Embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
