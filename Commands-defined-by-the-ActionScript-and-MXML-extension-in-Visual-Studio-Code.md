@@ -1,4 +1,4 @@
-The following commands are available in Visual Studio Code's command palette. You can open the command palette by going to the **View** menu and selecting **Command Palette...**.
+[ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) contributes the following commands to Visual Studio Code's command palette. You can open the command palette by going to the **View** menu and selecting **Command Palette...**.
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
 
@@ -8,7 +8,7 @@ Opens the [ActionScript SDK picker](Choose-an-ActionScript-SDK-for-the-current-w
 
 ## ActionScript: Organize Imports
 
-Organizes the imports in the currently opened file.
+If an *.as* or *.mxml* file is currently open, organize that file's imports.
 
 ## ActionScript: Restart ActionScript/MXML Server
 
