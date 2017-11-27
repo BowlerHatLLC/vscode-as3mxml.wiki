@@ -41,6 +41,8 @@ Before debugging a SWF file, you will need to download a special version of the 
 	}
 	```
 
+	We'll be using the **Launch SWF** debug configuration in a moment.
+
 1. [Run the build task](Build-an-ActionScript-project-in-Visual-Studio-Code) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
 1. Open Visual Studio Code's **Debug** pane. Ensure that the **Launch SWF** configuration is selected, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
