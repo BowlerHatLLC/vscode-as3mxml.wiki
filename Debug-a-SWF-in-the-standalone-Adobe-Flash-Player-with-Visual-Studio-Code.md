@@ -6,9 +6,9 @@ Before debugging a SWF file, you will need to download a special version of the 
 
 1. Create a new ActionScript project targeting [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player).
 
-1. In Visual Studio Code, open the command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
+1. In Visual Studio Code, open the **View** menu and select **Debug**. Alternatively, click the debug icon on the sidebar, or use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> on macOS).
 
-1. Type `launch` and select **Debug: Open launch.json**.
+1. Click the gear ⚙︎ icon to configure the launch configurations for your workspace.
 
 1. When prompted to **Select Environment**, choose **SWF**.
 
