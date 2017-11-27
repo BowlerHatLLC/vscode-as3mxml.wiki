@@ -41,7 +41,7 @@
 
 1. Install the Adobe AIR application on your iOS or Android device. You may use the [Adobe AIR ADT installApp command](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html) from the command line. Alternatively, iOS apps may be installed from Xcode on a computer running macOS.
 
-1. Open Visual Studio Code's **Debug** pane. Ensure that the **Attach SWF** configuration is selected, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Ensure that the **Attach SWF** configuration is selected is the **Debug** sidebar, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
 1. Launch your application on the iOS or Android device. If you prefer, you may use the [Adobe AIR ADT launchApp command](https://help.adobe.com/en_US/air/build/WS901d38e593cd1bac1e63e3d128fc240122-7ff8.html) from the command line.
 
