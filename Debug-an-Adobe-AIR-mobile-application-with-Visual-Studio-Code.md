@@ -14,7 +14,7 @@
 
 1. A new editor will open with a *launch.json* file that looks something like this:
 
-	```
+	``` json5
 	{
 		// Use IntelliSense to learn about possible SWF debug attributes.
 		// Hover to view descriptions of existing attributes.
@@ -37,7 +37,7 @@
 
 1. Specify some extra launch configuration options to simulate a mobile device in the AIR Debug Launcher:
 
-	```
+	``` json5
 	{
 		"type": "swf",
 		"request": "launch",
@@ -84,7 +84,7 @@ In the following *tasks.json*, the default build task has a `"build-debug"` iden
 
 Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
 
-``` json
+``` json5
 {
 	"type": "swf",
 	"request": "launch",
