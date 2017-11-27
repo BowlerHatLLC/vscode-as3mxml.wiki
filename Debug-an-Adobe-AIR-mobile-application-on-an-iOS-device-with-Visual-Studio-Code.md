@@ -35,7 +35,7 @@
 	}
 	```
 
-	We'll be using the **Attach SWF** launch configuration.
+	We'll be using the **Attach SWF** launch configuration in a moment.
 
 1. [Package the Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). It should be a debug build for iOS.
 
