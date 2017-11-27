@@ -10,9 +10,9 @@
 
 	This will allow you to debug using the original ActionScript code.
 
-1. Open the Visual Studio Code command palette by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS).
+1. In Visual Studio Code, open the **View** menu and select **Debug**. Alternatively, click the debug icon on the sidebar, or use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> on macOS).
 
-1. Type `launch` and select **Debug: Open launch.json**.
+1. Click the gear ⚙︎ icon to configure the launch configurations for your workspace.
 
 1. It will ask you to select an environment. Select **NextGenAS Node.js**.
 
