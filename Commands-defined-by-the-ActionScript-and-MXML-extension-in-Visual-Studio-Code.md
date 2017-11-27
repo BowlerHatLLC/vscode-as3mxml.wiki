@@ -9,3 +9,7 @@ Opens the [ActionScript SDK picker](Choose-an-ActionScript-SDK-for-the-current-w
 ## ActionScript: Organize Imports
 
 Organizes the imports in the currently opened file.
+
+## ActionScript: Restart ActionScript/MXML Server
+
+Restarts the ActionScript/MXML language server and reloads your projects from scratch. If something goes wrong with any of the code intelligence features in the extension, running this command may fix the issue.
