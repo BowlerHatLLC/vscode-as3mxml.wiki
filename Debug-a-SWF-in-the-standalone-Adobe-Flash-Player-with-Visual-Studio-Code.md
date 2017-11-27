@@ -20,7 +20,7 @@ Before debugging a SWF file, you will need to download a special version of the 
 
 1. A new editor will open with a *launch.json* file that looks something like this:
 
-	```
+	``` json5
 	{
 		// Use IntelliSense to learn about possible SWF debug attributes.
 		// Hover to view descriptions of existing attributes.
@@ -30,14 +30,16 @@ Before debugging a SWF file, you will need to download a special version of the 
 			{
 				"type": "swf",
 				"request": "launch",
-				"name": "Launch SWF",
-				"program": "bin/MyProject.swf"
+				"name": "Launch SWF"
+			},
+			{
+				"type": "swf",
+				"request": "attach",
+				"name": "Attach SWF"
 			}
 		]
 	}
 	```
-
-	The `program` field in *launch.json* should be populated automatically, based on the `output` compiler option or the name of the main class name specified in [*asconfig.json*](asconfig.json).
 
 1. [Run the build task](Build-an-ActionScript-project-in-Visual-Studio-Code) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
@@ -72,8 +74,13 @@ In the following *tasks.json*, the default build task has a `"build-debug"` iden
 
 Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
 
-``` json
-"preLaunchTask": "build-debug"
+``` json5
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"preLaunchTask": "build-debug"
+}
 ```
 
 ## Launch in a specific version of standalone Adobe Flash Player
