@@ -24,14 +24,16 @@
 			{
 				"type": "swf",
 				"request": "launch",
-				"name": "Launch SWF",
-				"program": "bin/MyProject-app.xml"
+				"name": "Launch SWF"
+			},
+			{
+				"type": "swf",
+				"request": "attach",
+				"name": "Attach SWF"
 			}
 		]
 	}
 	```
-
-	The `program` field in *launch.json* should be populated automatically, based on the `application` field specified in [*asconfig.json*](asconfig.json).
 
 1. Specify some extra launch configuration options to simulate a mobile device in the AIR Debug Launcher:
 
@@ -40,7 +42,6 @@
 		"type": "swf",
 		"request": "launch",
 		"name": "Launch SWF",
-		"program": "bin/MyProject-app.xml",
 		"profile": "mobileDevice",
 		"screensize": "iPhoneRetina",
 		"screenDPI": 326,
@@ -84,7 +85,12 @@ In the following *tasks.json*, the default build task has a `"build-debug"` iden
 Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
 
 ``` json
-"preLaunchTask": "build-debug"
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"preLaunchTask": "build-debug"
+}
 ```
 
 ## Further Reading
