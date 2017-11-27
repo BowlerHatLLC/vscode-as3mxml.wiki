@@ -14,7 +14,7 @@
 
 1. A new editor will open with a *launch.json* file that looks something like this:
 
-	```
+	``` json5
 	{
 		// Use IntelliSense to learn about possible SWF debug attributes.
 		// Hover to view descriptions of existing attributes.
@@ -24,14 +24,16 @@
 			{
 				"type": "swf",
 				"request": "launch",
-				"name": "Launch SWF",
-				"program": "bin/MyProject-app.xml"
+				"name": "Launch SWF"
+			},
+			{
+				"type": "swf",
+				"request": "attach",
+				"name": "Attach SWF"
 			}
 		]
 	}
 	```
-
-	The `program` field in *launch.json* should be populated automatically, based on the `application` field specified in [*asconfig.json*](asconfig.json).
 
 1. [Run the build task](Build-an-ActionScript-project-in-Visual-Studio-Code) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
@@ -66,8 +68,13 @@ In the following *tasks.json*, the default build task has a `"build-debug"` iden
 
 Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
 
-``` json
-"preLaunchTask": "build-debug"
+``` json5
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"preLaunchTask": "build-debug"
+}
 ```
 
 ## Further Reading
