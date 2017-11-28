@@ -163,7 +163,7 @@ Finally, we may have some files (and folders) to add to the package, including i
 
 The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the directory where it will be added to the application package. We'll add these icons to the root of the package.
 
-> Unlike the previous Adobe AIR options, we didn't place `files` inside the `android` or `ios` sections. We could have done that, if each platform needed a different set of assets. However, in many cases, the same assets are included on all platforms.
+> Unlike the previous Adobe AIR options, we didn't place `files` inside the `android` or `ios` sections. We could have done that, if each platform needed a different set of assets. However, in many cases, the same assets should be included on all platforms.
 
 See [How to package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) to learn how run a task to package your application using these new options.
 
