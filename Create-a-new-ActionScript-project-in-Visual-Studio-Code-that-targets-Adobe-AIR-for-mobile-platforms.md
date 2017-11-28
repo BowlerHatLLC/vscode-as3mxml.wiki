@@ -1,5 +1,7 @@
 Learn to set up a project in Visual Studio Code to create an Adobe AIR application that runs on mobile operating systems, including Android and iOS.
 
+## Development Setup
+
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
@@ -63,6 +65,107 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 	```
 
 	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
+
+## Debugging Setup
+
+See the following pages for complete details about debugging:
+
+* [Debug an Adobe AIR mobile application in the simulator](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
+* [Debug an Adobe AIR mobile application on an iOS or Android device](Debug-an-Adobe-AIR-application-running-on-a-mobile-device-with-Visual-Studio-Code)
+
+## Packaging Setup
+
+To export a release build of our AIR application that may be submitted to app stores, we first need to configure the [AIR Developer Tool (adt)](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7fd9.html) options. We're going to add a new [`airOptions`](asconfig.json#adobe-air-options) section in [*asconfig.json*](asconfig.json):
+
+``` json
+{
+	"config": "airmobile",
+	"compilerOptions": {
+		"output": "bin/Main.swf"
+	},
+	"application": "src/Main-app.xml",
+	"files": [
+		"src/Main.as"
+	],
+	"airOptions": {
+	}
+}
+```
+
+First, we need to specify the output path for the Android *.apk* and iOS *.ipa* files:
+
+``` json
+"airOptions": {
+	"android": {
+		"output": "bin/Main.apk"
+	},
+	"ios": {
+		"output": "bin/Main.ipa"
+	}
+}
+```
+
+When a project targets multiple platforms, you may create separate sections for each platform to specify different options. In this case, we create separate `android` and `ios` sections since the output file names must be different.
+
+Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html), such as the type of certificate and its path on the filesystem:
+
+``` json
+"airOptions": {
+	"android": {
+		"output": "bin/Main.apk",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "android_certificate.p12"
+		}
+	},
+	"ios": {
+		"output": "bin/Main.ipa",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "ios_certificate.p12"
+		}
+	}
+}
+```
+
+> **Note:** We don't specify the certificate password in *asconfig.json*. We'll be asked for the password later!
+
+Finally, we may have some files (and folders) to add to the package, including icons and other assets.
+
+``` json
+"airOptions": {
+	"android": {
+		"output": "bin/Main.apk",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "android_certificate.p12"
+		}
+	},
+	"ios": {
+		"output": "bin/Main.ipa",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "ios_certificate.p12"
+		}
+	},
+	"files": [
+		{
+			"file": "icons/icon48.png",
+			"path": "."
+		},
+		{
+			"file": "icons/icon128.png",
+			"path": "."
+		}
+	]
+}
+```
+
+The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the directory where it will be added to the application package. We'll add these icons to the root of the package.
+
+> Unlike the previous Adobe AIR options, we didn't place `files` inside the `android` or `ios` sections. We could have done that, if each platform needed a different set of assets. However, in many cases, the same assets are included on all platforms.
+
+See [How to package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) to learn how run a task to package your application using these new options.
 
 ## Next Steps
 
