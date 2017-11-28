@@ -112,7 +112,7 @@ Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/
 
 > **Note:** We don't specify the certificate password in *asconfig.json*. We'll be asked for the password later!
 
-Finally, we may have some files (and folders) to include, including icons and other assets:
+Finally, we may have some files (and folders) to add to the package, including icons and other assets:
 
 ``` json
 "airOptions": {
@@ -124,17 +124,17 @@ Finally, we may have some files (and folders) to include, including icons and ot
 	"files": [
 		{
 			"file": "icons/icon48.png",
-			"path": "icon48.png"
+			"path": "."
 		},
 		{
 			"file": "icons/icon128.png",
-			"path": "icon128.png"
+			"path": "."
 		}
 	]
 }
 ```
 
-The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the location where it will be added to the application package.
+The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the directory where it will be added to the application package.
 
 See [How to package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) to learn how run a task to package your application using these new options.
 
