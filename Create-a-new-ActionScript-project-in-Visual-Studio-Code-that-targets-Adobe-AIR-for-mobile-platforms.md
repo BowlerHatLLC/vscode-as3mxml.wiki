@@ -51,14 +51,14 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 1. Inside *src*, create an [AIR application descriptor](http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html) file named *Main-app.xml*. AIR application descriptors may be configured with [many more elements](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f2fea1812938a6e463-8000.html), but you can use the following simple content as a starting point:
 
 	``` xml
-	<?xml version="1.0" encoding="utf-8" ?> 
-	<application xmlns="http://ns.adobe.com/air/application/24.0"> 
-		<id>com.example.Main</id> 
-		<versionNumber>0.0.0</versionNumber> 
-		<filename>Main</filename> 
-		<name>Main</name> 
+	<?xml version="1.0" encoding="utf-8" ?>
+	<application xmlns="http://ns.adobe.com/air/application/24.0">
+		<id>com.example.Main</id>
+		<versionNumber>0.0.0</versionNumber>
+		<filename>Main</filename>
+		<name>Main</name>
 		<initialWindow>
-			<content>[Path to content will be replaced by asconfigc]</content> 
+			<content>[Path to content will be replaced by asconfigc]</content>
 			<visible>true</visible>
 		</initialWindow>
 	</application>
