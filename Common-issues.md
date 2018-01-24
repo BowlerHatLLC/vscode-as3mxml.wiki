@@ -8,6 +8,14 @@ Sometimes, when trying to use a compiler option in the [`compilerOptions`](https
 
 As a workaround, try to add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
 
+## "Error: The actionscript task detection didn't contribute a task for the following configuration" error
+
+This error may be displayed by Visual Studio Code for the following reasons:
+
+* The current workspace may not have an ActionScript SDK configured, or the currently selected SDK is invalid. [Choose a different ActionScript SDK for the current workspace](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code).
+
+* The chosen task may be misconfigured in your workspace's *tasks.json* file. Learn how to [build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code).
+
 ## The AIR Debug Launcher crashes immediately on startup
 
 Check that the XML namespace in your AIR application descriptor matches the SDK version you are using to compile the SWF. For example, if you are using AIR SDK & Compiler 27 to compile your project, the XML namespace should be `http://ns.adobe.com/air/application/27.0`.
