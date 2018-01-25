@@ -39,9 +39,9 @@ Alternatively, you can use an array of paths, if you happen store SDKs in more t
 
 ### nextgenas.asconfigc.useBundled
 
-**(Advanced)** Indicates if the extension will use the bundled version of **asconfigc** or a different version that is installed on the system path.
+**(Advanced)** Indicates if the extension will use the bundled version of **asconfigc** or a different version that is installed on the system path. Defaults to `true`.
 
-If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asconfigc) installed globally, and you'd prefer to use that version of asconfigc instead of the version that is bundled with the extension, change the value of this setting to `false`.
+If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asconfigc) installed globally, and you'd prefer to use that version of the program instead of the version that is bundled with the extension, change the value of this setting to `false`.
 
 ``` json
 {
