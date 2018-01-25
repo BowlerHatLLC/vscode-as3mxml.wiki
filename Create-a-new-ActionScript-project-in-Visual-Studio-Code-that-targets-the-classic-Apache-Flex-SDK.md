@@ -1,8 +1,6 @@
------
+Learn to set up a project in Visual Studio Code to create an [Apache Flex](https://flex.apache.org/) application that can run on Adobe AIR or Flash Player.
 
-The instructions below explain how to create a project for the classic Apache Flex SDK that runs on the Adobe AIR and Flash Player only. For Apache FlexJS, see [Create a project that targets the FlexJS framework](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS) instead.
-
------
+## Development Setup
 
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
