@@ -1,4 +1,10 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports a variety of SDKs, including the [Adobe AIR SDK & Compiler](http://www.adobe.com/devnet/air/air-sdk-download.html), [Apache Royale](https://royale.apache.org/), the classic [Apache Flex](https://flex.apache.org/) or [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) SDKs, and the [Feathers SDK](https://feathersui.com/sdk/).
+The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports a variety of SDKs, including:
+
+* [Adobe AIR SDK & Compiler](http://www.adobe.com/devnet/air/air-sdk-download.html)
+* [Apache Royale](https://royale.apache.org/)
+* [Apache Flex](https://flex.apache.org/)
+* [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) 
+* [Feathers SDK](https://feathersui.com/sdk/)
 
 > Before choosing an SDK, you must open a folder in Visual Studio Code to use it as your project's workspace. To open a folder, go to the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** view.
 
