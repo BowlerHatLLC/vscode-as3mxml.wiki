@@ -1,14 +1,6 @@
-## "Unknown argument: air" error
-
-If you see this error when trying to [package an Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code), please update [**asconfigc** from npm](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
-
-## "Unknown argument: sdk" error
-
-If you see this error when trying to [build an ActionScript project](Build-an-ActionScript-project-in-Visual-Studio-Code), please update [**asconfigc** from npm](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
-
 ## "Unknown compiler option" error
 
-Sometimes, when trying to use a compiler option in the [`compilerOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#compileroptions) field of *asconfig.json*, a build will fail with an "Unknown compiler option" error. This could happen when trying to use new compiler options (or even advanced ones that are less commonly used).
+Sometimes, when trying to use a compiler option in the [`compilerOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#compileroptions) field of *asconfig.json*, a build will fail with an "Unknown compiler option" error. This could happen if you try to use a new compiler options that the extension doesn't know about (sometimes, even advanced options that are less commonly used may result in this error).
 
 As a workaround, try to add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
 
