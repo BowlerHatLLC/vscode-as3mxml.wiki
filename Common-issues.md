@@ -10,7 +10,7 @@ As a workaround, try to add the option to the [`additionalOptions`](https://gith
 
 ## "Error: The actionscript task detection didn't contribute a task for the following configuration" error
 
-This error may be displayed by Visual Studio Code for the following reasons:
+This error may be displayed by Visual Studio Code for one of the following reasons:
 
 * The current workspace may not have an ActionScript SDK configured, or the currently selected SDK is invalid. [Choose a different ActionScript SDK for the current workspace](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code).
 
