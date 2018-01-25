@@ -1,6 +1,10 @@
 ## "Unknown argument: air" error
 
-If you see this error when trying to [package an Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code), please update [**asconfigc**](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
+If you see this error when trying to [package an Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code), please update [**asconfigc** from npm](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
+
+## "Unknown argument: sdk" error
+
+If you see this error when trying to [build an ActionScript project](Build-an-ActionScript-project-in-Visual-Studio-Code), please update [**asconfigc** from npm](https://www.npmjs.com/package/asconfigc) to version 0.6.0 or newer.
 
 ## "Unknown compiler option" error
 
