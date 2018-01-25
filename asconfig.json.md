@@ -187,15 +187,13 @@ Prints detailed compile times to the standard output. The default value is `true
 
 The generated output of the build will contain extra debug data.
 
-> **Note:** Generally, this option should not be set in *asconfig.json*. Instead pass the `--debug=true` option to the **asconfigc** utility.
-
 ``` json
 "compilerOptions": {
 	"debug": true
 }
 ```
 
-Typically, it's best to omit the `debug` compiler option in *asconfig.json*. Instead, pass the `--debug=true` option to [**asconfigc**](https://www.npmjs.com/package/asconfigc).
+When [building an ActionScript project inside Visual Studio Code](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Build-an-ActionScript-project-in-Visual-Studio-Code), the `debug` compiler option in *asconfig.json* will be ignored because you can choose between debug or release from the list of tasks.
 
 ### "define"
 
