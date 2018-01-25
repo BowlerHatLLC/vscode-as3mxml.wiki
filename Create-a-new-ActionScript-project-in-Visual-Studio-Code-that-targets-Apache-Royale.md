@@ -12,7 +12,7 @@
 	{
 		"compilerOptions": {
 			"targets": [
-				"JSFlex"
+				"JSRoyale"
 			]
 		},
 		"files": [
