@@ -16,6 +16,8 @@ Your workspace's currently selected SDK is displayed on the right side of the st
 
 The item in the status bar may display *No SDK* if you haven't selected an SDK for your workspace, and if no other SDKs were discovered automatically.
 
+![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar-no-sdk.png)
+
 ## Choose a different SDK
 
 Open the command palette by going to the **View** menu and selecting **Command Palette...**.
