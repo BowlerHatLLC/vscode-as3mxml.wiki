@@ -1,3 +1,7 @@
+With [Apache Royale](https://royale.apache.org), you aren't required to use the included framework or even necessarily target web browsers and HTML. You can also create a pure ActionScript project that gives you full access to **Node.js** APIs.
+
+## Development Setup
+
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
