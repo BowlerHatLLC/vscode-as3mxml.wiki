@@ -1,4 +1,6 @@
-With [Apache Royale](https://royale.apache.org), you aren't required to use the included framework. You can also create a pure ActionScript project that gives you full access to the HTML DOM and other web browser APIs.
+With [Apache Royale](https://royale.apache.org), you aren't required to use the included framework. You can also create a pure ActionScript project that gives you full access to the HTML DOM and other web browser APIs. Learn how to create this type of project that runs in web browsers without a plugin.
+
+## Development Setup
 
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
