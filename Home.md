@@ -13,7 +13,7 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 * [Create a project that targets Adobe AIR (Mobile)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)
 * [Create a project that targets Adobe AIR (Desktop)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms)
 * [Create a project that targets Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
-* [Create a project that targets the Apache Royale framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS)
+* [Create a project that targets the Apache Royale framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale)
 * [Create a project that targets HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
 * [Create a project that targets Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Create a project that targets the Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
