@@ -57,7 +57,7 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 		<filename>Main</filename>
 		<name>Main</name>
 		<initialWindow>
-			<content>[Path to content will be replaced by asconfigc]</content>
+			<content>[Path to content will be replaced by Visual Studio Code]</content>
 			<visible>true</visible>
 		</initialWindow>
 	</application>
