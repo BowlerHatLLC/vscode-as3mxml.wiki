@@ -13,7 +13,7 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 * [Create a project that targets Adobe AIR (Mobile)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)
 * [Create a project that targets Adobe AIR (Desktop)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms)
 * [Create a project that targets Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
-* [Create a project that targets the FlexJS framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS)
+* [Create a project that targets the Apache Royale framework](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-FlexJS)
 * [Create a project that targets HTML and JavaScript (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
 * [Create a project that targets Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Create a project that targets the Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
@@ -27,9 +27,9 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 * [Debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [Debug a SWF in the standalone Adobe Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
 * [Debug a SWF embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
-* [Debug an Apache FlexJS project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
-* [Debug an Apache FlexJS project with Mozilla Firefox](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox)
-* [Debug an Apache FlexJS project with Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
+* [Debug an Apache Royale project with Google Chrome](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome)
+* [Debug an Apache Royale project with Mozilla Firefox](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox)
+* [Debug an Apache Royale project with Node.js](Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js)
 
 ## Reference
 
