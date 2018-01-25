@@ -71,7 +71,7 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 
 ### nextgenas.sdk.editor
 
-**(Advanced)** Specifies the folder path of the Apache FlexJS SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
+**(Advanced)** Specifies the folder path of the Apache Royale SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
 
 ``` json
 {
@@ -79,4 +79,4 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 }
 ```
 
-> If you are using a pre-release nightly build of Apache FlexJS, you may need to use the `nextgenas.sdk.editor` setting.
+If you are using a pre-release/nightly build of Apache Royale, you may be required to use the `nextgenas.sdk.editor` setting to avoid compiler errors. Sometimes, new versions of Royale add new compiler options that older versions of compiler may not recognize.
