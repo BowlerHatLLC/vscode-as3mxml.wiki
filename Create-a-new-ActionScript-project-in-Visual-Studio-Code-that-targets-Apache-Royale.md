@@ -1,3 +1,7 @@
+Learn to set up a project in Visual Studio Code to create an [Apache Royale](https://royale.apache.org) application that can be deployed to the web.
+
+## Development Setup
+
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
