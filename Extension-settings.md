@@ -71,7 +71,7 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 
 ### nextgenas.sdk.editor
 
-**(Advanced)** Specifies the folder path of the Apache Royale SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
+**(Advanced)** Specifies the folder path of the [Apache Royale](https://royale.apache.org/) SDK used internally by the extension for code intelligence. Unless you know what you're doing, you should probably set `nextgenas.sdk.framework` instead.
 
 ``` json
 {
