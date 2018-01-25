@@ -1,4 +1,4 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports a variety of SDKs, including the Adobe AIR SDK & Compiler, the classic Apache Flex or Adobe Flex SDKs, Apache FlexJS, and the Feathers SDK.
+The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports a variety of SDKs, including the [Adobe AIR SDK & Compiler](http://www.adobe.com/devnet/air/air-sdk-download.html), the classic [Apache Flex](https://flex.apache.org/) or [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) SDKs, [Apache Royale](https://royale.apache.org/), and the [Feathers SDK](https://feathersui.com/sdk/).
 
 > Before choosing an SDK, you must open a folder in Visual Studio Code to use it as your project's workspace. To open a folder, go to the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** view.
 
@@ -30,7 +30,7 @@ When you choose one of the SDKs from this list, it will update the [`nextgenas.s
 
 ## Add more SDKs to the list
 
-The first time that you open the SDK picker, you may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder or defined on your `PATH` or `FLEX_HOME` environment variables). You should also see an option that says **Add more SDKs to this list...**. You can select this option to activate an dialog that allows you to select any folder from your computer that contains one or more SDKs.
+The first time that you open the SDK picker, you may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder or defined on your `PATH`, `ROYALE_HOME`, or `FLEX_HOME` environment variables). You should also see an option that says **Add more SDKs to this list...**. You can select this option to activate an dialog that allows you to select any folder from your computer that contains one or more SDKs.
 
 Alternatively, you may open Visual Studio Code's settings and modify the [`nextgenas.sdk.searchPaths`](./Extension-settings#nextgenassdksearchpaths) setting manually:
 
