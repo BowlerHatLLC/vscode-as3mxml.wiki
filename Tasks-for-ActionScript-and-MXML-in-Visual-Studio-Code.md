@@ -8,7 +8,7 @@ go to the **Tasks** menu and select **Run Task...**. You may also manually defin
 
 ## Compile tasks
 
-The following tasks compile an ActionScript project. For projects targeting Adobe AIR or Flash Player, the task will compile a SWF file only. For [Apache Royale](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale) projects, the task will compile by generating JavaScript that can be run without a browser plug-in.
+The following tasks compile an ActionScript project. For projects targeting Adobe AIR or Flash Player, the task will compile a SWF file only. For [Apache Royale projects](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale), the task will compile by generating JavaScript that can be run without a browser plug-in.
 
 ### ActionScript: compile debug build
 
