@@ -1,16 +1,6 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports building SWF files for Adobe AIR and Flash Player, and it can also build Apache FlexJS applications that run in web browsers without a plugin.
+The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) supports building SWF files for Adobe AIR and Flash Player, and it can also build [Apache Royale](https://royale.apache.org/) applications that run in web browsers without a plugin.
 
 To build a project in Visual Studio Code, you will need to [configure your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) and to create an [*asconfig.json*](asconfig.json) file for one of the supported project types.
-
-## Prerequisites
-
-Install the [**asconfigc**](https://www.npmjs.com/package/asconfigc) utility from npm. This requires [Node.js](https://nodejs.org/) version 6 or newer.
-
-``` bash
-npm install -g asconfigc
-```
-
-Visual Studio Code will run **asconfigc**, which reads the project's [*asconfig.json*](./asconfig.json) file and run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the specified options.
 
 ## Quick build
 
@@ -24,7 +14,7 @@ A list of available tasks for ActionScript projects will appear, and you can cho
 
 > If you don't see these tasks, you may have forgotten to create an *asconfig.json* file for your project.
 
-The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using [**asconfigc**](https://www.npmjs.com/package/asconfigc).
+The extension will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code).
 
 In the following section, you'll learn how to make one of these options into the default build task so that you don't need to select one every time.
 
