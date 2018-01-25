@@ -8,7 +8,7 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-A list of available tasks for ActionScript projects will appear:
+A list of available tasks for ActionScript projects will appear (you may see some additional tasks too):
 
 ![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
 
