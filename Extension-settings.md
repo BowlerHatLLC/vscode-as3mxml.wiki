@@ -6,7 +6,7 @@ To configure the [ActionScript & MXML extension for Visual Studio Code](https://
 
 ### nextgenas.sdk.framework
 
-Specifies the folder path of the ActionScript SDK used by the current workspace. Supports Apache FlexJS, the Adobe AIR SDK &  Compiler, the Apache Flex SDK, Adobe Flex SDK, and the Feathers SDK.
+Specifies the folder path of the ActionScript SDK used by the current workspace. Supports the [Adobe AIR SDK & Compiler](http://www.adobe.com/devnet/air/air-sdk-download.html), [Apache Royale](https://royale.apache.org/), the classic [Apache Flex](https://flex.apache.org/) or [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) SDKs, and the [Feathers SDK](https://feathersui.com/sdk/).
 
 ``` json
 {
