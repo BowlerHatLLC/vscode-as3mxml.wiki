@@ -37,9 +37,21 @@ Alternatively, you can use an array of paths, if you happen store SDKs in more t
 }
 ```
 
+### nextgenas.asconfigc.useBundled
+
+**(Advanced)** Indicates if the extension will use the bundled version of **asconfigc** or a different version that is installed on the system path.
+
+If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asconfigc) installed globally, and you'd prefer to use that version of asconfigc instead of the version that is bundled with the extension, change the value of this setting to `false`.
+
+``` json
+{
+	"nextgenas.asconfigc.useBundled": false
+}
+```
+
 ### nextgenas.java
 
-If the extension cannot find Java automatically, this setting may be used to specify the exact path to the `java` executable that the extension should use (Note: it must be an executable, and not directory).
+**(Advanced)** If the extension cannot find Java automatically, this setting may be used to specify the exact path to the `java` executable that the extension should use (Note: it must be an executable, and not directory).
 
 On macOS or Linux, you might specify a path like this:
 
