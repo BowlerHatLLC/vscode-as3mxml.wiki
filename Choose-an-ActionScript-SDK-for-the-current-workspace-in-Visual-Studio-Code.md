@@ -50,4 +50,4 @@ Alternatively, you may open Visual Studio Code's settings and modify the [`nextg
 
 ## Next Steps
 
-* [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code) 
+* [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
