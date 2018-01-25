@@ -8,13 +8,15 @@ Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-A list of available tasks for ActionScript projects will appear, and you can choose between a debug or release build.
+A list of available tasks for ActionScript projects will appear:
 
 ![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
 
 > If you don't see these tasks, you may have forgotten to create an *asconfig.json* file for your project.
 
-Visual Studio Code will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the options specified in *asconfig.json*.
+You may choose to compile a debug or release build of your project.
+
+When you select a task, Visual Studio Code will run the compiler from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the options specified in [*asconfig.json*](asconfig.json).
 
 In the following section, you'll learn how to make one of these options into the default build task so that you don't need to select one every time.
 
