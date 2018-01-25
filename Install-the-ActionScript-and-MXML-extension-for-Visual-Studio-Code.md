@@ -11,7 +11,7 @@ Run Visual Studio Code, and follow these steps to install the ActionScript & MXM
 
 1. Open the **Extensions** view.
 1. Search for *ActionScript*.
-1. Look for the *ActionScript & MXML* extension by *Bowler Hat LLC*.
+1. Look for the **ActionScript & MXML** extension by Bowler Hat LLC.
 1. Click the **Install** button.
 
 You will be asked to restart Visual Studio Code, and then you're ready to create your first project.
