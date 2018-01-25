@@ -1,3 +1,7 @@
+Learn to set up a project in Visual Studio Code to create a [Feathers SDK](https://feathersui.com/sdk/) application that can run on Adobe AIR or Flash Player.
+
+## Development Setup
+
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
 1. [Install the Feathers SDK](https://feathersui.com/sdk/download/).
