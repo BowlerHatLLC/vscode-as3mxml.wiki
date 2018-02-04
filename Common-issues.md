@@ -32,3 +32,7 @@ As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web
 The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
 
 Note: The `debugger` statement cannot be used in ActionScript. It must be added in the JavaScript on the HTML page.
+
+## Adobe Flash Builder requires version 1.6 of the Java runtime, but the ActionScript & MXML extension requires Java 1.8 or newer. How can I install both at the same time?
+
+You can safely install multiple versions of Java side by side.
