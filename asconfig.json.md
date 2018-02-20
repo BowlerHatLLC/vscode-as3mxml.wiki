@@ -582,6 +582,18 @@ If required, you may specify Adobe AIR options for each platform separately:
 }
 ```
 
+### "extdir"
+
+One or more specified directories that contain ANE files for native extensions that the application uses. Each ANE file in this directory has the *.ane* filename extension.
+
+``` json
+"airOptions": {
+	"extdir": [
+		"./extensions"
+	]
+}
+```
+
 ### "files"
 
 Additional files to package with the Adobe AIR application. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source path of a file (or directory) to include in the application package. The `path` field refers to the path to the destination directory of the file inside the application package.
