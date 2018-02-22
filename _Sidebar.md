@@ -8,12 +8,12 @@
 
 ## Project Types
 
+* [Adobe AIR (Mobile)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)
+* [Adobe AIR (Desktop)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms)
+* [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
 * [Apache Royale](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale)
 * [HTML and JS (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
 * [Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
-* [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
-* [Adobe AIR (Mobile)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)
-* [Adobe AIR (Desktop)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms)
 * [Feathers SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
 * [Classic Flex SDK](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-classic-Apache-Flex-SDK)
 * [Library (SWC)](Create-a-new-ActionScript-library-project-in-Visual-Studio-Code)
