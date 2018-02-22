@@ -10,7 +10,7 @@ With [Apache Royale](https://royale.apache.org), you aren't required to use the 
 
 1. [Set your workspace's SDK to Apache Royale.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [*asconfig.json*](asconfig.json) in the root folder of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) in the root directory of your project, and add the following content:
 
 	``` json
 	{
