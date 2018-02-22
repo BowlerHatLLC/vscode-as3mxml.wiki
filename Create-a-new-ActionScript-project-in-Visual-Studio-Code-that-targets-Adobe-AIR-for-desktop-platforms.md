@@ -10,7 +10,7 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 
 1. [Choose an ActionScript SDK for your workspace.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [*asconfig.json*](asconfig.json) in the root folder of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) in the root directory of your project, and add the following content:
 
 	``` json
 	{
