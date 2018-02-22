@@ -12,7 +12,7 @@ Learn to set up a project in Visual Studio Code to create an [Apache Flex](https
 
 1. [Set your workspace's SDK to the Flex SDK that you installed.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
-1. Create a file named [*asconfig.json*](asconfig.json) at the root of your project, and add the following content:
+1. Create a file named [*asconfig.json*](asconfig.json) in the root folder of your project, and add the following content:
 
 	``` json
 	{
