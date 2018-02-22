@@ -12,6 +12,8 @@ This error may be displayed by Visual Studio Code for one of the following reaso
 
 * The chosen task may be misconfigured in your workspace's *tasks.json* file. Learn how to [build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code).
 
+* The location where you saved [*asconfig.json*](asconfig.json) may be incorrect. It should be saved in the root directory of your project. Check if you've accidentally placed it in *.vscode/* or another incorrect sub-directory.
+
 ## The AIR Debug Launcher crashes immediately on startup
 
 Check that the XML namespace in your AIR application descriptor matches the SDK version you are using to compile the SWF. For example, if you are using AIR SDK & Compiler 27 to compile your project, the XML namespace should be `http://ns.adobe.com/air/application/27.0`.
