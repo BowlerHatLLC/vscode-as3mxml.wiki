@@ -12,7 +12,7 @@ This error may be displayed by Visual Studio Code for one of the following reaso
 
 * The chosen task may be misconfigured in your workspace's *tasks.json* file. Learn how to [build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code).
 
-* The location where you saved [*asconfig.json*](asconfig.json) may be incorrect. It should be saved in the root directory of your project. Check if you've accidentally placed it in *.vscode/* or another incorrect sub-directory.
+* The location where you saved [*asconfig.json*](asconfig.json) may be incorrect. This file should be saved in the root directory of your project. Check if you've accidentally placed it in *.vscode/* or another incorrect sub-directory.
 
 ## The AIR Debug Launcher crashes immediately on startup
 
