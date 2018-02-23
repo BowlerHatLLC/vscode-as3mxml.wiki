@@ -20,7 +20,7 @@ Check that the XML namespace in your AIR application descriptor matches the SDK 
 
 ## "Invalid version specified: '9.0.124'." compiler error
 
-You may receive this error if the default [`target-player`](asconfig.json#target-player) value in your workspace SDK is targeting a runtime that is older than Adobe Flash Player version 10.1.
+You may receive this error if the default [`target-player`](asconfig.json#target-player) value in your workspace SDK is targeting a runtime that is older than Adobe Flash Player version 10.1. For example, this error may be reported when you select Adobe Flex 3.6 or older as your workspace SDK.
 
 ``` json
 {
