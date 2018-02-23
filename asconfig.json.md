@@ -522,7 +522,7 @@ In a SWF project, determines whether to compile against libraries statically or 
 
 ### "swf-version"
 
-Specifies the SWF file format version. Features requiring a later version of the SWF file format are not compiled into the application. This is different from the target-player version in that it refers to the SWF specification versioning scheme.
+Specifies the SWF file format version. Features requiring a later version of the SWF file format are not compiled into the application. This is different from the [`target-player`](#target-player) version in that it refers to the SWF specification versioning scheme.
 
 ``` json
 "compilerOptions": {
@@ -532,11 +532,11 @@ Specifies the SWF file format version. Features requiring a later version of the
 
 ### "target-player"
 
-Specifies the SWF runtime version. Features requiring a later version of the runtime are not compiled into the application.
+Specifies the Adobe Flash Player runtime version. Features requiring a later version of the runtime are not compiled into the application.
 
 ``` json
 "compilerOptions": {
-	"target-player": 21
+	"target-player": "28.0"
 }
 ```
 
