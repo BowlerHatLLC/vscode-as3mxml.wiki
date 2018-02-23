@@ -18,6 +18,20 @@ This error may be displayed by Visual Studio Code for one of the following reaso
 
 Check that the XML namespace in your AIR application descriptor matches the SDK version you are using to compile the SWF. For example, if you are using AIR SDK & Compiler 27 to compile your project, the XML namespace should be `http://ns.adobe.com/air/application/27.0`.
 
+## "Invalid version specified: '9.0.124'." compiler error
+
+You may receive this error if the default [`target-player`](asconfig.json#target-player) value in your workspace SDK is targeting a runtime that is older than Adobe Flash Player version 10.1.
+
+``` json
+{
+	"compilerOptions": {
+		"target-player": "10.1"
+	}
+}
+```
+
+Your SDK must contain a *playerglobal.swc* file in the appropriate folder in the SDK for the specified `target-player` value. For version 10.1, it should be *frameworks/libs/player/10/playerglobal.swc*.
+
 ## Debugger will not stop at breakpoints on startup with Apache Royale
 
 If you're launching your Apache Royale (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
