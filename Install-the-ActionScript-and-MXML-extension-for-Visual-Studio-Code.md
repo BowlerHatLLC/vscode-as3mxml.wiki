@@ -2,7 +2,7 @@
 
 The [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) has the following minimum requirements:
 
-* [Visual Studio Code 1.18](https://code.visualstudio.com)
+* [Visual Studio Code 1.20](https://code.visualstudio.com)
 * [Java 1.8 runtime](https://java.com/)
 
 ## Installation
