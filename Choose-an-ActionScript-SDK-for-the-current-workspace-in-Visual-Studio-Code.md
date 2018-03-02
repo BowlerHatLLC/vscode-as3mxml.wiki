@@ -44,7 +44,9 @@ Alternatively, you may open Visual Studio Code's settings and modify the [`nextg
 
 ``` json
 {
-	"nextgenas.sdk.searchPaths": "/path/to/downloaded/sdks"
+	"nextgenas.sdk.searchPaths": [
+		"/path/to/downloaded/sdks"
+	]
 }
 ```
 
