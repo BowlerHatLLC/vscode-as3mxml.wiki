@@ -582,6 +582,14 @@ If required, you may specify Adobe AIR options for each platform separately:
 }
 ```
 
+The following platforms are available:
+
+* `android`
+* `ios`
+* `windows`
+* `mac`
+* `air`
+
 ### "extdir"
 
 One or more specified directories that contain ANE files for native extensions that the application uses. Each ANE file in this directory has the *.ane* filename extension.
