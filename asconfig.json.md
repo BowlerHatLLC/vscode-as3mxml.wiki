@@ -593,7 +593,7 @@ The following platforms may have separate options when packaging an Adobe AIR ap
 * `"mac"`
 * `"air"`
 
-On desktop, the `"windows"` and "`mac`" platforms are for captive runtime applications, and the `"air"` platform is for shared runtime applications.
+On desktop, options for the `"windows"` and `"mac"` platforms will be used when packaging captive runtime applications. Options specified for the `"air"` platform will be used when packaging shared runtime applications.
 
 ### "extdir"
 
