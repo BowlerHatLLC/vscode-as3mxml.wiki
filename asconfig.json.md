@@ -13,7 +13,7 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
   * [iOS Options](#ios-options)
   * [Android Options](#android-options)
   * [Signing Options](#signing-options)
-  * [Platforms](#adobe-air-platforms)
+  * [List of Platforms](#adobe-air-platforms)
 
 ## Examples
 
