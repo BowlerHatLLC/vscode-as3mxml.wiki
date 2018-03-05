@@ -582,13 +582,17 @@ If required, you may specify Adobe AIR options for each platform separately:
 }
 ```
 
-The following platforms are available:
+## Adobe AIR Platforms
 
-* `android`
-* `ios`
-* `windows`
-* `mac`
-* `air`
+The following platforms may have separate options when packaging an Adobe AIR application:
+
+* `"android"`
+* `"ios"`
+* `"windows"`
+* `"mac"`
+* `"air"`
+
+On desktop, the `"windows"` and "`mac`" platforms are for captive runtime applications, and the `"air"` platform is for shared runtime applications.
 
 ### "extdir"
 
