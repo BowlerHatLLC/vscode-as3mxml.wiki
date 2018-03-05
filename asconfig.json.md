@@ -585,7 +585,7 @@ If required, you may specify Adobe AIR options for each platform separately:
 
 ## Adobe AIR Platforms
 
-The following platforms may have separate options when packaging an Adobe AIR application:
+The `"airOptions"` section may specify options for each platform separately, if some platforms need to be packaged with different options. For example, applications often need to be signed with a different certificate on each platform. The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
 
 * `"android"`
 * `"ios"`
