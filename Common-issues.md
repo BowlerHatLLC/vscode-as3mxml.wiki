@@ -57,7 +57,7 @@ You can safely install multiple versions of Java side by side. If you make Java 
 
 ## "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to debug a SWF project
 
-Download the **Adobe Flash Player projector content debugger** for your platform, and make it the default program that opens *.swf* files.
+Download the **Adobe Flash Player projector content debugger** for your platform from [Adobe Flash Player Debug Downloads](https://www.adobe.com/support/flashplayer/debug_downloads.html), and make it the default program that opens *.swf* files.
 
 If you prefer not to set the default program for *.swf* files, you may use the `runtimeExecutable` field in your project's *launch.json* file. Set `runtimeExecutable` to the path of the Adobe Flash Player projector content debugger.
 
