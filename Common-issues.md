@@ -42,13 +42,13 @@ Your SDK must contain a *playerglobal.swc* file in the appropriate folder in the
 
 ## Debugging Issues
 
-### "Process terminated without establishing connection to debugger. error while loading initial content" error when debugging an AIR application
+### "Process terminated without establishing connection to debugger. error while loading initial content" error when launching an AIR application
 
 Check that the XML namespace in your AIR application descriptor matches the version of your Adobe AIR SDK. For example, if you are using AIR SDK 27, the XML namespace should be `http://ns.adobe.com/air/application/27.0`. This error occurs when this XML namespace refers to an older version of Adobe AIR, but the SWF file is compiled with the `swf-version` set too high for that older version.
 
 Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the `swf-version` compiler option to the appropriate value for the older version of AIR that you are targeting.
 
-### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to debug a SWF project
+### "Error launching SWF debug session. Runtime not found for program" message displayed when launching a SWF project
 
 Download the **Adobe Flash Player projector content debugger** for your platform from [Adobe Flash Player Debug Downloads](https://www.adobe.com/support/flashplayer/debug_downloads.html), and make it the default program that opens *.swf* files.
 
@@ -67,7 +67,7 @@ On Windows, set it to the path to the ".exe" file. On macOS, set it to the path 
 
 ### Debugger will not stop at breakpoints on startup with Apache Royale
 
-If you're launching your Apache Royale (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
+If you're launching your [Apache Royale](https://royale.apache.org/) (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
 
 As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML file:
 
