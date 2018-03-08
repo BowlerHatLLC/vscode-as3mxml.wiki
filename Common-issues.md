@@ -69,7 +69,7 @@ On Windows, set it to the path to the ".exe" file. On macOS, set it to the path 
 
 If you're launching your [Apache Royale](https://royale.apache.org/) (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
 
-As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML file:
+As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML template file:
 
 ``` html
 <script>
