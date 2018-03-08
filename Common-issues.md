@@ -14,11 +14,11 @@ This error may be displayed by Visual Studio Code for one of the following reaso
 
 * The location where you saved [*asconfig.json*](asconfig.json) may be incorrect. This file should be saved in the root directory of your project. Check if you've accidentally placed it in *.vscode/* or another incorrect sub-directory.
 
-## The AIR Debug Launcher crashes immediately on startup and prints "Process terminated without establishing connection to debugger. error while loading initial content" to the console
+## "Process terminated without establishing connection to debugger. error while loading initial content" error when debugging an AIR application
 
-Check that the XML namespace in your AIR application descriptor matches the SDK version you are using to compile the SWF. For example, if you are using AIR SDK & Compiler 27 to compile your project, the XML namespace should be `http://ns.adobe.com/air/application/27.0`.
+Check that the XML namespace in your AIR application descriptor matches the version of your Adobe AIR SDK. For example, if you are using AIR SDK 27, the XML namespace should be `http://ns.adobe.com/air/application/27.0`. This error occurs when this XML namespace refers to an older version of Adobe AIR, but the SWF file is compiled with the `swf-version` set too high for that older version.
 
-Alternatively, if you need to target an older version of Adobe AIR with a newer SDK, you need to set the `swf-version` compiler option to the appropriate value for the older version of AIR.
+Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the `swf-version` compiler option to the appropriate value for the older version of AIR that you are targeting.
 
 ## "Invalid version specified: '9.0.124'." compiler error
 
