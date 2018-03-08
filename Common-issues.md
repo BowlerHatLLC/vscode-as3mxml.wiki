@@ -54,3 +54,20 @@ Note: The `debugger` statement cannot be used in ActionScript. It must be added 
 ## Adobe Flash Builder requires version 1.6 of the Java runtime, but the ActionScript & MXML extension requires Java 1.8 or newer. How can I use both at the same time?
 
 You can safely install multiple versions of Java side by side. If you make Java 1.8 or newer the primary version of Java on your system, the ActionScript & MXML extension will find it automatically. If you prefer to make Java 1.6 the primary version, for some reason, you can use the `nextgenas.java` setting for the ActionScript & MXML extension to manually specify the path to Java 1.8 or newer.
+
+## "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to debug a SWF project
+
+Download the **Adobe Flash Player projector content debugger** for your platform, and make it the default program that opens *.swf* files.
+
+If you prefer not to set the default program for *.swf* files, you may use the `runtimeExecutable` field in your project's *launch.json* file. Set `runtimeExecutable` to the path of the Adobe Flash Player projector content debugger.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"runtimeExecutable": "c:\\Downloads\\flashplayer_sa_debug.exe"
+}
+```
+
+On Windows, set it to the path to the ".exe" file. On macOS, set it to the path of the ".app" file.
