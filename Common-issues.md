@@ -48,23 +48,6 @@ Check that the XML namespace in your AIR application descriptor matches the vers
 
 Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the `swf-version` compiler option to the appropriate value for the older version of AIR that you are targeting.
 
-### Debugger will not stop at breakpoints on startup with Apache Royale
-
-If you're launching your Apache Royale (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
-
-As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML file:
-
-``` html
-<script>
-	debugger;
-	new MainClass();
-</script>
-```
-
-The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
-
-Note: The `debugger` statement cannot be used in ActionScript. It must be added in the JavaScript on the HTML page.
-
 ### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to debug a SWF project
 
 Download the **Adobe Flash Player projector content debugger** for your platform from [Adobe Flash Player Debug Downloads](https://www.adobe.com/support/flashplayer/debug_downloads.html), and make it the default program that opens *.swf* files.
@@ -81,3 +64,20 @@ If you prefer not to set the default program for *.swf* files, you may use the `
 ```
 
 On Windows, set it to the path to the ".exe" file. On macOS, set it to the path of the ".app" file.
+
+### Debugger will not stop at breakpoints on startup with Apache Royale
+
+If you're launching your Apache Royale (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
+
+As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML file:
+
+``` html
+<script>
+	debugger;
+	new MainClass();
+</script>
+```
+
+The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
+
+Note: The `debugger` statement cannot be used in ActionScript. It must be added in the JavaScript on the HTML page.
