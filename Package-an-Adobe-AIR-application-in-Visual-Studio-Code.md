@@ -14,7 +14,7 @@ A list of available tasks for your current workspace will appear, and you should
 
 > If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project, or it may not be configured correctly for a desktop application.
 
-You may choose to package an *.air* file that can be deployed to both Windows or macOS and runs on the shared Adobe AIR runtime, or you create a fully self-contained *captive runtime* bundle for your current operating system that doesn't require Adobe AIR to be installed separately.
+You may choose to package an *.air* file that can be deployed to both Windows or macOS and runs on the shared Adobe AIR runtime, or you may create a fully self-contained *captive runtime* bundle for your current operating system that doesn't require Adobe AIR to be installed separately.
 
 When you select a task, Visual Studio Code will run the compiler and the AIR Developer Tool (adt) from [your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) using the options specified in [*asconfig.json*](asconfig.json).
 
