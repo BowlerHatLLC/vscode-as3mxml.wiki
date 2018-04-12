@@ -907,8 +907,15 @@ The `"airOptions"` section may specify options for each platform separately, if 
 
 * `"android"`
 * `"ios"`
+* `"ios_simulator"`
 * `"windows"`
 * `"mac"`
 * `"air"`
 
-On desktop, options for the `"windows"` and `"mac"` platforms will be used when packaging captive runtime applications. Options specified for the `"air"` platform will be used when packaging shared runtime applications.
+The `"windows"` and `"mac"` platforms may be used to package applications using either [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html) or [a native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
+
+If the `target` field for the `"windows"` and `"mac"` platforms is not specified, or if it is set to `"bundle"`, a captive runtime application for desktop will be created. 
+
+If the `target` field  for the `"windows"` and `"mac"` platforms is set to `"native"`, a desktop application with a native installer will be created.
+
+Options specified for the `"air"` platform will be used when packaging shared runtime applications for desktop.
