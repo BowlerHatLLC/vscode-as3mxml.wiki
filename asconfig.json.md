@@ -10,12 +10,12 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
   * [SWF Compiler Options](#swf-compiler-options)
   * [JavaScript Compiler Options](#javascript-compiler-options)
 * [Adobe AIR Options](#adobe-air-options)
+  * [List of Platforms](#adobe-air-platforms)
   * [iOS Options](#ios-options)
   * [Android Options](#android-options)
   * [Windows Options](#windows-options)
   * [macOS Options](#mac-options)
   * [Signing Options](#signing-options)
-  * [List of Platforms](#adobe-air-platforms)
 
 ## Examples
 
@@ -641,9 +641,20 @@ Specify signing options to instruct the compiler how to sign the application pac
 
 See [Signing Options](#signing-options) below for complete details.
 
+## Adobe AIR Platforms
+
+The `"airOptions"` section may specify options for each platform separately, if some platforms need to be packaged with different options. For example, applications often need to be signed with a different certificate on each platform. The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
+
+* `"android"`
+* `"ios"`
+* `"ios_simulator"`
+* `"windows"`
+* `"mac"`
+* `"air"`
+
 ## iOS Options
 
-The following Adobe AIR options apply to iOS applications only, and they must be specified in the `ios` or `ios_simulator` field of the `airOptions` section.
+The following Adobe AIR options apply to iOS applications only, and they must be specified in the `ios` or `ios_simulator` fields of the `airOptions` section.
 
 ### "embedBitcode"
 
@@ -827,8 +838,8 @@ The package target for a Windows desktop application. If omitted, the default va
 
 The `target` may be set to one of the following values:
 
-* `bundle` may be used to create a [captive runtime desktop application](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
-* `native` may be used to create an application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
+* `bundle` creates a desktop application using [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
+* `native` creates a desktop application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
 
 ## macOS Options
 
@@ -848,8 +859,8 @@ The package target for a macOS desktop application. If omitted, the default valu
 
 The `target` may be set to one of the following values:
 
-* `bundle` may be used to create a [captive runtime desktop application](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
-* `native` may be used to create an application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
+* `bundle` creates a desktop application using [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
+* `native` creates a desktop application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
 
 ## Signing Options
 
@@ -946,14 +957,3 @@ The path to a provisioning profile for iOS.
 	"providerName": "path/to/file.mobileprovision"
 }
 ```
-
-## Adobe AIR Platforms
-
-The `"airOptions"` section may specify options for each platform separately, if some platforms need to be packaged with different options. For example, applications often need to be signed with a different certificate on each platform. The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
-
-* `"android"`
-* `"ios"`
-* `"ios_simulator"`
-* `"windows"`
-* `"mac"`
-* `"air"`
