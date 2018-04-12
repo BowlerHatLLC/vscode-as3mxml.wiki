@@ -10,12 +10,12 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
   * [SWF Compiler Options](#swf-compiler-options)
   * [JavaScript Compiler Options](#javascript-compiler-options)
 * [Adobe AIR Options](#adobe-air-options)
-  * [Targeting multiple platforms with different options](#adobe-air-options-for-multiple-platforms)
-  * [iOS Options](#ios-options)
-  * [Android Options](#android-options)
-  * [Windows Options](#windows-options)
-  * [macOS Options](#mac-options)
   * [Signing Options](#signing-options)
+  * [Targeting multiple platforms with different options](#adobe-air-options-for-multiple-platforms)
+    * [iOS Options](#ios-options)
+    * [Android Options](#android-options)
+    * [Windows Options](#windows-options)
+    * [macOS Options](#mac-options)
 
 ## Examples
 
@@ -619,6 +619,102 @@ Specify signing options to instruct the compiler how to sign the application pac
 
 See [Signing Options](#signing-options) below for complete details.
 
+## Signing Options
+
+Specifies signing options for an Adobe AIR application, such as the path to a certificate file and its type. For complete details about each of the available options, see [ADT code signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) in the official Adobe AIR documentation.
+
+One or two sets of signing options may be specified. If only one set of signing options is provided, it will be used for both debug and release builds:
+
+``` json
+{
+	"airOptions": {
+		"signingOptions": {
+			"keystore": "certificate.p12",
+			"storetype": "pkcs12"
+		}
+	}
+}
+```
+
+If required, you may specify different signing options for debug and release builds:
+
+``` json
+{
+	"airOptions": {
+		"signingOptions": {
+			"debug": {
+				"keystore": "debug_certificate.p12",
+				"storetype": "pkcs12"
+			},
+			"release": {
+				"keystore": "release_certificate.p12",
+				"storetype": "pkcs12"
+			}
+		}
+	}
+}
+```
+
+### "alias"
+
+The alias of a key in the keystore.
+
+``` json
+"signingOptions": {
+	"alias": "aliasName"
+}
+```
+
+### "storetype"
+
+The type of keystore.
+
+``` json
+"signingOptions": {
+	"storetype": "pkcs12"
+}
+```
+
+### "keystore"
+
+The path to the keystore file.
+
+``` json
+"signingOptions": {
+	"keystore": "path/to/certificate.p12"
+}
+```
+
+### "providerName"
+
+The JCA provider for the specified keystore type.
+
+``` json
+"signingOptions": {
+	"providerName": "ProviderName"
+}
+```
+
+### "tsa"
+
+Specifies the URL of an RFC3161-compliant timestamp server to time-stamp the digital signature, or \"none\" to disable timestamping.
+
+``` json
+"signingOptions": {
+	"tsa": "none"
+}
+```
+
+### "provisioning-profile"
+
+The path to a provisioning profile for iOS.
+
+``` json
+"signingOptions": {
+	"providerName": "path/to/file.mobileprovision"
+}
+```
+
 ## Adobe AIR Options for Multiple Platforms
 
 If the application targets multiple platforms, the `airOptions` section may specify options for each platform separately. Some platforms may need to be packaged using different options. For example, applications often need to be signed with a different certificate on each platform. The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
@@ -870,99 +966,3 @@ The `target` may be set to one of the following values:
 
 * `bundle` creates a desktop application using [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
 * `native` creates a desktop application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
-
-## Signing Options
-
-Specifies signing options for an Adobe AIR application, such as the path to a certificate file and its type. For complete details about each of the available options, see [ADT code signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) in the official Adobe AIR documentation.
-
-One or two sets of signing options may be specified. If only one set of signing options is provided, it will be used for both debug and release builds:
-
-``` json
-{
-	"airOptions": {
-		"signingOptions": {
-			"keystore": "certificate.p12",
-			"storetype": "pkcs12"
-		}
-	}
-}
-```
-
-If required, you may specify different signing options for debug and release builds:
-
-``` json
-{
-	"airOptions": {
-		"signingOptions": {
-			"debug": {
-				"keystore": "debug_certificate.p12",
-				"storetype": "pkcs12"
-			},
-			"release": {
-				"keystore": "release_certificate.p12",
-				"storetype": "pkcs12"
-			}
-		}
-	}
-}
-```
-
-### "alias"
-
-The alias of a key in the keystore.
-
-``` json
-"signingOptions": {
-	"alias": "aliasName"
-}
-```
-
-### "storetype"
-
-The type of keystore.
-
-``` json
-"signingOptions": {
-	"storetype": "pkcs12"
-}
-```
-
-### "keystore"
-
-The path to the keystore file.
-
-``` json
-"signingOptions": {
-	"keystore": "path/to/certificate.p12"
-}
-```
-
-### "providerName"
-
-The JCA provider for the specified keystore type.
-
-``` json
-"signingOptions": {
-	"providerName": "ProviderName"
-}
-```
-
-### "tsa"
-
-Specifies the URL of an RFC3161-compliant timestamp server to time-stamp the digital signature, or \"none\" to disable timestamping.
-
-``` json
-"signingOptions": {
-	"tsa": "none"
-}
-```
-
-### "provisioning-profile"
-
-The path to a provisioning profile for iOS.
-
-``` json
-"signingOptions": {
-	"providerName": "path/to/file.mobileprovision"
-}
-```
