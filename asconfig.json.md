@@ -654,7 +654,12 @@ The following example demonstrates how to specify separate options for an Adobe 
 }
 ```
 
-Some platforms have unique options that are not available on other platforms. These are described below.
+Some platforms have unique options that are not available on other platforms. These are described below in the following sections:
+
+* [iOS Options](#ios-options)
+* [Android Options](#android-options)
+* [Windows Options](#windows-options)
+* [macOS Options](#mac-options)
 
 ## iOS Options
 
