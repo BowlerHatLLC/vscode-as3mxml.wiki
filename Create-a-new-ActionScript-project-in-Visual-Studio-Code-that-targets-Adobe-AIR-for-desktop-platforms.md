@@ -165,7 +165,9 @@ First, we need to specify the output path for the Windows and macOS application 
 }
 ```
 
-When an application uses captive runtime or a native installer, we can create separate sections for each platform to specify different options. In this case, we create separate `windows` and `mac` sections since the output file names must be different.
+> The Windows path does not have a file extension because multiple files need to be created inside a folder. It contains an *.exe* file, and a number of additional files that are required by the application. 
+
+When an application uses captive runtime, we can create separate sections for each platform to specify different options. In this case, we create separate `windows` and `mac` sections since the output file names must be different.
 
 Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html), such as the type of certificate and its path on the filesystem:
 
@@ -231,7 +233,97 @@ See [How to package an Adobe AIR application in Visual Studio Code](Package-an-A
 
 We can package desktop applications for Windows and macOS that have a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html). The installer can automatically install the Adobe AIR runtime, if necessary, and the application gains extra capabilities that normal [shared runtime](#shared-runtime) applications don't have.
 
-*Under Construction*
+First, we need to specify that we want to build native installers for Windows and macOS:
+
+``` json
+"airOptions": {
+	"windows": {
+		"target": "native"
+	},
+	"mac": {
+		"target": "native"
+	}
+}
+```
+
+When an application uses a native installer (or [captive runtime](#captive-runtime)), we can create separate sections for each platform to specify different options. In this case, we create separate `windows` and `mac` sections since the output file names must be different. We'll create an *.exe* file on Windows and a *.dmg* file on macOS:
+
+``` json
+"airOptions": {
+	"windows": {
+		"target": "native",
+		"output": "bin/Main.exe"
+	},
+	"mac": {
+		"target": "native",
+		"output": "bin/Main.dmg"
+	}
+}
+```
+
+Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html), such as the type of certificate and its path on the filesystem:
+
+``` json
+"airOptions": {
+	"windows": {
+		"target": "native",
+		"output": "bin/Main.exe",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "windows_certificate.p12"
+		}
+	},
+	"mac": {
+		"target": "native",
+		"output": "bin/Main.dmg",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "mac_certificate.p12"
+		}
+	}
+}
+```
+
+> **Note:** We don't specify the certificate password in *asconfig.json*. We'll be asked for the password later!
+
+Finally, we may have some files (and folders) to add to the package, including icons and other assets.
+
+``` json
+"airOptions": {
+	"windows": {
+		"target": "native",
+		"output": "bin/Main.exe",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "windows_certificate.p12"
+		}
+	},
+	"mac": {
+		"target": "native",
+		"output": "bin/Main.dmg",
+		"signingOptions": {
+			"storetype": "pkcs12",
+			"keystore": "mac_certificate.p12"
+		}
+	},
+	"files": [
+		{
+			"file": "icons/icon48.png",
+			"path": "."
+		},
+		{
+			"file": "icons/icon128.png",
+			"path": "."
+		}
+	]
+}
+```
+
+The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the directory where it will be added to the application package. We'll add these icons to the root of the package.
+
+> Unlike the previous Adobe AIR options, we didn't place `files` inside the `windows` or `mac` sections. We could have done that, if each platform needed a different set of assets. However, in many cases, the same assets should be included on all platforms.
+
+See [How to package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) to learn how run a task to package your application using these new options.
 
 ## Next Steps
 
