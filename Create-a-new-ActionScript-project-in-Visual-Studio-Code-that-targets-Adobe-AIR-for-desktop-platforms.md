@@ -98,7 +98,7 @@ The content that we add to the `airOptions` section depends on the type of Adobe
 
 ### Shared Runtime
 
-We can package a classic shared runtime application. That's the type of application with the *.air* file extension that can be installed on any desktop platform.
+We can package a classic shared runtime application. That's the type of application with the *.air* file extension that can be installed on any desktop platform. It requires the Adobe AIR runtime to be installed separately, unlike [captive runtime](#captive-runtime) applications.
 
 First, we need to specify the output path for the *.air* file:
 
