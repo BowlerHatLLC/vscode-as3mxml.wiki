@@ -12,6 +12,8 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
 * [Adobe AIR Options](#adobe-air-options)
   * [iOS Options](#ios-options)
   * [Android Options](#android-options)
+  * [Windows Options](#windows-options)
+  * [macOS Options](#mac-options)
   * [Signing Options](#signing-options)
   * [List of Platforms](#adobe-air-platforms)
 
@@ -641,7 +643,7 @@ See [Signing Options](#signing-options) below for complete details.
 
 ## iOS Options
 
-The following Adobe AIR options apply to iOS only, and they must be specified in the `ios` field of the `airOptions` section.
+The following Adobe AIR options apply to iOS only, and they must be specified in the `ios` or `ios_simulator` field of the `airOptions` section.
 
 ### "embedBitcode"
 
@@ -805,6 +807,48 @@ The package target for Android. Defaults to `apk-debug` for debug builds and `ap
 }
 ```
 
+## Windows Options
+
+The following Adobe AIR options apply to Windows only, and they must be specified in the `windows` field of the `airOptions` section.
+
+### "target"
+
+The package target for a Windows desktop application. If omitted, the default value is `"bundle"`.
+
+``` json
+"airOptions": {
+	"windows": {
+		"target": "native"
+	}
+}
+```
+
+The `target` may be set to one of the following values:
+
+* `bundle` may be used to create a [captive runtime desktop application](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
+* `native` may be used to create an application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
+
+## macOS Options
+
+The following Adobe AIR options apply to macOS only, and they must be specified in the `mac` field of the `airOptions` section.
+
+### "target"
+
+The package target for a macOS desktop application. If omitted, the default value is `"bundle"`.
+
+``` json
+"airOptions": {
+	"mac": {
+		"target": "native"
+	}
+}
+```
+
+The `target` may be set to one of the following values:
+
+* `bundle` may be used to create a [captive runtime desktop application](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
+* `native` may be used to create an application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
+
 ## Signing Options
 
 Specifies signing options for an Adobe AIR application, such as the path to a certificate file and its type. For complete details about each of the available options, see [ADT code signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html) in the official Adobe AIR documentation.
@@ -911,11 +955,3 @@ The `"airOptions"` section may specify options for each platform separately, if 
 * `"windows"`
 * `"mac"`
 * `"air"`
-
-The `"windows"` and `"mac"` platforms may be used to package applications using either [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html) or [a native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
-
-If the `target` field for the `"windows"` and `"mac"` platforms is not specified, or if it is set to `"bundle"`, a captive runtime application for desktop will be created. 
-
-If the `target` field  for the `"windows"` and `"mac"` platforms is set to `"native"`, a desktop application with a native installer will be created.
-
-Options specified for the `"air"` platform will be used when packaging shared runtime applications for desktop.
