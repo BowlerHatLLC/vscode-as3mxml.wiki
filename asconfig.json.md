@@ -546,7 +546,7 @@ Specifies the Adobe Flash Player runtime version. Features requiring a later ver
 
 Specifies options for packaging an Adobe AIR application. For complete details about each of the available options, see [ADT package command](https://help.adobe.com/en_US/air/build/WS901d38e593cd1bac1e63e3d128cdca935b-8000.html) in the official Adobe AIR documentation.
 
-One or more sets of Adobe AIR options may be specified. If only one set of options is provided, it will be used for all platforms:
+The following example shows how to specify options for a simple Adobe AIR desktop application that uses the shared runtime:
 
 ``` json
 {
@@ -560,38 +560,7 @@ One or more sets of Adobe AIR options may be specified. If only one set of optio
 }
 ```
 
-If required, you may specify Adobe AIR options for each platform separately:
-
-``` json
-{
-	"airOptions": {
-		"ios": {
-			"output": "bin/MyApp.ipa",
-			"signingOptions": {
-				"keystore": "ios_certificate.p12",
-				"storetype": "pkcs12",
-				"provisioning-profile": "profile.mobileprovision"
-			}
-		},
-		"android": {
-			"output": "bin/MyApp.apk",
-			"signingOptions": {
-				"keystore": "android_certificate.p12",
-				"storetype": "pkcs12"
-			}
-		}
-	}
-}
-```
-
-The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
-
-* `"android"`
-* `"ios"`
-* `"ios_simulator"`
-* `"windows"`
-* `"mac"`
-* `"air"`
+See [Adobe AIR Options for Multiple Platforms](#adobe-air-options-for-multiple-platforms) below for instructions to specify custom options for each targeted platform.
 
 ### "extdir"
 
@@ -648,6 +617,43 @@ Specify signing options to instruct the compiler how to sign the application pac
 ```
 
 See [Signing Options](#signing-options) below for complete details.
+
+## Adobe AIR Options for Multiple Platforms
+
+The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
+
+* `"android"`
+* `"ios"`
+* `"ios_simulator"`
+* `"windows"`
+* `"mac"`
+* `"air"`
+
+The following example demonstrates how to specify separate options for an Adobe AIR mobile application that targets both iOS and Android:
+
+``` json
+{
+	"airOptions": {
+		"ios": {
+			"output": "bin/MyApp.ipa",
+			"signingOptions": {
+				"keystore": "ios_certificate.p12",
+				"storetype": "pkcs12",
+				"provisioning-profile": "profile.mobileprovision"
+			}
+		},
+		"android": {
+			"output": "bin/MyApp.apk",
+			"signingOptions": {
+				"keystore": "android_certificate.p12",
+				"storetype": "pkcs12"
+			}
+		}
+	}
+}
+```
+
+Some platforms have unique options that are not available on other platforms. These are described below.
 
 ## iOS Options
 
