@@ -585,6 +585,15 @@ If required, you may specify Adobe AIR options for each platform separately:
 }
 ```
 
+The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
+
+* `"android"`
+* `"ios"`
+* `"ios_simulator"`
+* `"windows"`
+* `"mac"`
+* `"air"`
+
 ### "extdir"
 
 One or more specified directories that contain ANE files for native extensions that the application uses. Each ANE file in this directory has the *.ane* filename extension.
@@ -640,17 +649,6 @@ Specify signing options to instruct the compiler how to sign the application pac
 ```
 
 See [Signing Options](#signing-options) below for complete details.
-
-## Adobe AIR Platforms
-
-The `"airOptions"` section may specify options for each platform separately, if some platforms need to be packaged with different options. For example, applications often need to be signed with a different certificate on each platform. The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
-
-* `"android"`
-* `"ios"`
-* `"ios_simulator"`
-* `"windows"`
-* `"mac"`
-* `"air"`
 
 ## iOS Options
 
