@@ -759,7 +759,7 @@ Some platforms have unique options that are not available on other platforms. Th
 
 ## iOS Options
 
-The following Adobe AIR options apply to iOS applications only, and they must be specified in the `ios` or `ios_simulator` fields of the `airOptions` section.
+The following Adobe AIR options apply to iOS applications only, and they must be specified in the `ios` or `ios_simulator` fields of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `ios` and `ios_simulator` fields to specify values that apply to the iOS platform only.
 
 ### "embedBitcode"
 
@@ -849,7 +849,7 @@ The package target for iOS. When omitted, defaults to `ipa-app-store` for releas
 
 ## Android Options
 
-The following Adobe AIR options apply to Android applications only, and they must be specified in the `android` field of the `airOptions` section.
+The following Adobe AIR options apply to Android applications only, and they must be specified in the `android` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `android` field to specify values that apply to the Android platform only.
 
 ### "arch"
 
@@ -927,7 +927,7 @@ The package target for Android. When omitted, defaults to `apk-captive-runtime` 
 
 ## Windows Options
 
-The following Adobe AIR options apply to Windows applications only, and they must be specified in the `windows` field of the `airOptions` section.
+The following Adobe AIR options apply to Windows applications only, and they must be specified in the `windows` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `windows` field to specify values that apply to the Windows platform only.
 
 ### "target"
 
@@ -948,7 +948,7 @@ The `target` may be set to one of the following values:
 
 ## macOS Options
 
-The following Adobe AIR options apply to macOS applications only, and they must be specified in the `mac` field of the `airOptions` section.
+The following Adobe AIR options apply to macOS applications only, and they must be specified in the `mac` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `mac` field to specify values that apply to the macOS platform only.
 
 ### "target"
 
