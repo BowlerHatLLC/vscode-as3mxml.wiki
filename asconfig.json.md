@@ -620,14 +620,14 @@ See [Signing Options](#signing-options) below for complete details.
 
 ## Adobe AIR Options for Multiple Platforms
 
-The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
+If the application targets multiple platforms, the `airOptions` section may specify options for each platform separately. Some platforms may need to be packaged using different options. For example, applications often need to be signed with a different certificate on each platform. The following platforms may have their own sub-section with custom options to package an Adobe AIR application:
 
-* `"android"`
-* `"ios"`
-* `"ios_simulator"`
-* `"windows"`
-* `"mac"`
-* `"air"`
+* `android`
+* `ios`
+* `ios_simulator`
+* `windows`
+* `mac`
+* `air`
 
 The following example demonstrates how to specify separate options for an Adobe AIR mobile application that targets both iOS and Android:
 
