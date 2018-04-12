@@ -165,7 +165,7 @@ First, we need to specify the output path for the Windows and macOS application 
 }
 ```
 
-> The Windows path does not have a file extension because multiple files need to be created inside a folder. It contains an *.exe* file, and a number of additional files that are required by the application. 
+> The Windows path does not have a file extension because a folder will be created. The folder contains an *.exe* file and a number of additional files that are required by the application. 
 
 When an application uses captive runtime, we can create separate sections for each platform to specify different options. In this case, we create separate `windows` and `mac` sections since the output file names must be different.
 
