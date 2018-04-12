@@ -90,6 +90,16 @@ To export a release build of our AIR application that may be installed by users,
 }
 ```
 
+The content that we add to the `airOptions` section depends on the type of Adobe AIR desktop application that you want to package. Choose among the following desktop application types:
+
+* [Shared Runtime](#shared-runtime)
+* [Captive Runtime](#captive-runtime)
+* [Native Installer](#native-installer)
+
+### Shared Runtime
+
+We can package a classic shared runtime application. That's the type of application with the *.air* file extension that can be installed on any desktop platform.
+
 First, we need to specify the output path for the *.air* file:
 
 ``` json
@@ -137,6 +147,14 @@ Finally, we may have some files (and folders) to add to the package, including i
 The `file` property refers to the location of a file (or folder) on your computer's local filesystem. The `path` property is the directory where it will be added to the application package.
 
 See [How to package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) to learn how run a task to package your application using these new options.
+
+### Captive Runtime
+
+*Under Construction*
+
+### Native Installer
+
+*Under Construction*
 
 ## Next Steps
 
