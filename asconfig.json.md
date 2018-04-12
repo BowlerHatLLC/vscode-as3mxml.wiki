@@ -10,6 +10,7 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
   * [SWF Compiler Options](#swf-compiler-options)
   * [JavaScript Compiler Options](#javascript-compiler-options)
 * [Adobe AIR Options](#adobe-air-options)
+  * [Targeting multiple platforms with different options](#adobe-air-options-for-multiple-platforms)
   * [iOS Options](#ios-options)
   * [Android Options](#android-options)
   * [Windows Options](#windows-options)
