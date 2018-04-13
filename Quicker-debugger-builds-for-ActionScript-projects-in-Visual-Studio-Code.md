@@ -8,7 +8,9 @@ Open the command palette by going to the **View** menu and selecting **Command P
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
 
-Run the **ActionScript: Quick Compile & Debug (Experimental)** command.
+Run the **ActionScript: Quick Compile & Debug (Experimental)** command:
+
+![Screenshot of the ActionScript: Quick Compile & Debug command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/quick-compile-and-debug.png)
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Enter</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Enter</kbd> on macOS) to run the **ActionScript: Quick Compile & Debug (Experimental)** command without opening the command palette. If you're familiar with Adobe Animate (formerly known as Flash Professional), this keyboard shortcut is inspired by the shortcut for Animate's **Test Movie** command.
 
