@@ -64,6 +64,6 @@ After you've made compiling a debug build your default task, you may still occas
 
 ## Further Reading
 
-* [https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code (Experimental)](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code)
+* [Quicker debugger builds for ActionScript projects in Visual Studio Code (Experimental)](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code)
 * [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
 * [Visual Studio Code: Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
