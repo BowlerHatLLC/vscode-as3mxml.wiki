@@ -2,7 +2,7 @@ The [ActionScript & MXML extension for Visual Studio Code](https://nextgenaction
 
 To build a project in Visual Studio Code, you will need to [configure your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) and to create an [*asconfig.json*](asconfig.json) file for one of the supported project types.
 
-## ActionScript Build Tasks
+## Built-in tasks for ActionScript projects
 
 Go to the **Tasks** menu and select **Run Build Task...**
 
