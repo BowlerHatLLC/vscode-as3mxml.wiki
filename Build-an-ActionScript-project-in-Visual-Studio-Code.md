@@ -4,6 +4,8 @@ To build a project in Visual Studio Code, you will need to [configure your works
 
 ## Built-in tasks for ActionScript projects
 
+The extension integrates with [Visual Studio Code's task system](https://code.visualstudio.com/docs/editor/tasks) to provide a number of tasks to build your application.
+
 Go to the **Tasks** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
