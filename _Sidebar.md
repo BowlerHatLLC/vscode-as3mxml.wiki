@@ -35,5 +35,5 @@
 * [List of settings](Extension-settings)
 * [List of commands](Commands-defined-by-the-ActionScript-and-MXML-extension-in-Visual-Studio-Code)
 * [List of build tasks](Tasks-for-ActionScript-and-MXML-in-Visual-Studio-Code)
-* [List of launch.json fields for SWFs](launch.json-fields-for-SWF-debugging)
+* [launch.json fields for SWFs](launch.json-fields-for-SWF-debugging)
 * [Code Generation](Code-Generation)
