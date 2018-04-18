@@ -1,3 +1,22 @@
+A number of custom fields may be specified in *launch.json* for debugging SWF files in Adobe AIR or Flash Player.
+
+### "extdir"
+
+Specifies the directory where your application's *unpackaged* native extensions are located.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"profile": "path/to/unpackaged_anes"
+}
+```
+
+Unpackaged native extensions are ANE files that have been unzipped for development. Each unpackaged native extension should appear in its own separate subdirectory of the location that you pass to the `extdir` field in *launch.json*.
+
+For more details about unpackaged native extensions, find the documentation for *-extdir* in [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html).
+
 ### "profile"
 
 The Adobe AIR application profile to simulate.
