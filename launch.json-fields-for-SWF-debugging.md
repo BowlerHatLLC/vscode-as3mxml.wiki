@@ -1,4 +1,4 @@
-A number of custom fields may be specified in *launch.json* for debugging SWF files in Adobe AIR or Flash Player.
+A number of additional fields may be specified in *launch.json* to customize debugging sessions for SWF files running in Adobe AIR or Flash Player.
 
 ### "extdir"
 
