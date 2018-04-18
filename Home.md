@@ -37,6 +37,7 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 * [List of extension settings](Extension-settings)
 * [List of extension commands](Commands-defined-by-the-ActionScript-and-MXML-extension-in-Visual-Studio-Code)
 * [List of build tasks for ActionScript and MXML](Tasks-for-ActionScript-and-MXML-in-Visual-Studio-Code)
+* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Code Generation](Code-Generation)
 * [Contribute to the extension](Contribute-to-the-extension)
 
