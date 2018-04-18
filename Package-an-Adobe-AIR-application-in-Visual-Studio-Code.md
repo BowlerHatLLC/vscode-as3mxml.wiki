@@ -36,4 +36,4 @@ When you select a task, Visual Studio Code will run the compiler and the AIR Dev
 
 ## Further Reading
 
-* [Visual Studio Code: Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
+* [Visual Studio Code: Integrate with External Tools via Tasks (visualstudio.com)](https://code.visualstudio.com/docs/editor/tasks)
