@@ -32,9 +32,9 @@ The Adobe AIR application profile to simulate.
 
 The following `profile` values are supported:
 
-* "desktop"
-* "extendedDesktop"
-* "mobileDevice"
+* `"desktop"`
+* `"extendedDesktop"`
+* `"mobileDevice"`
 
 ### "screenDPI"
 
@@ -79,10 +79,10 @@ The platform to simulate in the AIR Debug Launcher. Customizes the value returne
 
 The following `versionPlatform` values are supported:
 
-* "IOS"
-* "AND"
-* "WIN"
-* "MAC"
+* `"IOS"`
+* `"AND"`
+* `"WIN"`
+* `"MAC"`
 
 ## Further Reading
 
