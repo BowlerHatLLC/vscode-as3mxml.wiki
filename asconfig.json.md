@@ -565,7 +565,7 @@ See [Adobe AIR Options for Multiple Platforms](#adobe-air-options-for-multiple-p
 
 ### "extdir"
 
-One or more specified directories that contain ANE files for native extensions that the application uses. Each ANE file in this directory has the *.ane* filename extension.
+One or more specified directories that contain ANE files for native extensions that should be packaged with the Adobe AIR application. Each ANE file in this directory has the *.ane* filename extension.
 
 ``` json
 "airOptions": {
@@ -574,6 +574,8 @@ One or more specified directories that contain ANE files for native extensions t
 	]
 }
 ```
+
+**Note:** This field is used for packaging your Adobe AIR application for deployment. To specify "unpackaged" native extensions for debugging in the simulator, use the [`extdir` field in *launch.json*](launch.json-fields-for-SWF-debugging#extdir) instead.
 
 ### "files"
 
