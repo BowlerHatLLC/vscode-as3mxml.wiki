@@ -565,7 +565,7 @@ See [Adobe AIR Options for Multiple Platforms](#adobe-air-options-for-multiple-p
 
 ### "extdir"
 
-One or more specified directories that contain ANE files for native extensions that should be packaged with the Adobe AIR application. Each ANE file in this directory has the *.ane* filename extension.
+One or more specified directories that contain ANE files for native extensions that should be packaged with the Adobe AIR application for deployment. Each ANE file in this directory has the *.ane* filename extension.
 
 ``` json
 "airOptions": {
