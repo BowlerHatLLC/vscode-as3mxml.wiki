@@ -1,8 +1,21 @@
 A number of additional fields may be specified in *launch.json* to customize debugging sessions for SWF files running in Adobe AIR or Flash Player.
 
+### "args"
+
+Custom command line arguments to pass to a desktop Adobe AIR application.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"args": "-custom-arg=hello -another"
+}
+```
+
 ### "extdir"
 
-Specifies the directory where your application's *unpackaged* native extensions are located.
+The directory where your application's *unpackaged* native extensions are located.
 
 ``` json
 {
@@ -38,6 +51,47 @@ The following `profile` values are supported:
 * `"extendedDesktop"`
 * `"mobileDevice"`
 
+### "program"
+
+Custom path to the SWF or HTML file to launch. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"program": "bin-debug/MyProject.swf"
+}
+```
+
+### "runtimeExecutable"
+
+**(Advanced)** Path to runtime executable, such as the standalone version of Adobe Flash Player, a web browser, or AIR Debug Launcher. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"program": "bin-debug/MyProject.swf"
+}
+```
+
+### "runtimeArgs"
+
+**(Advanced)** Optional arguments to pass to the runtime executable, such as the standalone version of Adobe Flash Player, a web browser, or AIR Debug Launcher.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"runtimeArgs": "-custom-arg=hello -another"
+}
+```
+
+To pass arguments to an Adobe AIR application that you're launching, use [`args`](#args) instead.
+
 ### "screenDPI"
 
 The screen density (sometimes called DPI or PPI) of the mobile device to simulate. Customizes the value returned by [`flash.system.Capabilities.screenDPI`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#screenDPI). Typically used in combination with `screensize`.
@@ -64,11 +118,11 @@ The normal and full-screen dimensions of the simulated mobile device. Typically 
 }
 ```
 
-A number of special `screensize` values are available, like "iPhone", "iPhoneRetina", and "iPad". See [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html) for a complete list.
+A number of special `screensize` values with predefined resolutions are available, including "iPhone", "iPhoneRetina", and "iPad". See [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html) for a complete list.
 
 ### "versionPlatform"
 
-The platform to simulate in the AIR Debug Launcher. Customizes the value returned by [`flash.system.Capabilities.version`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#version).
+The platform string to simulate in the AIR Debug Launcher. Customizes the value returned by [`flash.system.Capabilities.version`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#version).
 
 ``` json
 {
