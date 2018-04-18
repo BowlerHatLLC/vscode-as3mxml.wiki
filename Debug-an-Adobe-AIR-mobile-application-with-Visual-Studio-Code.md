@@ -110,7 +110,7 @@ If your Adobe AIR mobile application requires native extensions, you can specify
 	"screensize": "iPhoneRetina",
 	"screenDPI": 326,
 	"versionPlatform": "IOS",
-	"extdir": path/to/unpackaged_anes
+	"extdir": "path/to/unpackaged_anes"
 }
 ```
 
