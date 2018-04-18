@@ -51,7 +51,7 @@
 	}
 	```
 
-	Setting the `profile` option to `"mobileDevice"` is required for all mobile projects. The other three options, `screensize`, `screenDPI` and `versionPlatform`, may be customized to simulate a variety of mobile devices. See [launch.json configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR) for some sample configuration options to use.
+	Setting the [`profile`](launch.json-fields-for-SWF-debugging#profile) option to `"mobileDevice"` is required for all mobile projects. The other three options, [`screensize`](launch.json-fields-for-SWF-debugging#screensize), [`screenDPI`](launch.json-fields-for-SWF-debugging#screenDPI) and [`versionPlatform`](launch.json-fields-for-SWF-debugging#versionPlatform), may be customized to simulate a variety of mobile devices. See [launch.json configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR) for some sample configuration options to use.
 
 1. [Run the build task](Build-an-ActionScript-project-in-Visual-Studio-Code) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
