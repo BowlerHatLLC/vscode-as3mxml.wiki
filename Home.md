@@ -42,4 +42,4 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 
 ## External Resources
 
-* [Video: Apache FlexJS Web Application Development with Visual Studio Code](https://www.youtube.com/watch?v=cpZ5XT_cLPI&list=PL4EsaSA9xpnnraJX7NzpX6eh_P95RO8Pj&index=2)<br>A talk from ApacheCon Miami 2017 by Josh Tynjala (presents some out-of-date information, but it may still be useful)
+* [Video: Apache FlexJS Web Application Development with Visual Studio Code (youtube.com)](https://www.youtube.com/watch?v=cpZ5XT_cLPI&list=PL4EsaSA9xpnnraJX7NzpX6eh_P95RO8Pj&index=2)<br>A talk from ApacheCon Miami 2017 by Josh Tynjala (presents some out-of-date information, but it may still be useful)
