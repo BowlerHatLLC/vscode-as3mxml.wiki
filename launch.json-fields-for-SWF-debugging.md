@@ -17,7 +17,7 @@ Unpackaged native extensions are ANE files that have been unzipped for developme
 
 For more details about unpackaged native extensions, find the documentation for *-extdir* in [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html).
 
-**Note:** This directory specified unpackaged ANEs for debugging only. When packaging your Adobe AIR application to deploy to devices, use the [`extdir` field in *asconfig.json*](asconfig.json#extdir) instead.
+**Note:** This field is used for debugging only. When packaging your Adobe AIR application to deploy to devices, use the [`extdir` field in *asconfig.json*](asconfig.json#extdir) instead.
 
 ### "profile"
 
