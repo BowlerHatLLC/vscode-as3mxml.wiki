@@ -55,7 +55,7 @@ The following `profile` values are supported:
 
 ### "program"
 
-Custom path to the SWF or HTML file to launch. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
+**(Advanced)** Custom path to the SWF or HTML file to launch. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
 
 ``` json
 {
