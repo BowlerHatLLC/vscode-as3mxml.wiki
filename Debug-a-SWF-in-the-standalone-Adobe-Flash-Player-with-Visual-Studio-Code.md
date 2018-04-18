@@ -118,4 +118,4 @@ On Linux, set `runtimeExecutable` to the absolute path of the executable file:
 
 ## Further Reading
 
-* [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
+* [Visual Studio Code: Debugging (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
