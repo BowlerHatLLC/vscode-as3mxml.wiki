@@ -97,6 +97,27 @@ Specify that identifier as the `preLaunchTask` in *launch.json* to run that task
 }
 ```
 
+## Native Extensions
+
+If your Adobe AIR mobile application requires native extensions, you can specify the `extdir` field in *launch.json* to give the AIR Debug Launcher (ADL) access to your *unpackaged* native extensions:
+
+``` json5
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"profile": "mobileDevice",
+	"screensize": "iPhoneRetina",
+	"screenDPI": 326,
+	"versionPlatform": "IOS",
+	"extdir": path/to/unpackaged_anes
+}
+```
+
+Unpackaged native extensions are ANE files that have been unzipped for development. Each unpackaged native extension should appear in its own separate subdirectory of the location that you pass to the `extdir` field in *launch.json*.
+
+For more details about unpackaged native extensions, find the documentation for *-extdir* in [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html).
+
 ## Further Reading
 
 * [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
