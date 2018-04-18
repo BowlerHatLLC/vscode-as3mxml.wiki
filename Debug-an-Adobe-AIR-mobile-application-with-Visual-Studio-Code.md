@@ -120,6 +120,6 @@ For more details about unpackaged native extensions, find the documentation for 
 
 ## Further Reading
 
-* [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
-* [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
+* [Visual Studio Code: Debugging (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
+* [Building Adobe AIR Applications: AIR Debug Launcher (ADL) (adobe.com)](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
 * [launch.json configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR)
