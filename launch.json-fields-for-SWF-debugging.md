@@ -13,6 +13,8 @@ Custom command line arguments to pass to a desktop Adobe AIR application.
 }
 ```
 
+See [AIR application invocation and termination: Capturing command line arguments](https://help.adobe.com/en_US/as3/dev/WS5b3ccc516d4fbf351e63e3d118676a5d46-8000.html#WS5b3ccc516d4fbf351e63e3d118666ade46-7e1a) and [`flash.events.InvokeEvent`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/events/InvokeEvent.html) for more details.
+
 ### "extdir"
 
 The directory where your application's *unpackaged* native extensions are located.
