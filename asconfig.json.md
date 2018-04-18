@@ -575,7 +575,7 @@ One or more specified directories that contain ANE files for native extensions t
 }
 ```
 
-**Note:** This field is used for packaging your Adobe AIR application for deployment. To specify "unpackaged" native extensions for debugging in the simulator, use the [`extdir` field in *launch.json*](launch.json-fields-for-SWF-debugging#extdir) instead.
+**Note:** This field is used for packaging only. To specify "unpackaged" native extensions for debugging in the simulator, use the [`extdir` field in *launch.json*](launch.json-fields-for-SWF-debugging#extdir) instead.
 
 ### "files"
 
