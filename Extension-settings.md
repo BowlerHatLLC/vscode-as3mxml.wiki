@@ -1,4 +1,4 @@
-To configure the [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/), open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**.
+To configure the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/), open the **File** menu (On macOS, open the **Code** application menu) and go to **Preferences** → **Workspace Settings**.
 
 > Alternatively, you may manually create a file named `settings.json` inside your workspace's `.vscode/` directory (you'll need to create this directory, if it doesn't exist in your workspace yet).
 
