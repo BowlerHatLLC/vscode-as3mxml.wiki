@@ -1,4 +1,4 @@
-A number of additional fields may be specified in *launch.json* to customize debugging sessions for SWF files running in Adobe AIR or Flash Player.
+When debugging SWF files in Adobe AIR or Flash Player using the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/), a number of special fields may be specified in *launch.json*.
 
 ### "args"
 
