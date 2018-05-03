@@ -1,4 +1,4 @@
-[ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/) contributes the following commands to Visual Studio Code's command palette. You can open the command palette by going to the **View** menu and selecting **Command Palette...**.
+[ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) contributes the following commands to Visual Studio Code's command palette. You can open the command palette by going to the **View** menu and selecting **Command Palette...**.
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> on macOS) to open the command palette
 
