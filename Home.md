@@ -1,4 +1,4 @@
-Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://nextgenactionscript.com/vscode/).
+Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/).
 
 ## Getting Started
 
