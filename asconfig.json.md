@@ -239,7 +239,7 @@ Specifies a list of SWC files, or directories containing SWC files, to exclude f
 }
 ```
 
-This option supports the `${flexlib}` and `${royalelib}` tokens to reference the path to the *frameworks* directory from the project's SDK.
+This option supports the `${flexlib}` and `${royalelib}` tokens to reference the path to the *frameworks* directory inside the project's SDK.
 
 ### "library-path"
 
@@ -253,7 +253,7 @@ Links SWC libraries to the generated output of the build. The compiler only link
 }
 ```
 
-This option supports the `${flexlib}` and `${royalelib}` tokens to reference the path to the *frameworks* directory from the project's SDK.
+This option supports the `${flexlib}` and `${royalelib}` tokens to reference the path to the *frameworks* directory inside the project's SDK.
 
 ### "load-config"
 
@@ -318,7 +318,7 @@ Adds directories or files to the source path. The compiler searches directories 
 }
 ```
 
-This option supports the `${flexlib}` and `${royalelib}` tokens to reference the path to the *frameworks* directory from the project's SDK.
+This option supports the `${flexlib}` and `${royalelib}` tokens to reference the path to the *frameworks* directory inside the project's SDK.
 
 ### "strict"
 
