@@ -6,9 +6,9 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
 
 * [Examples](#examples)
 * [Top Level Properties](#top-level-properties)
-* [Compiler Options](#compiler-options)
-  * [SWF Compiler Options](#swf-compiler-options)
-  * [JavaScript Compiler Options](#javascript-compiler-options)
+* [General Compiler Options](#compiler-options)
+* [SWF Compiler Options](#swf-compiler-options)
+* [JavaScript Compiler Options](#javascript-compiler-options)
 * [Adobe AIR Options](#adobe-air-options)
   * [Signing Options](#signing-options)
   * [Targeting multiple platforms with different options](#adobe-air-options-for-multiple-platforms)
