@@ -1,6 +1,12 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) provides a debugger for SWF files, which allows you to debug an application running in either Adobe AIR or Flash Player. In the case of Adobe AIR apps, you can either debug in the simulator running on your computer or you can connect the debugger to an AIR app running on a mobile device.
+The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) provides a debugger for SWF files, which allows you to debug an application running in either Adobe AIR or Flash Player. In the case of mobile Adobe AIR apps, you can either [debug in the simulator running on your computer](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code) or you can [connect the debugger to an AIR app running on a mobile device](Debug-an-Adobe-AIR-application-running-on-a-mobile-device-with-Visual-Studio-Code).
 
-SWF debugging support several custom configuration options, and they may be specified in Visual Studio Code's standard *launch.json* file.
+Several custom configuration options are available when debugging SWFs, and these options may be specified in Visual Studio Code's standard *launch.json* file.
+
+## Table of Contents
+
+* [Examples](#examples)
+* [Launch Request Properties](#launch-request-properties)
+* [Attach Request Properties](#attach-request-properties)
 
 ## Examples
 
@@ -24,9 +30,13 @@ The following launch configurations are provided by default:
 }
 ```
 
-The "launch" request will launch your application in Adobe AIR or Flash Player, depending on your type of project. The "attach" request allows you to launch an application manually before connecting the debugger.
+The "launch" request will launch your application in Adobe AIR or Flash Player, depending on your type of project. You don't need to specify the location of the SWF because the debugger will find it automatically in your [*asconfig.json*](asconfig.json) project file.
 
-## SWF Options
+The "attach" request allows you to launch an application manually before connecting the debugger, or it may be used to debug an application running on a mobile device. For mobile debugging, see the [`platform` field](#platform) below for details.
+
+## Launch Request Properties
+
+The following optional properties may be specified on a `"launch"` request.
 
 ### "args"
 
@@ -169,6 +179,55 @@ The following `versionPlatform` values are supported:
 * `"AND"`
 * `"WIN"`
 * `"MAC"`
+
+## Attach Request Properties
+
+The following optional properties may be specified on an `"attach"` request.
+
+### "connect"
+
+By default, the debugger will listen for connections over wifi. If the `"connect"` property is `true`, the debugger will try to connect to the runtime over USB instead.
+
+``` json
+{
+	"type": "swf",
+	"request": "attach",
+	"name": "Attach SWF",
+	"connect": true
+}
+```
+
+### "port"
+
+If the [`"connect"`](#connect) property is true, the debugger will connect on the specified port.
+
+``` json
+{
+	"type": "swf",
+	"request": "attach",
+	"name": "Attach SWF",
+	"connect": true,
+	"port": 12345
+}
+```
+
+### "platform"
+
+Before connecting the debugger, the application will be installed over USB on a mobile device with the specified platform.
+
+``` json
+{
+	"type": "swf",
+	"request": "attach",
+	"name": "Attach SWF",
+	"platform": "ios"
+}
+```
+
+The following `platform` values are supported:
+
+* `"ios"`
+* `"android"`
 
 ## Further Reading
 
