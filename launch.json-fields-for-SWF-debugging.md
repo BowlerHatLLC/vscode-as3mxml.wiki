@@ -213,7 +213,7 @@ If the [`"connect"`](#connect) property is true, the debugger will connect on th
 
 ### "platform"
 
-Before connecting the debugger, the application will be installed over USB on a mobile device with the specified platform.
+Before connecting the debugger, the application will be installed over USB on a mobile device running the specified platform.
 
 ``` json
 {
