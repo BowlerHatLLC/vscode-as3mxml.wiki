@@ -132,9 +132,11 @@ The following `profile` values are supported:
 
 To pass arguments to an Adobe AIR application that you're launching, use [`args`](#args) instead.
 
-### "screenDPI" 📱
+### "screenDPI" 
 
-**(Mobile)** The screen density (sometimes called DPI or PPI) of the mobile device to simulate. Customizes the value returned by [`flash.system.Capabilities.screenDPI`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#screenDPI). Typically used in combination with `screensize`.
+📱 *This property is available for mobile applications only.*
+
+The screen density (sometimes called DPI or PPI) of the mobile device to simulate. Customizes the value returned by [`flash.system.Capabilities.screenDPI`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#screenDPI). Typically used in combination with `screensize`.
 
 ``` json
 {
@@ -146,6 +148,8 @@ To pass arguments to an Adobe AIR application that you're launching, use [`args`
 ```
 
 ### "screensize"
+
+📱 *This property is available for mobile applications only.*
 
 The normal and full-screen dimensions of the simulated mobile device. Typically used in combination with `screenDPI`.
 
@@ -186,6 +190,8 @@ The following optional properties may be specified on an `"attach"` request.
 
 ### "connect"
 
+📱 *This property is available for mobile applications only.*
+
 By default, the debugger will listen for connections over wifi. If the `"connect"` property is `true`, the debugger will try to connect to the runtime over USB instead.
 
 ``` json
@@ -198,6 +204,8 @@ By default, the debugger will listen for connections over wifi. If the `"connect
 ```
 
 ### "port"
+
+📱 *This property is available for mobile applications only.*
 
 If the [`"connect"`](#connect) property is true, the debugger will connect on the specified port.
 
@@ -212,6 +220,8 @@ If the [`"connect"`](#connect) property is true, the debugger will connect on th
 ```
 
 ### "platform"
+
+📱 *This property is available for mobile applications only.*
 
 Before connecting the debugger, the application will be installed over USB on a mobile device running the specified platform.
 
