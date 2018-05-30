@@ -118,4 +118,5 @@ On Linux, set `runtimeExecutable` to the absolute path of the executable file:
 
 ## Further Reading
 
+* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Visual Studio Code: Debugging (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
