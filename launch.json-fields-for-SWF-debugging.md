@@ -1,4 +1,32 @@
-When debugging SWF files in Adobe AIR or Flash Player using the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/), a number of special fields may be specified in *launch.json*.
+The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) provides a debugger for SWF files, which allows you to debug an application running in either Adobe AIR or Flash Player. In the case of Adobe AIR apps, you can either debug in the simulator running on your computer or you can connect the debugger to an AIR app running on a mobile device.
+
+SWF debugging support several custom configuration options, and they may be specified in Visual Studio Code's standard *launch.json* file.
+
+## Examples
+
+The following launch configurations are provided by default:
+
+``` json
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "swf",
+			"request": "launch",
+			"name": "Launch SWF"
+		},
+		{
+			"type": "swf",
+			"request": "attach",
+			"name": "Attach SWF"
+		}
+	]
+}
+```
+
+The "launch" request will launch your application in Adobe AIR or Flash Player, depending on your type of project. The "attach" request allows you to launch an application manually before connecting the debugger.
+
+## SWF Options
 
 ### "args"
 
@@ -146,3 +174,4 @@ The following `versionPlatform` values are supported:
 
 * [Configuration settings for simulating common mobile devices in Adobe AIR](launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR)
 * [Building Adobe AIR Applications: AIR Debug Launcher (ADL) (adobe.com)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
+* [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
