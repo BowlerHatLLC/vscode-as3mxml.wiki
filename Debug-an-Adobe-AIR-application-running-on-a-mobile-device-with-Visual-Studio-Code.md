@@ -8,11 +8,11 @@
 
 	-----
 
-	If *.vscode/launch.json* already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
+	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
 
 	-----
 
-1. A new editor will open with a *launch.json* file that looks something like this:
+1. A new editor will open with a [*launch.json*](launch.json-fields-for-SWF-debugging) file that looks something like this:
 
 	``` json5
 	{
