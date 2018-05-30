@@ -385,9 +385,7 @@ Specifies classes or directories to add to the SWC file. When specifying classes
 
 ## JavaScript Compiler Options
 
-👑 *The following compiler options apply only when transpiling ActionScript to JavaScript with Apache Royale*
-
-The following options apply only when transpiling ActionScript to JavaScript.
+The following compiler options apply only when transpiling ActionScript to JavaScript with Apache Royale.
 
 ### "html-output-filename"
 
