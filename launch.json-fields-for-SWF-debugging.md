@@ -132,9 +132,9 @@ The following `profile` values are supported:
 
 To pass arguments to an Adobe AIR application that you're launching, use [`args`](#args) instead.
 
-### "screenDPI"
+### "screenDPI" 📱
 
-The screen density (sometimes called DPI or PPI) of the mobile device to simulate. Customizes the value returned by [`flash.system.Capabilities.screenDPI`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#screenDPI). Typically used in combination with `screensize`.
+**(Mobile)** The screen density (sometimes called DPI or PPI) of the mobile device to simulate. Customizes the value returned by [`flash.system.Capabilities.screenDPI`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#screenDPI). Typically used in combination with `screensize`.
 
 ``` json
 {
