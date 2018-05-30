@@ -1,6 +1,6 @@
 The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) provides a debugger for SWF files, which allows you to debug an application running in either Adobe AIR or Flash Player. In the case of mobile Adobe AIR apps, you can either [debug in the simulator running on your computer](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code) or you can [connect the debugger to an AIR app running on a mobile device](Debug-an-Adobe-AIR-application-running-on-a-mobile-device-with-Visual-Studio-Code).
 
-Several custom configuration options are available when debugging SWFs, and these options may be specified in Visual Studio Code's standard *launch.json* file.
+Several custom configuration options are available when debugging SWFs, and these options may be specified in Visual Studio Code's [standard *launch.json* file](https://code.visualstudio.com/docs/editor/debugging#_launchjson-attributes).
 
 ## Table of Contents
 
