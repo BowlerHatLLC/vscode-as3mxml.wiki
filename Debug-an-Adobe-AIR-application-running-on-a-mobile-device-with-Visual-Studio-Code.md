@@ -47,6 +47,7 @@
 
 ## Further Reading
 
+* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
 * [Adobe: Installing AIR and AIR applications on mobile devices](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html)
 * [Adobe: ADT installApp command](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html)
