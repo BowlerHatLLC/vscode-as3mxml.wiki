@@ -16,11 +16,11 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 
 	-----
 
-	If *.vscode/launch.json* already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
+	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
 
 	-----
 
-1. A new editor will open with a *launch.json* file that looks something like this:
+1. A new editor will open with a [*launch.json*](launch.json-fields-for-SWF-debugging) file that looks something like this:
 
 	``` json5
 	{
@@ -62,9 +62,9 @@ Please refer to the [Adobe Flash Player content debugger compatibility table](Ad
 
 ## Build automatically before debugging
 
-Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure *launch.json* to build your project automatically when you ask it to start debugging.
+Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to build your project automatically when you ask it to start debugging.
 
-If you set the `preLaunchTask` field in *launch.json* to the same value as the `identifier` field of the [default build task from *tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
+If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the same value as the `identifier` field of the [default build task from *tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
 
 > **Warning:** If you're compiling debug builds using the [*Quick Compile & Debug* command](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code), **DO NOT** use `preLaunchTask`. It will cause your project to build twice before starting the debugger, which won't be very "quick" at all! 😄
 
@@ -89,7 +89,7 @@ In the following *tasks.json*, the default build task has a `"build-debug"` iden
 }
 ```
 
-Specify that identifier as the `preLaunchTask` in *launch.json* to run that task automatically when launching in the debugger:
+Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fields-for-SWF-debugging) to run that task automatically when launching in the debugger:
 
 ``` json5
 {
@@ -105,7 +105,7 @@ Specify that identifier as the `preLaunchTask` in *launch.json* to run that task
 
 If possible, a web browser will open automatically when you debug a SWF embedded in HTML. On Windows and macOS, the debugger will open your default web browser if the Adobe Flash Player plugin is installed. On Linux, the debugger will attempt to open Firefox.
 
-If your default web browser cannot be opened automatically — or if you prefer to test SWF content in a different web browser — you may add the `runtimeExecutable` field in *launch.json* to customize which application is launched.
+If your default web browser cannot be opened automatically — or if you prefer to test SWF content in a different web browser — you may add the `runtimeExecutable` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to customize which application is launched.
 
 On Windows, set `runtimeExecutable` to the absolute path of the browser's `.exe` file:
 
