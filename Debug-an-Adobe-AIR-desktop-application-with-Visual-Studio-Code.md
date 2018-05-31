@@ -99,5 +99,5 @@ For details about how to unpackage your ANEs for debugging, search for the docum
 ## Further Reading
 
 * [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
-* [Visual Studio Code: Debugging (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
+* [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 * [Building Adobe AIR Applications: AIR Debug Launcher (ADL) (adobe.com)](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
