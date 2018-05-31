@@ -43,7 +43,10 @@
 		"request": "attach",
 		"name": "Install and Attach (iOS)",
 		"platform: "ios"
-	},
+	}
+	```
+
+	``` json5
 	{
 		"type": "swf",
 		"request": "attach",
