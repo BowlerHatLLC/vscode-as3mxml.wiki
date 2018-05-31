@@ -71,8 +71,6 @@ In the following *tasks.json*, we have some tasks to package a debug build for i
 
 ``` json5
 {
-	// See https://go.microsoft.com/fwlink/?LinkId=733558
-	// for the documentation about the tasks.json format
 	"version": "2.0.0",
 	"tasks": [
 		{
@@ -95,9 +93,6 @@ Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fi
 
 ``` json5
 {
-	// Use IntelliSense to learn about possible SWF debug attributes.
-	// Hover to view descriptions of existing attributes.
-	// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
 	"version": "0.2.0",
 	"configurations": [
 		{
