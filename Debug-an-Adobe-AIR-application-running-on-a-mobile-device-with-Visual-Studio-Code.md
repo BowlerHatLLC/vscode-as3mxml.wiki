@@ -42,7 +42,7 @@
 		"type": "swf",
 		"request": "attach",
 		"name": "Install and Attach (iOS)",
-		"platform: "ios"
+		"platform": "ios"
 	}
 	```
 
@@ -51,7 +51,7 @@
 		"type": "swf",
 		"request": "attach",
 		"name": "Install and Attach (Android)",
-		"platform: "android"
+		"platform": "android"
 	}
 	```
 
