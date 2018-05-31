@@ -134,5 +134,5 @@ On Linux, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtime
 ## Further Reading
 
 * [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
-* [Visual Studio Code: Debugging (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
+* [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 * [Adobe Flash Player content debugger compatibility table](Adobe-Flash-Player-content-debugger-compatibility-table)
