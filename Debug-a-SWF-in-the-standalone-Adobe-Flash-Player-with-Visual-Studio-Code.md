@@ -91,9 +91,9 @@ Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fi
 
 If possible, the standalone Adobe Flash Player will open automatically when you debug a SWF program. On Windows and macOS, the debugger will look for an application that is associated with the `.swf` file extension. On Linux, the debugger will attempt to find a `flashplayer` or `flashplayerdebugger` executable by searching the directories registered with the `$PATH` environment variable.
 
-If the standalone Adobe Flash Player cannot be opened automatically — or if you prefer to test SWF content in a specific version of Adobe Flash Player — you may add the `runtimeExecutable` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to customize which application is launched.
+If the standalone Adobe Flash Player cannot be opened automatically — or if you prefer to test SWF content in a specific version of Adobe Flash Player — you may add the [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) field in [*launch.json*](launch.json-fields-for-SWF-debugging) to customize which application is launched.
 
-On Windows, set `runtimeExecutable` to the absolute path of the `.exe` file:
+On Windows, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) to the absolute path of the `.exe` file:
 
 ``` json
 {
@@ -104,13 +104,13 @@ On Windows, set `runtimeExecutable` to the absolute path of the `.exe` file:
 }
 ```
 
-On macOS, set `runtimeExecutable` to the absolute path of the `.app` file:
+On macOS, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) to the absolute path of the `.app` file:
 
 ``` json
 "runtimeExecutable": "/Applications/Flash Player.app"
 ```
 
-On Linux, set `runtimeExecutable` to the absolute path of the executable file:
+On Linux, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) to the absolute path of the executable file:
 
 ``` json
 "runtimeExecutable": "/home/Downloads/flashplayerdebugger"
