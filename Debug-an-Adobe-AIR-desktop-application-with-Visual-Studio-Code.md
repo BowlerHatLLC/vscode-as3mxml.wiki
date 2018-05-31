@@ -94,6 +94,8 @@ If your Adobe AIR mobile application requires native extensions, you can specify
 }
 ```
 
+For details about how to unpackage your ANEs for debugging, search for the documentation for the `-extdir` option at [Building Adobe AIR Applications: AIR Debug Launcher (ADL) (adobe.com)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html).
+
 ## Further Reading
 
 * [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
