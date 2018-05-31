@@ -92,5 +92,5 @@ Specify that identifier as the `preLaunchTask` in *launch.json* to run that task
 
 ## Further Reading
 
-* [Visual Studio Code: Debugging (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
+* [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 * [Debugger for Firefox extension (visualstudio.com)](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug)
