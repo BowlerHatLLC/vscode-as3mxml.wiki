@@ -58,10 +58,63 @@
 
 1. When your app is finished installing, it will launch automatically on Android and connect to the debugger over wifi. On iOS, you will need to manually launch your application before the debugger will connect.
 
+## Build automatically before debugging
+
+Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to build your project automatically when you ask it to start debugging.
+
+If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the same value as the `identifier` field of one of the tasks defined in [*tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before installing the app and debugging.
+
+In the following *tasks.json*, we have some tasks to package a debug build for iOS or Android, and each one has an identifier:
+
+``` json5
+{
+	// See https://go.microsoft.com/fwlink/?LinkId=733558
+	// for the documentation about the tasks.json format
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"identifier": "build-debug-ios",	
+			"type": "actionscript",
+			"air": "ios",
+			"debug": true
+		},
+		{
+			"identifier": "build-debug-android",	
+			"type": "actionscript",
+			"air": "android",
+			"debug": true
+		}
+	]
+}
+```
+
+Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fields-for-SWF-debugging) to run that task automatically when launching in the debugger:
+
+``` json5
+{
+	// Use IntelliSense to learn about possible SWF debug attributes.
+	// Hover to view descriptions of existing attributes.
+	// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "swf",
+			"request": "attach",
+			"name": "Install and Attach (iOS)",
+			"preLaunchTask": "build-debug-ios"
+		},
+		{
+			"type": "swf",
+			"request": "attach",
+			"name": "Install and Attach (Android)",
+			"preLaunchTask": "build-debug-android"
+		}
+	]
+}
+```
+
 ## Further Reading
 
 * [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
-* [Visual Studio Code: Debugging](https://code.visualstudio.com/docs/editor/debugging)
-* [Adobe: Installing AIR and AIR applications on mobile devices](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html)
-* [Adobe: ADT installApp command](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html)
-* [Adobe: ADT launchApp command](https://help.adobe.com/en_US/air/build/WS901d38e593cd1bac1e63e3d128fc240122-7ff8.html)
+* [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
+* [Installing AIR and AIR applications on mobile devices (adobe.com)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html)
