@@ -105,9 +105,9 @@ Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fi
 
 If possible, a web browser will open automatically when you debug a SWF embedded in HTML. On Windows and macOS, the debugger will open your default web browser if the Adobe Flash Player plugin is installed. On Linux, the debugger will attempt to open Firefox.
 
-If your default web browser cannot be opened automatically — or if you prefer to test SWF content in a different web browser — you may add the `runtimeExecutable` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to customize which application is launched.
+If your default web browser cannot be opened automatically — or if you prefer to test SWF content in a different web browser — you may add the [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) field in [*launch.json*](launch.json-fields-for-SWF-debugging) to customize which application is launched.
 
-On Windows, set `runtimeExecutable` to the absolute path of the browser's `.exe` file:
+On Windows, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) to the absolute path of the browser's `.exe` file:
 
 ``` json
 {
@@ -119,13 +119,13 @@ On Windows, set `runtimeExecutable` to the absolute path of the browser's `.exe`
 }
 ```
 
-On macOS, set `runtimeExecutable` to the absolute path of the browser's `.app` file:
+On macOS, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) to the absolute path of the browser's `.app` file:
 
 ``` json
 "runtimeExecutable": "/Applications/Firefox.app"
 ```
 
-On Linux, set `runtimeExecutable` to the absolute path of the browser's executable file:
+On Linux, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtimeexecutable) to the absolute path of the browser's executable file:
 
 ``` json
 "runtimeExecutable": "/usr/bin/firefox"
