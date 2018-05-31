@@ -332,6 +332,16 @@ Performs compile-time type checking on assignments and options supplied to metho
 }
 ```
 
+### "theme"
+
+Specifies a theme file to use with this application.
+
+``` json
+"compilerOptions": {
+	"theme": "path/to/Theme.swc"
+}
+```
+
 ### "warnings"
 
 Enables or disables all warnings.
@@ -429,6 +439,30 @@ Specifies one or more custom compiler options to pass to the Google Closure Comp
 }
 ```
 
+### "js-default-initializers"
+
+👑 *This compiler option is available for Apache Royale applications only.*
+
+Enables or disables initialization of primitive (Number, Boolean, etc.) variables with default values in the generated JavaScript.
+
+``` json
+"compilerOptions": {
+	"js-default-initializers": true
+}
+```
+
+### "js-output"
+
+👑 *This compiler option is available for Apache Royale applications only.*
+
+The path where the generated JavaScript output should be saved, if [`output`](#output) is also being used for the SWF output path.
+
+``` json
+"compilerOptions": {
+	"js-output": "path/to/output"
+}
+```
+
 ### "remove-circulars"
 
 👑 *This compiler option is available for Apache Royale applications only.*
@@ -475,6 +509,18 @@ The following values for `"targets"` are supported:
 * `"JSNode"`
 * `"JSNodeModule"`
 * `"SWF"`
+
+### "warn-public-vars"
+
+👑 *This compiler option is available for Apache Royale applications only.*
+
+Enables or disables warnings about using public variables.
+
+``` json
+"compilerOptions": {
+	"warn-public-vars": true
+}
+```
 
 ## SWF Compiler Options
 
