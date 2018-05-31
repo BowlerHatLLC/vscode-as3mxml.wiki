@@ -35,15 +35,28 @@
 	}
 	```
 
-	We'll be using the **Attach SWF** debug configuration in a moment.
+1. To debug on a mobile device, we'll need to add a couple of new launch configurations to this file.
 
-1. [Package the Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). It should be a debug build for either iOS or Android.
+	``` json5
+	{
+		"type": "swf",
+		"request": "attach",
+		"name": "Install and Attach (iOS)",
+		"platform: "ios"
+	},
+	{
+		"type": "swf",
+		"request": "attach",
+		"name": "Install and Attach (Android)",
+		"platform: "android"
+	}
+	```
 
-1. Install the Adobe AIR application on your iOS or Android device. You may use the [Adobe AIR ADT installApp command](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html) from the command line. Alternatively, iOS apps may be installed from Xcode on a computer running macOS.
+1. [Package the Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). It must be a debug build for either iOS or Android.
 
-1. Ensure that the **Attach SWF** configuration is selected is the **Debug** sidebar, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Ensure that one of the new **Install and Attach** configurations is selected is the **Debug** sidebar, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
-1. Launch your application on the iOS or Android device. If you prefer, you may use the [Adobe AIR ADT launchApp command](https://help.adobe.com/en_US/air/build/WS901d38e593cd1bac1e63e3d128fc240122-7ff8.html) from the command line.
+1. When your app is finished installing, it will launch automatically on Android and connect to the debugger over wifi. On iOS, you will need to manually launch your application before the debugger will connect.
 
 ## Further Reading
 
