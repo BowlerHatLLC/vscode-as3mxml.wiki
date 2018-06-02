@@ -375,7 +375,7 @@ Specifies namespace-style components in the SWC file. You specify a list of URIs
 
 ``` json
 "compilerOptions": {
-	"include-namesplaces": [
+	"include-namespaces": [
 		"http://ns.example.com",
 		"library://example.com/library"
 	]
