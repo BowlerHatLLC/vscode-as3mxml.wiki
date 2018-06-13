@@ -652,11 +652,11 @@ Additional files to package with the Adobe AIR application. Each entry in this a
 	"files": [
 		{
 			"file": "icons/icon48.png",
-			"path": "."
+			"path": "icon48.png"
 		},
 		{
 			"file": "icons/icon128.png",
-			"path": "."
+			"path": "icon128.png"
 		}
 	]
 }
