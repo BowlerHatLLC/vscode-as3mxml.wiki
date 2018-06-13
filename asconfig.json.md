@@ -645,7 +645,7 @@ One or more specified directories that contain ANE files for native extensions t
 
 ### "files"
 
-Additional files to package with the Adobe AIR application. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source path of a file (or directory) to include in the application package. The `path` field refers to the path to the destination directory of the file inside the application package.
+Additional files to package with the Adobe AIR application. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file (or directory) on your computer. The `path` field refers to the destination path of the file inside the application package.
 
 ``` json
 "airOptions": {
