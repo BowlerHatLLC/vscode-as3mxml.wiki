@@ -99,12 +99,14 @@ Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fi
 			"type": "swf",
 			"request": "attach",
 			"name": "Install and Attach (iOS)",
+			"platform": "ios",
 			"preLaunchTask": "build-debug-ios"
 		},
 		{
 			"type": "swf",
 			"request": "attach",
 			"name": "Install and Attach (Android)",
+			"platform": "android",
 			"preLaunchTask": "build-debug-android"
 		}
 	]
