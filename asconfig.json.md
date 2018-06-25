@@ -898,7 +898,7 @@ The path to the iOS SDK.
 ``` json
 "airOptions": {
 	"ios": {
-		"listen": true
+		"platformsdk": "/path/to/platform_sdk"
 	}
 }
 ```
@@ -976,7 +976,7 @@ The path to the Android SDK.
 ``` json
 "airOptions": {
 	"android": {
-		"listen": true
+		"platformsdk": "/path/to/platform_sdk"
 	}
 }
 ```
