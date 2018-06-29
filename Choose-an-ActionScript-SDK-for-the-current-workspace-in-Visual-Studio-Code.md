@@ -52,4 +52,5 @@ Alternatively, you may open Visual Studio Code's settings and modify the [`nextg
 
 ## Next Steps
 
+* [Create a new ActionScript project in Visual Studio Code](Create-a-new-ActionScript-project-in-Visual-Studio-Code)
 * [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
