@@ -2,6 +2,7 @@
 
 * [Installation](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code)
 * [Choose an SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+* [Create a new project](Create-a-new-ActionScript-project-in-Visual-Studio-Code)
 * [Build a project](Build-an-ActionScript-project-in-Visual-Studio-Code)
 * [Package Adobe AIR app](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
 * [Common issues](Common-issues)
