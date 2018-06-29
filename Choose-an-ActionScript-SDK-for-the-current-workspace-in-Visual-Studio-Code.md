@@ -54,3 +54,4 @@ Alternatively, you may open Visual Studio Code's settings and modify the [`nextg
 
 * [Create a new ActionScript project in Visual Studio Code](Create-a-new-ActionScript-project-in-Visual-Studio-Code)
 * [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
+* [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
