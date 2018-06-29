@@ -21,3 +21,4 @@ You will be asked to restart Visual Studio Code, and then you're ready to create
 * [Choose an ActionScript SDK for your workspace](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 * [Create a new ActionScript project](Create-a-new-ActionScript-project-in-Visual-Studio-Code)
 * [Build an ActionScript project](Build-an-ActionScript-project-in-Visual-Studio-Code)
+* [Package and Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
