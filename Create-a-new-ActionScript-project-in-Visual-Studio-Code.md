@@ -1,4 +1,4 @@
-To create a new project using the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/), you must open a folder for your project and add a file named [*asconfig.json*](asconfig.json) to the root of the project. This [*asconfig.json*](asconfig.json) file is used to configure things like [compiler options](asconfig.json#compiler-options) and [Adobe AIR packaging options](asconfig.json#adobe-air-options). Adding this file to your project will enable code intelligence in *.as* and *.mxml* files.
+To create a new project using the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/), you must open a folder for your project and create a file named [*asconfig.json*](asconfig.json). This configuration(asconfig.json) file is used to set up your project's [compiler options](asconfig.json#compiler-options) and [Adobe AIR packaging options](asconfig.json#adobe-air-options). Adding this file to your project will enable code intelligence in *.as* and *.mxml* files.
 
 ## Project types
 
