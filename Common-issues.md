@@ -40,7 +40,7 @@ You may receive this error if the default [`target-player`](asconfig.json#target
 
 Your SDK must contain a *playerglobal.swc* file in the appropriate folder in the SDK for the specified `target-player` value. For version 10.1, it should be *frameworks/libs/player/10/playerglobal.swc*.
 
-## "Error: Unable to resolve root class of SWF" when class is in a package
+### "Error: Unable to resolve root class of SWF" when class is in a package
 
 Add your project's source directory to the [`source-path`](asconfig.json#source-path) compiler option. This happens automatically only when the main class isn't in a package.
 
