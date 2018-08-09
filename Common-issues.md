@@ -84,4 +84,4 @@ As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web
 
 The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
 
-Note: The `debugger` statement cannot be used in ActionScript. It must be added in the JavaScript `<script>` tag on the HTML page.
+Note: The `debugger` statement cannot be used in ActionScript. It must be added inside the JavaScript `<script>` tag on the HTML page.
