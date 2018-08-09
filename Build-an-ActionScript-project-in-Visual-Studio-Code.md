@@ -14,7 +14,7 @@ A list of available tasks for ActionScript projects will appear (you may see som
 
 ![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
 
-> If you don't see these tasks, you may have forgotten to create an [*asconfig.json*](asconfig.json) file for your project.
+> If you don't see these tasks, you may have forgotten to create an [*asconfig.json*](asconfig.json) file for your project. Or you may have accidentally saved it in the wrong location.
 
 You may choose to compile a debug or release build of your project.
 
