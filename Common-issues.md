@@ -52,10 +52,6 @@ Check that the XML namespace in your AIR application descriptor matches the vers
 
 Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the `swf-version` compiler option to the appropriate value for the older version of AIR that you are targeting.
 
-### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to launch an Adobe AIR app
-
-The SWF debugger from your SDK will automatically detect the correct runtime to launch based on certain rules. The file name of the AIR application descriptor **must** end with either *-app.xml* or *application.xml*. For instance, *mygame.xml* will not be correctly detected as an AIR application descriptor.
-
 ### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to launch a SWF in Adobe Flash Player
 
 Download the **Adobe Flash Player projector content debugger** for your platform from [Adobe Flash Player Debug Downloads](https://www.adobe.com/support/flashplayer/debug_downloads.html), and make it the default program that opens *.swf* files.
@@ -88,4 +84,4 @@ As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web
 
 The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
 
-Note: The `debugger` statement cannot be used in ActionScript. It must be added in the JavaScript on the HTML page.
+Note: The `debugger` statement cannot be used in ActionScript. It must be added in the JavaScript `<script>` tag on the HTML page.
