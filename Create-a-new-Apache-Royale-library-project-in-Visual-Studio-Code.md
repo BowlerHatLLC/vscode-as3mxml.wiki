@@ -33,7 +33,7 @@ Learn to set up a project in Visual Studio Code to create a SWC library for [Apa
 
 	In addition to `include-sources`, you may also use the `include-classes` or `include-namespaces` compiler options to include code in your library. See [Library Compiler Options for asconfig.json](asconfig.json#library-compiler-options) for details.
 
-	If you need to set the [`config`](asconfig.json#config) field `"js"`, replace the `"JSRoyale"` target with `"JS"` instead. Similarly, when using the config value `"node"`, replace the `"JSRoyale"` with `"JSNode"` instead.
+	If you need to set the [`config`](asconfig.json#config) field to `"js"`, you must replace the `"JSRoyale"` target with `"JS"` instead. Similarly, when using the config value `"node"`, replace the `"JSRoyale"` target with `"JSNode"`.
 
 1. Create directory named *src*.
 
