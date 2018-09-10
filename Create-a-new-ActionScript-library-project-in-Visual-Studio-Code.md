@@ -27,7 +27,7 @@ Learn to set up a project in Visual Studio Code to create a SWC library.
 	}
 	```
 
-	Alternatively, you may use the `include-classes` or `include-namespaces` compiler options to include code in your library. See [Library Compiler Options for asconfig.json](asconfig.json#library-compiler-options) for details.
+	In addition to `include-sources`, you may also use the `include-classes` or `include-namespaces` compiler options to include code in your library. See [Library Compiler Options for asconfig.json](asconfig.json#library-compiler-options) for details.
 
 	To include the Adobe AIR libraries, set the `config` field to `"air"` or `"airmobile"`:
 
