@@ -6,7 +6,7 @@ To package an Adobe AIR application in Visual Studio Code, you first need to cre
 
 Start by [creating a new project for an Adobe AIR desktop application](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms).
 
-Go to the **Tasks** menu and select **Run Task...**
+Go to the **Terminal** menu and select **Run Task...**
 
 A list of available tasks for your current workspace will appear, and you should see a few tasks for Adobe AIR.
 
@@ -24,7 +24,7 @@ When you select a task, Visual Studio Code will run the compiler and the AIR Dev
 
 Start by [creating a new project for an Adobe AIR mobile application](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
-Go to the **Tasks** menu and select **Run Task...**
+Go to the **Terminal** menu and select **Run Task...**
 
 A list of available tasks for your current workspace will appear, and you should see several tasks for Adobe AIR.
 
