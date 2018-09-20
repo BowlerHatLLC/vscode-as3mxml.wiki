@@ -6,7 +6,7 @@ To build a project in Visual Studio Code, you will need to [configure your works
 
 The extension integrates with [Visual Studio Code's task system](https://code.visualstudio.com/docs/editor/tasks) to provide a number of tasks to build your application.
 
-Go to the **Tasks** menu and select **Run Build Task...**
+Go to the **Terminal** menu and select **Run Build Task...**
 
 > Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
@@ -26,7 +26,7 @@ In the following section, you'll learn how to make one of these options into the
 
 If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-1. Go to the **Tasks** menu and select **Configure Default Build Task**.
+1. Go to the **Terminal** menu and select **Configure Default Build Task...**.
 
 1. From the list of available tasks, choose *ActionScript: compile debug build*
 
@@ -62,7 +62,7 @@ If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<
 
 ## Release builds and all other tasks
 
-After you've made compiling a debug build your default task, you may still occasionally need to run other tasks, such as compiling a release build or [packaging an Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). To see the complete list of tasks again, go to the **Tasks** menu and choose **Run Task...**.
+After you've made compiling a debug build your default task, you may still occasionally need to run other tasks, such as compiling a release build or [packaging an Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). To see the complete list of tasks again, go to the **Terminal** menu and choose **Run Task...**.
 
 ## Further Reading
 
