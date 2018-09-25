@@ -108,12 +108,26 @@ The following `profile` values are supported:
 
 **(Advanced)** Path to runtime executable, such as the standalone version of Adobe Flash Player, a web browser, or AIR Debug Launcher. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
 
+In the following example, an HTML file with an embedded SWF is launched in a web browser on Windows:
+
 ``` json
 {
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"program": "bin-debug/MyProject.swf"
+	"program": "bin-debug/index.html",
+	"runtimeExecutable": "c:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe"
+}
+```
+
+In the next example, the standalone Flash Player is launched on macOS:
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"runtimeExecutable": "/Applications/Flash Player.app"
 }
 ```
 
