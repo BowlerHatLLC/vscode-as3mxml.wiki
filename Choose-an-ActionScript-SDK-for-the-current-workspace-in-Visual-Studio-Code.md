@@ -32,7 +32,7 @@ A list of available SDKs will be displayed:
 
 ![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker.png)
 
-When you choose one of the SDKs from this list, it will update the [`nextgenas.sdk.framework`](./Extension-settings#nextgenassdkframework) setting in your current workspace. The extension will load the framework from the selected SDK to provide API completion and other code intelligence features for that particular SDK.
+When you choose one of the SDKs from this list, it will update the [`as3mxml.sdk.framework`](./Extension-settings#as3mxmlsdkframework) setting in your current workspace. The extension will load the framework from the selected SDK to provide API completion and other code intelligence features for that particular SDK.
 
 > **Tip:** You can also select the workspace SDK by clicking the name of the current SDK in the status bar, if it is currently displayed.
 
@@ -40,11 +40,11 @@ When you choose one of the SDKs from this list, it will update the [`nextgenas.s
 
 The first time that you open the SDK picker, you may see several SDKs populated automatically from known locations (such as the SDKs installed with Adobe Flash Builder or defined on your `PATH`, `ROYALE_HOME`, or `FLEX_HOME` environment variables). You should also see an option that says **Add more SDKs to this list...**. You can select this option to activate an dialog that allows you to select any folder from your computer that contains one or more SDKs.
 
-Alternatively, you may open Visual Studio Code's settings and modify the [`nextgenas.sdk.searchPaths`](./Extension-settings#nextgenassdksearchpaths) setting manually:
+Alternatively, you may open Visual Studio Code's settings and modify the [`as3mxml.sdk.searchPaths`](./Extension-settings#as3mxmlsdksearchpaths) setting manually:
 
 ``` json
 {
-	"nextgenas.sdk.searchPaths": [
+	"as3mxml.sdk.searchPaths": [
 		"/path/to/downloaded/sdks"
 	]
 }
