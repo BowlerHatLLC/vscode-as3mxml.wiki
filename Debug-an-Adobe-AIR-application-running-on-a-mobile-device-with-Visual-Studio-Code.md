@@ -61,6 +61,10 @@
 
 1. When your app is finished installing, it will launch automatically on Android. On iOS, you will need to manually launch your application before the debugger will connect.
 
+## USB Debugging
+
+By default, debugging an Adobe AIR application on a mobile device will connect over wifi. To debug over USB instead, see `listen` in [*asconfig.json*](asconfig.json) and [`connect` in *launch.json*](launch.json-fields-for-SWF-debugging#connect) for details.
+
 ## Build automatically before debugging
 
 Instead of packaging your AIR app manually before debugging, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to run a task automatically when you start the debugger.
