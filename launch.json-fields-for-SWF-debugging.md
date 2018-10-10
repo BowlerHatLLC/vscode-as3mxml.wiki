@@ -213,9 +213,12 @@ By default, the debugger will listen for connections over wifi. If the `"connect
 	"type": "swf",
 	"request": "attach",
 	"name": "Attach SWF",
-	"connect": true
+	"connect": true,
+	"platform": "android"
 }
 ```
+
+When setting the `connect` field to `true` in *launch.json*, you must also set the `listen` field to `true` in the `airOptions` section of [*asconfig.json*](asconfig.json). For more details, see [*asconfig.json* Android options](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#android-options) or [*asconfig.json* iOS options](asconfig.json#ios-options).
 
 ### "port"
 
