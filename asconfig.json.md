@@ -891,7 +891,7 @@ Specifies if the app will listen for an incoming connection to a debugger over U
 }
 ```
 
-When setting `listen` to `true` in *asconfig.json*, you must also set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true` in [*launch.json*](launch.json-fields-for-SWF-debugging).
+When setting the `listen` field to `true` in *asconfig.json*, you must also set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true` in [*launch.json*](launch.json-fields-for-SWF-debugging).
 
 ### "platformsdk"
 
@@ -970,6 +970,8 @@ Specifies if the app will listen for an incoming connection to a debugger over U
 	}
 }
 ```
+
+When setting the `listen` field to `true` in *asconfig.json*, you must also set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true` in [*launch.json*](launch.json-fields-for-SWF-debugging).
 
 ### "platformsdk"
 
