@@ -867,7 +867,7 @@ Enables the telemetry-based ActionScript sampler in iOS applications.
 
 ### "connect"
 
-Specifies if the app will attempt to connect to a remote debugger (usually over Wi-Fi). Set to true or false, or optionally specify the host string of the computer running the debugger.
+Specifies if the app will attempt to connect to a remote debugger (usually over Wi-Fi). Set to `true` or `false`, or optionally specify the host string of the computer running the debugger.
 
 ``` json
 "airOptions": {
@@ -881,7 +881,7 @@ For a debug build, `connect` defaults to `true`, unless another value for `conne
 
 ### "listen"
 
-Specifies if the app will listen for an incoming connection to a debugger over USB. Set to true or false, or optionally specify the port to listen on.
+Specifies if the app will listen for an incoming connection to a debugger over USB. Set to `true` or `false`, or optionally specify the port to listen on.
 
 ``` json
 "airOptions": {
@@ -890,6 +890,8 @@ Specifies if the app will listen for an incoming connection to a debugger over U
 	}
 }
 ```
+
+When setting `listen` to `true` in *asconfig.json*, you must also set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true` in [*launch.json*](launch.json-fields-for-SWF-debugging).
 
 ### "platformsdk"
 
