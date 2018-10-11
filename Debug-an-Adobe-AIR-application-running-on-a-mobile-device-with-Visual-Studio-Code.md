@@ -65,7 +65,7 @@
 
 By default, debugging an Adobe AIR application on a mobile device will connect over wifi. To debug over USB instead, see `listen` in [*asconfig.json*](asconfig.json) and [`connect` in *launch.json*](launch.json-fields-for-SWF-debugging#connect) for details.
 
-Additionally, you will need to run one of the following commands:
+Additionally, you will need to run one of the following commands.
 
 For Android devices, run the following **adb** command:
 
