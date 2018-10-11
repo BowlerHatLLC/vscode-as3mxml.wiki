@@ -78,7 +78,7 @@ adb forward tcp:7936 tcp:7936
 For iOS devices, run the following **idb** command:
 
 ```
-adb forward tcp:7936 tcp:7936
+idb -forward 7936 7936 1
 ```
 
 **idb** is located in **<ActionScript SDK>/lib/aot/bin/iOSBin**.
