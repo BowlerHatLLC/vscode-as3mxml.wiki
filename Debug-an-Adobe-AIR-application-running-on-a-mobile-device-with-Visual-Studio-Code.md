@@ -73,7 +73,7 @@ For Android devices, run the following **adb** command:
 adb forward tcp:7936 tcp:7936
 ```
 
-**adb** is located in **<ActionScript SDK>/lib/android/bin**.
+**adb** is located in *<ActionScript SDK>/lib/android/bin*.
 
 For iOS devices, run the following **idb** command:
 
@@ -81,7 +81,7 @@ For iOS devices, run the following **idb** command:
 idb -forward 7936 7936 1
 ```
 
-**idb** is located in **<ActionScript SDK>/lib/aot/bin/iOSBin**.
+**idb** is located in *<ActionScript SDK>/lib/aot/bin/iOSBin*.
 
 ## Build automatically before debugging
 
