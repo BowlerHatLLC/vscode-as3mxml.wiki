@@ -176,7 +176,7 @@ Copies all files in the source path that don't have `.as` or `.mxml` extensions 
 
 ### "htmlTemplate"
 
-Copies a folder containing a template for a SWF embedded in HTML to the output directory. Files such as *index.template.html* containing tokens like `${bgcolor}` will be populated automatically based on the project's compiler options.
+Copies a folder containing a template for HTML that embeds a SWF file to the output directory. Files such as *index.template.html* containing tokens like `${bgcolor}` will be populated automatically based on the project's compiler options.
 
 ``` json
 {
