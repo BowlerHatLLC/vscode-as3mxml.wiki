@@ -235,7 +235,7 @@ Defines a global constant at compile time. May be a boolean, number, string, or 
 ]
 ```
 
-For boolean and numeric values, you may pass in literals like `true`, `false`, or `123`. String values must be formatted with nested quotes, like "'hello'", because the compiler will attempt to evaluate an expression when it encounters quotes.
+For boolean and numeric values, you may pass in literals like `true`, `false`, or `123`. String values must be formatted with nested quotes, like `"'hello'"`, because the compiler will attempt to evaluate an expression when it encounters quotes.
 
 ### "dump-config"
 
