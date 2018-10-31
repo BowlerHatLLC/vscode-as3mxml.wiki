@@ -186,11 +186,11 @@ Copies a folder containing a template for HTML that embeds a SWF file to the out
 
 The values for the following tokens will be populated based on your compiler options:
 
-* `default-background-color` populates `${bgcolor}`
-* `default-size` populates `${width}` and `${height}`
-* `target-player` populates `${version_major}`, `${version_minor}`, and `${version_revision}`
-* `output` populates `${swf}`
-* The name of your main class populates `${application}`
+* `default-background-color` populates `${bgcolor}`. Defaults to `#ffffff`.
+* `default-size` populates `${width}` and `${height}`. Defaults to `100%` for both values.
+* `target-player` populates `${version_major}`, `${version_minor}`, and `${version_revision}`. Defaults to `9.0.124`.
+* `output` populates `${swf}`.
+* The name of your main class populates `${application}`.
 
 ## Compiler Options
 
