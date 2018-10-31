@@ -174,6 +174,24 @@ Copies all files in the source path that don't have `.as` or `.mxml` extensions 
 
 **Warning:** If the output directory overlaps with the source path, no files will be copied.
 
+### "htmlTemplate"
+
+Copies a folder containing a template for a SWF embedded in HTML to the output directory. Files such as *index.template.html* containing tokens like `${bgcolor}` will be populated automatically based on the project's compiler options.
+
+``` json
+{
+	"htmlTemplate": "./html-template"
+}
+```
+
+The values for the following tokens will be populated based on your compiler options:
+
+* `default-background-color` populates `${bgcolor}`
+* `default-size` populates `${width}` and `${height}`
+* `target-player` populates `${version_major}`, `${version_minor}`, and `${version_revision}`
+* `output` populates `${swf}`
+* The name of your main class populates `${application}`
+
 ## Compiler Options
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
@@ -533,6 +551,16 @@ In a SWF project, enables advanced telemetry for Adobe Scout. The default value 
 ``` json
 "compilerOptions": {
 	"advanced-telemetry": true
+}
+```
+
+### "default-background-color"
+
+Sets the SWF application's stage background color. The default value is `#ffffff`.
+
+``` json
+"compilerOptions": {
+	"default-background-color": "#000000"
 }
 ```
 
