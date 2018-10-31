@@ -217,7 +217,7 @@ Defines a global constant at compile time. May be a boolean, number, string, or 
 ]
 ```
 
-For details, see [Flex: Using conditional compilation](http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf69084-7abd.html)
+For boolean and numeric values, you may pass in literals like `true`, `false`, or `123`. String values must be wrapped in two sets of quotes because the compiler will attempt to evaluate an expression if it encounters a single set of quotes.
 
 ### "dump-config"
 
