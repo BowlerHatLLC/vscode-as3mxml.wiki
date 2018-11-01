@@ -192,7 +192,7 @@ The values for the following tokens will be populated based on your compiler opt
 * `output` populates `${swf}`.
 * The name of your main class populates `${application}`.
 
-Your workspace's SDK should contain a number of supported templates that you may copy into your project's workspace. For instance, many SDKs contain a template that uses [SWFObject](https://github.com/swfobject/swfobject) at *<SDK path>/template/swfobject*.
+Your workspace's SDK should contain a number of supported templates that you may copy into your project's workspace. For instance, many SDKs contain a template that uses [SWFObject](https://github.com/swfobject/swfobject) at *&lt;SDK path*gt;/template/swfobject*.
 
 ## Compiler Options
 
