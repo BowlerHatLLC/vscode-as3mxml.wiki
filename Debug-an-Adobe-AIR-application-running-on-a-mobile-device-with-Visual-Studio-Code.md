@@ -63,25 +63,36 @@
 
 ## USB Debugging
 
-By default, debugging an Adobe AIR application on a mobile device will connect over wifi. To debug over USB instead, see `listen` in [*asconfig.json*](asconfig.json) and [`connect` in *launch.json*](launch.json-fields-for-SWF-debugging#connect) for details.
+By default, attaching the debugger to an Adobe AIR application that is running on a mobile device will attempt to connect over wifi. To debug over USB instead, you must modify a couple of fields in your configuration files.
 
-Additionally, you will need to run one of the following commands.
+In [*asconfig.json*](asconfig.json), set the `listen` field in the [`ios`](asconfig.json#ios-options) or [`android`](asconfig.json#android-options) section to `true`:
 
-For Android devices, run the following **adb** command:
-
+``` json5
+{
+	"airOptions": {
+		"ios": {
+			"listen": true
+		},
+		"android": {
+			"listen": true
+		}
+	}
+}
 ```
-adb forward tcp:7936 tcp:7936
+
+In [*launch.json*](launch.json-fields-for-SWF-debugging), set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true`:
+
+``` json5
+{
+	"type": "swf",
+	"request": "attach",
+	"name": "Attach SWF",
+	"connect": true,
+	"platform": "android"
+}
 ```
 
-**adb** is located in *<ActionScript SDK>/lib/android/bin*.
-
-For iOS devices, run the following **idb** command:
-
-```
-idb -forward 7936 7936 1
-```
-
-**idb** is located in *<ActionScript SDK>/lib/aot/bin/iOSBin*.
+Be sure to set the [`platform`](launch.json-fields-for-SWF-debugging#platform) field in *launch.json* to either `"ios"` or `"android"`, depending on which type of device you have connected over USB. This will automatically install the application on your mobile devices when the debugger starts.
 
 ## Build automatically before debugging
 
