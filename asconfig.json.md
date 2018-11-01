@@ -192,6 +192,8 @@ The values for the following tokens will be populated based on your compiler opt
 * `output` populates `${swf}`.
 * The name of your main class populates `${application}`.
 
+Your ActionScript SDK contains a number of templates that you can copy into your workspace. For instance, many SDKs contain a template that uses [SWFObject](https://github.com/swfobject/swfobject) at *<SDK path>/template/swfobject*.
+
 ## Compiler Options
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
