@@ -72,6 +72,7 @@ For simple projects, the `preLaunchTask` field in [*launch.json*](launch.json-fi
 ```
 
 If your workspace contains multiple root folders, you may need include the name of the root folder before *asconfig.json* in the task name:
+
 ``` json5
 "preLaunchTask": "ActionScript: compile debug - MyProject/asconfig.json"
 ```
