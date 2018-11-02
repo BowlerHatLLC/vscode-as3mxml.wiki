@@ -109,10 +109,7 @@ For simple projects, the `preLaunchTask` field in [*launch.json*](launch.json-fi
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"preLaunchTask": {
-		"type": "Adobe AIR",
-		"command": "package iOS debug - asconfig.json"
-	}
+	"preLaunchTask": "Adobe AIR: package iOS debug - asconfig.json"
 }
 ```
 
@@ -123,10 +120,7 @@ If your workspace contains multiple root folders, you may need include the name 
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"preLaunchTask": {
-		"type": "Adobe AIR",
-		"command": "package iOS debug - MyProject/asconfig.json"
-	}
+	"preLaunchTask": "Adobe AIR: package iOS debug - MyProject/asconfig.json"
 }
 ```
 
