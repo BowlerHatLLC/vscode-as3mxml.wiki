@@ -61,11 +61,11 @@
 
 Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to build your project automatically when you ask it to start debugging.
 
-If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the name of one of the [built-in tasks provided by the ActionScript & MXML extension](Tasks-for-ActionScript-and-MXML-in-Visual-Studio-Code), it will automatically run that task before debugging. You can find the available tasks when you go to the **Terminal** menu and choose **Run Task...**.
+If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the name of one of the [built-in tasks provided by the ActionScript & MXML extension](Tasks-for-ActionScript-and-MXML-in-Visual-Studio-Code), it will automatically run that task before debugging.
 
-> **Warning:** If you're compiling debug builds using the [*Quick Compile & Debug* command](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code), **DO NOT** use `preLaunchTask`. It will cause your project to build twice before starting the debugger, which won't be very "quick" at all! 😄
+> You can find the complete list of tasks that are available in your workspace when you go to the **Terminal** menu and choose **Run Task...**.
 
-For most projects, the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) should be set to **ActionScript: compile debug - asconfig.json**:
+For simple projects, the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) should be set to **ActionScript: compile debug - asconfig.json**:
 
 ``` json5
 {
@@ -78,6 +78,21 @@ For most projects, the `preLaunchTask` field in [*launch.json*](launch.json-fiel
 	}
 }
 ```
+
+If your workspace contains multiple root folders, you may need include the name of the root folder before *asconfig.json* in the task name:
+``` json5
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"preLaunchTask": {
+		"type": "ActionScript",
+		"command": "compile debug - MyProject/asconfig.json"
+	}
+}
+```
+
+> **Warning:** If you're compiling debug builds using the [*Quick Compile & Debug* command](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code), **DO NOT** use `preLaunchTask`. It will cause your project to build twice before starting the debugger, which won't be very "quick" at all! 😄
 
 ## Native Extensions
 
