@@ -61,39 +61,21 @@
 
 Instead of building manually with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to build your project automatically when you ask it to start debugging.
 
-If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the same value as the `identifier` field of the [default build task from *tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before debugging.
+If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the name of one of the built-in tasks provided by the ActionScript & MXML extension, it will automatically run that task before debugging. You can find the available tasks when you go to the **Terminal** menu and choose **Run Task...**.
 
 > **Warning:** If you're compiling debug builds using the [*Quick Compile & Debug* command](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code), **DO NOT** use `preLaunchTask`. It will cause your project to build twice before starting the debugger, which won't be very "quick" at all! 😄
 
-In the following *tasks.json*, the default build task has a `"build-debug"` identifier:
-
-``` json5
-{
-	// See https://go.microsoft.com/fwlink/?LinkId=733558
-	// for the documentation about the tasks.json format
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"identifier": "build-debug",	
-			"type": "actionscript",
-			"debug": true,
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			}
-		}
-	]
-}
-```
-
-Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fields-for-SWF-debugging) to run that task automatically when launching in the debugger:
+In most projects, the `preLaunchTask` in [*launch.json*](launch.json-fields-for-SWF-debugging) should be set to **ActionScript: compile debug - asconfig.json**:
 
 ``` json5
 {
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"preLaunchTask": "build-debug"
+	"preLaunchTask": {
+		"type": "ActionScript",
+		"command": "compile debug - asconfig.json"
+	}
 }
 ```
 
