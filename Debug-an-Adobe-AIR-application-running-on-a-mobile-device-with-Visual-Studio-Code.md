@@ -96,53 +96,37 @@ Be sure to set the [`platform`](launch.json-fields-for-SWF-debugging#platform) f
 
 ## Build automatically before debugging
 
-Instead of packaging your AIR app manually before debugging, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to run a task automatically when you start the debugger.
+Instead of packaging your Adobe AIR app manually before debugging, you can configure [*launch.json*](launch.json-fields-for-SWF-debugging) to run a task automatically when you start the debugger.
 
-If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the same value as the `identifier` field of one of the tasks defined in [*tasks.json*](Build-an-ActionScript-project-in-Visual-Studio-Code#set-the-default-build-task), it will automatically run that task before installing the app and debugging.
+If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) to the name of one of the [built-in tasks provided by the ActionScript & MXML extension](Tasks-for-ActionScript-and-MXML-in-Visual-Studio-Code), it will automatically run that task before debugging.
 
-In the following *tasks.json*, we have some tasks to package a debug build for iOS or Android, and each one has an identifier:
+> You can find the complete list of tasks that are available in your workspace when you go to the **Terminal** menu and choose **Run Task...**.
+
+For simple projects, the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) should be set to either **Adobe AIR: package iOS debug - asconfig.json** or **Adobe AIR: package Android debug - asconfig.json**:
 
 ``` json5
 {
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"identifier": "build-debug-ios",	
-			"type": "actionscript",
-			"air": "ios",
-			"debug": true
-		},
-		{
-			"identifier": "build-debug-android",	
-			"type": "actionscript",
-			"air": "android",
-			"debug": true
-		}
-	]
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"preLaunchTask": {
+		"type": "Adobe AIR",
+		"command": "package iOS debug - asconfig.json"
+	}
 }
 ```
 
-Specify that identifier as the `preLaunchTask` in [*launch.json*](launch.json-fields-for-SWF-debugging) to run that task automatically when launching in the debugger:
+If your workspace contains multiple root folders, you may need include the name of the root folder before *asconfig.json* in the task name:
 
 ``` json5
 {
-	"version": "0.2.0",
-	"configurations": [
-		{
-			"type": "swf",
-			"request": "attach",
-			"name": "Install and Attach (iOS)",
-			"platform": "ios",
-			"preLaunchTask": "build-debug-ios"
-		},
-		{
-			"type": "swf",
-			"request": "attach",
-			"name": "Install and Attach (Android)",
-			"platform": "android",
-			"preLaunchTask": "build-debug-android"
-		}
-	]
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"preLaunchTask": {
+		"type": "Adobe AIR",
+		"command": "package iOS debug - MyProject/asconfig.json"
+	}
 }
 ```
 
