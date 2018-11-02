@@ -75,23 +75,18 @@ For simple projects, the `preLaunchTask` field in [*launch.json*](launch.json-fi
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"preLaunchTask": {
-		"type": "ActionScript",
-		"command": "compile debug - asconfig.json"
-	}
+	"preLaunchTask": "ActionScript: compile debug - asconfig.json"
 }
 ```
 
 If your workspace contains multiple root folders, you may need include the name of the root folder before *asconfig.json* in the task name:
+
 ``` json5
 {
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"preLaunchTask": {
-		"type": "ActionScript",
-		"command": "compile debug - MyProject/asconfig.json"
-	}
+	"preLaunchTask": "ActionScript: compile debug - MyProject/asconfig.json"
 }
 ```
 
