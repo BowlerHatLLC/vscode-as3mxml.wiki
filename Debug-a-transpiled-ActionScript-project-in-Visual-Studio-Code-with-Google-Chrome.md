@@ -68,18 +68,12 @@ If you set the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-S
 For simple projects, the `preLaunchTask` field in [*launch.json*](launch.json-fields-for-SWF-debugging) should be set to **ActionScript: compile debug - asconfig.json**:
 
 ``` json5
-"preLaunchTask": {
-	"type": "ActionScript",
-	"command": "compile debug - asconfig.json"
-}
+"preLaunchTask": "ActionScript: compile debug - asconfig.json"
 ```
 
 If your workspace contains multiple root folders, you may need include the name of the root folder before *asconfig.json* in the task name:
 ``` json5
-"preLaunchTask": {
-	"type": "ActionScript",
-	"command": "compile debug - MyProject/asconfig.json"
-}
+"preLaunchTask": "ActionScript: compile debug - MyProject/asconfig.json"
 ```
 
 > **Warning:** If you're compiling debug builds using the [*Quick Compile & Debug* command](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code), **DO NOT** use `preLaunchTask`. It will cause your project to build twice before starting the debugger, which won't be very "quick" at all! 😄
