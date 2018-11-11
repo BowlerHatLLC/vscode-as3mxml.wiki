@@ -50,14 +50,6 @@ If a default build task is set, it runs automatically with the <kbd>Ctrl</kbd>+<
 	}
 	```
 
-1. Above the line where it says `"type": "actionscript"`, insert the following field:
-
-	``` json
-	"identifier": "build-debug",
-	```
-
-	You can use this identifier later to tell Visual Studio Code to build the project before launching the debugger.
-
 1. To build your project, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS). You will no longer be prompted to choose between a debug and release build.
 
 ## Release builds and all other tasks
