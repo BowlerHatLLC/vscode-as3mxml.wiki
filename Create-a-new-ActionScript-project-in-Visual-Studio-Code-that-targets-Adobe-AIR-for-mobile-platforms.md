@@ -151,11 +151,11 @@ Finally, we may have some files (and folders) to add to the package, including i
 	"files": [
 		{
 			"file": "icons/icon48.png",
-			"path": "."
+			"path": "icon48.png"
 		},
 		{
 			"file": "icons/icon128.png",
-			"path": "."
+			"path": "icon128.png"
 		}
 	]
 }
