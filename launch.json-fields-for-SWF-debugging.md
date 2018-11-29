@@ -62,7 +62,7 @@ The directory where your application's *unpackaged* native extensions are locate
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"profile": "path/to/unpackaged_anes"
+	"extdir": "path/to/unpackaged_anes"
 }
 ```
 
