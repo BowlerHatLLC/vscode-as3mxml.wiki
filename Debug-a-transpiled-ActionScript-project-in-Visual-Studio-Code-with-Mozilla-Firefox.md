@@ -23,10 +23,10 @@
 			"version": "0.2.0",
 			"configurations": [
 				{
-					"name": "Launch Firefox against localhost, with sourcemaps",
+					"name": "Launch Firefox (localhost)",
 					"type": "firefox",
 					"request": "launch",
-					"url": "http://localhost:8080",
+					"url": "http://localhost:8080/index.html",
 					"webRoot": "${workspaceRoot}"
 				}
 			]
@@ -42,7 +42,7 @@
 			"version": "0.2.0",
 			"configurations": [
 				{
-					"name": "Launch Firefox, debug build with sourcemaps",
+					"name": "Launch Firefox (index.html)",
 					"type": "firefox",
 					"request": "launch",
 					"file": "${workspaceRoot}/bin/js-debug/index.html"
