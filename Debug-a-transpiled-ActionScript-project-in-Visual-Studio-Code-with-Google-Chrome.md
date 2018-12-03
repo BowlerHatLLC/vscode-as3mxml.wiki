@@ -16,7 +16,7 @@
 
 1. In the *.vscode* directory, create a file named *launch.json*.
 
-	* To load from a web server, add the following content to *launch.json*:
+	* To load your application from a web server, add the following content to *launch.json*:
 
 		``` json
 		{
@@ -26,17 +26,16 @@
 					"name": "Launch Chrome against localhost, with sourcemaps",
 					"type": "chrome",
 					"request": "launch",
-					"url": "http://localhost:8080",
-					"sourceMaps": true,
-					"webRoot": "${workspaceRoot}"
+					"url": "http://localhost:8080/index.html",
+					"webRoot": "${workspaceRoot}/bin/js-debug"
 				}
 			]
 		}
 		```
 
-		Customize the `url` field to point to the correct URL for your web server.
+		Customize the `url` field to point to the correct URL for your web server. Customize the `webRoot` field to the output folder that contains your app's *index.html*.
 
-	* To load a local HTML file, add the following content to *launch.json*:
+	* To load an HTML file from the local file system, add the following content to *launch.json*:
 
 		``` json
 		{
@@ -46,8 +45,7 @@
 					"name": "Launch Chrome, debug build with sourcemaps",
 					"type": "chrome",
 					"request": "launch",
-					"file": "${workspaceRoot}/bin/js-debug/index.html",
-					"sourceMaps": true
+					"file": "${workspaceRoot}/bin/js-debug/index.html"
 				}
 			]
 		}
