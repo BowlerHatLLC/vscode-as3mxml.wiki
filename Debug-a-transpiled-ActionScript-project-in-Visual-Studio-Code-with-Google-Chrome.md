@@ -23,7 +23,7 @@
 			"version": "0.2.0",
 			"configurations": [
 				{
-					"name": "Launch Chrome against localhost, with sourcemaps",
+					"name": "Launch Chrome (localhost)",
 					"type": "chrome",
 					"request": "launch",
 					"url": "http://localhost:8080/index.html",
@@ -42,7 +42,7 @@
 			"version": "0.2.0",
 			"configurations": [
 				{
-					"name": "Launch Chrome, debug build with sourcemaps",
+					"name": "Launch Chrome (index.html)",
 					"type": "chrome",
 					"request": "launch",
 					"file": "${workspaceRoot}/bin/js-debug/index.html"
