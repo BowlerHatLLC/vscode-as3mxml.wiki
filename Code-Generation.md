@@ -60,3 +60,7 @@ public function set enabled(value:Boolean):void
 	_enabled = value;
 }
 ```
+
+## Further Reading
+
+* [Refactoring source code in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/refactoring)
