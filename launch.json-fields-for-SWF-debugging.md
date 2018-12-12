@@ -62,14 +62,11 @@ The directory where your application's *unpackaged* native extensions are locate
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"profile": "extendedMobileDevice",
 	"extdir": "path/to/unpackaged_anes"
 }
 ```
 
 Unpackaged native extensions are ANE files that have been unzipped for development. Each unpackaged native extension should appear in its own separate subdirectory of the location that you pass to the `extdir` field in *launch.json*.
-
-Be sure set the [`profile`](#profile) field to either `"extendedMobileDevice"` or `"extendedDesktop"`, depending on whether you are building a mobile or desktop application. Otherwise, Adobe AIR will not be able to launch.
 
 For more details about unpackaged native extensions, find the documentation for *-extdir* in [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html).
 
