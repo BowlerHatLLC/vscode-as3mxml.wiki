@@ -38,9 +38,9 @@ An example *asconfig.json* file for an [Apache Royale](https://royale.apache.org
 }
 ```
 
-For a complete tutorial, see [Create a new ActionScript project in Visual Studio Code that targets Apache Royale](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale)
+For a complete tutorial, see [Create a new ActionScript project in Visual Studio Code that targets Apache Royale](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale).
 
-Here's another *asconfig.json* file that might be used for a pure ActionScript project targeting Adobe AIR on mobile:
+Here's another sample *asconfig.json* file for a pure ActionScript project targeting Adobe AIR on mobile:
 
 ``` json
 {
@@ -72,7 +72,7 @@ Here's another *asconfig.json* file that might be used for a pure ActionScript p
 }
 ```
 
-For a complete tutorial, see [Create a new ActionScript project in Visual Studio Code that targets Adobe AIR for mobile platforms](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms)
+For a complete tutorial, see [Create a new ActionScript project in Visual Studio Code that targets Adobe AIR for mobile platforms](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
 ## Top-Level Properties
 
