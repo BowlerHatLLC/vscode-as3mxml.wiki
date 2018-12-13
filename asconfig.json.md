@@ -28,7 +28,8 @@ An example *asconfig.json* file for an [Apache Royale](https://royale.apache.org
 	"compilerOptions": {
 		"targets": [
 			"JSRoyale"
-		]
+		],
+		"source-map": true
 	},
 	"files":
 	[
@@ -46,10 +47,26 @@ Here's another *asconfig.json* file that might be used for a pure ActionScript p
 		"output": "bin/HelloAIR.swf"
 	},
 	"application": "src/HelloAIR-app.xml",
-	"files":
-	[
+	"files": [
 		"src/HelloAIR.as"
-	]
+	],
+	"airOptions": {
+		"android": {
+			"output": "bin/HelloAIR.apk",
+			"signingOptions": {
+				"storetype": "pkcs12",
+				"keystore": "ios_certificate.p12"
+			}
+		},
+		"ios": {
+			"output": "bin/HelloAIR.ipa",
+			"signingOptions": {
+				"storetype": "pkcs12",
+				"keystore": "ios_certificate.p12",
+				"provisioning-profile": "example.mobileprovision"
+			}
+		}
+	}
 }
 ```
 
