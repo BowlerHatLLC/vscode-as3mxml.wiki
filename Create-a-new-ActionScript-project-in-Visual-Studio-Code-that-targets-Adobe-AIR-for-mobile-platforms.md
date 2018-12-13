@@ -122,7 +122,8 @@ Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/
 		"output": "bin/Main.ipa",
 		"signingOptions": {
 			"storetype": "pkcs12",
-			"keystore": "ios_certificate.p12"
+			"keystore": "ios_certificate.p12",
+			"provisioning-profile": "example.mobileprovision"
 		}
 	}
 }
@@ -145,7 +146,8 @@ Finally, we may have some files (and folders) to add to the package, including i
 		"output": "bin/Main.ipa",
 		"signingOptions": {
 			"storetype": "pkcs12",
-			"keystore": "ios_certificate.p12"
+			"keystore": "ios_certificate.p12",
+			"provisioning-profile": "example.mobileprovision"
 		}
 	},
 	"files": [
