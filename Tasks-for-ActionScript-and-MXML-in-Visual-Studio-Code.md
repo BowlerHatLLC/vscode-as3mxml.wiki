@@ -155,3 +155,8 @@ Use the following notation to manually configure this task in *.vscode/tasks.jso
 	"air": "ios"
 }
 ```
+
+## Further Reading
+
+* [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
+* [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
