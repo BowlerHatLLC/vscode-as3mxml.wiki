@@ -75,7 +75,7 @@ If your workspace contains multiple root folders, you may need include the name 
 
 ## Native Extensions
 
-If your Adobe AIR mobile application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`] field. Additionally, add the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
+If your Adobe AIR mobile application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`](asconfig.json#extdir) field. Additionally, add the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
 
 ``` json5
 {
