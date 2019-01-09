@@ -75,18 +75,22 @@ If your workspace contains multiple root folders, you may need include the name 
 
 ## Native Extensions
 
-If your Adobe AIR mobile application requires native extensions, you can specify the [`extdir` field in *launch.json*](launch.json-fields-for-SWF-debugging#extdir) to give the AIR Debug Launcher (ADL) access to your *unpackaged* native extensions:
+If your Adobe AIR mobile application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`] field. Additionally, add the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
 
 ``` json5
 {
-	"type": "swf",
-	"request": "launch",
-	"name": "Launch SWF",
-	"extdir": "path/to/unpackaged_anes"
+	"compilerOptions": {
+		"external-library-path": [
+			"path/to/native_extensions"
+		]
+	},
+	"airOptions": {
+		"extdir": [
+			"path/to/native_extensions"
+		]
+	}
 }
 ```
-
-For details about how to unpackage your ANEs for debugging, search for the documentation that explains how to use the `-extdir` option at [Building Adobe AIR Applications: AIR Debug Launcher (ADL) (adobe.com)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html).
 
 ## Further Reading
 
