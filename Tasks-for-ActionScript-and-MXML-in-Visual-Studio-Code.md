@@ -4,6 +4,7 @@ go to the **Terminal** menu and select **Run Task...**. You may also manually de
 ## Table of Contents
 
 * [Compile tasks](#compile-tasks)
+* [Clean task](#clean-task)
 * [Adobe AIR tasks](#adobe-air-tasks)
 
 ## Compile tasks
@@ -35,6 +36,14 @@ Use the following notation to manually configure this task in *.vscode/tasks.jso
 	"debug": false
 }
 ```
+
+## Clean task
+
+The following tasks clean the build output of a project.
+
+### ActionScript: clean - asconfig.json
+
+Deletes all files in the output folder specified in the compiler options.
 
 ## Adobe AIR tasks
 
