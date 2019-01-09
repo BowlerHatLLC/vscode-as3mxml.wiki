@@ -45,6 +45,15 @@ The following tasks clean the build output of a project.
 
 Deletes all files in the output folder specified in the compiler options.
 
+Use the following notation to manually configure this task in *.vscode/tasks.json*:
+
+``` json5
+{
+	"type": "actionscript",
+	"clean": true
+}
+```
+
 ## Adobe AIR tasks
 
 The following tasks package Adobe AIR applications for a variety of platforms.
