@@ -44,6 +44,10 @@ Your SDK must contain a *playerglobal.swc* file in the appropriate folder in the
 
 Add your project's source directory to the [`source-path`](asconfig.json#source-path) compiler option. This happens automatically only when the main class isn't in a package.
 
+### "Missing builtin type Object" error
+
+The compiler cannot find the *playerglobal.swc* file in your SDK. This file is typically located somewhere like *frameworks/libs/player/19.0/playerglobal.swc*. In general, the number in the path should match the major and minor version specified in the `target-player` compiler option. So, if `target-player` is `31.0`, then the *playerglobal.swc* file needs to be located inside the *frameworks/libs/player/31.0/* folder. 
+
 ## Debugging Issues
 
 ### "Process terminated without establishing connection to debugger. error while loading initial content" error when launching an AIR application
