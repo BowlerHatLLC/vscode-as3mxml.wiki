@@ -76,7 +76,7 @@ For a complete tutorial, see [Create a new ActionScript project in Visual Studio
 
 ## Top-Level Properties
 
-### "config"
+### config
 
 The default configuration file to use from the SDK.
 
@@ -97,7 +97,7 @@ The following values for `"config"` are supported:
 
 When compiling Apache Royale projects, `"royale"` is the default value. For all other SDKs, `"flex"` is the default.
 
-### "type"
+### type
 
 The type of project being built. Defaults to `"app"`.
 
@@ -112,7 +112,7 @@ The following values for `"type"` are supported:
 * `"app"` - an application
 * `"lib"` - a library (SWC)
 
-### "files"
+### files
 
 The specified source files will be compiled into the output, including all of their dependencies. For a project of type "`app`", the final item in this array must be the entry point of the application (the main class).
 
@@ -126,9 +126,9 @@ The specified source files will be compiled into the output, including all of th
 
 The `files` property is for source files only (*.as* and *.mxml* files). If you are building an Adobe AIR application and you want to include extra asset files in your package, they should not be added here. See [Adobe AIR options](#adobe-air-options) for details about how to include extra asset files with your application.
 
-### "application"
+### application
 
-Optional path to an Adobe AIR application descriptor file. The descriptor's `<content>` element will be automatically populated, and the file will be copied into the output directory.
+Optional path to an Adobe AIR application descriptor file. When compiling, the descriptor's `<content>` element will be automatically populated, and the file will be copied into the output directory.
 
 ``` json
 {
@@ -138,7 +138,7 @@ Optional path to an Adobe AIR application descriptor file. The descriptor's `<co
 
 **Warning:** If the output directory overlaps with the source path, the application descriptor will not be copied.
 
-### "compilerOptions"
+### compilerOptions
 
 Specify command line options to instruct the compiler how to build the project.
 
@@ -155,7 +155,7 @@ Specify command line options to instruct the compiler how to build the project.
 
 See [Compiler Options](#compiler-options) below for complete details.
 
-### "additionalOptions"
+### additionalOptions
 
 Additional options to send to the compiler, formatted as command line arguments. Useful for testing new or advanced compiler options that are not yet supported within the `compilerOptions` field of *asconfig.json*.
 
@@ -165,7 +165,7 @@ Additional options to send to the compiler, formatted as command line arguments.
 }
 ```
 
-### "airOptions"
+### airOptions
 
 Specify command line options to instruct the AIR Developer Tool (ADT) how to package an Adobe AIR application.
 
@@ -183,7 +183,7 @@ Specify command line options to instruct the AIR Developer Tool (ADT) how to pac
 
 See [Adobe AIR Options](#adobe-air-options) below for complete details.
 
-### "copySourcePathAssets"
+### copySourcePathAssets
 
 Copies all files in the source path that don't have `.as` or `.mxml` extensions into the output directory.
 
@@ -195,7 +195,7 @@ Copies all files in the source path that don't have `.as` or `.mxml` extensions 
 
 **Warning:** If the output directory overlaps with the source path, no files will be copied.
 
-### "htmlTemplate"
+### htmlTemplate
 
 Copies a folder containing a template for HTML that embeds a SWF file to the output directory. Files such as *index.template.html* containing tokens like `${bgcolor}` will be populated automatically based on the project's compiler options.
 
@@ -219,7 +219,7 @@ Your workspace's SDK should contain a number of supported templates that you may
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
 
-### "benchmark"
+### benchmark
 
 Prints detailed compile times to the standard output. The default value is `true`.
 
@@ -229,7 +229,7 @@ Prints detailed compile times to the standard output. The default value is `true
 }
 ```
 
-### "debug"
+### debug
 
 The generated output of the build will contain extra debug data.
 
@@ -241,7 +241,7 @@ The generated output of the build will contain extra debug data.
 
 When [building an ActionScript project inside Visual Studio Code](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Build-an-ActionScript-project-in-Visual-Studio-Code), the `debug` compiler option in *asconfig.json* will be ignored because you can choose between debug or release from the list of tasks.
 
-### "define"
+### define
 
 Defines a global constant at compile time. May be a boolean, number, string, or expression.
 
@@ -260,7 +260,7 @@ Defines a global constant at compile time. May be a boolean, number, string, or 
 
 For boolean and numeric values, you may pass in literals like `true`, `false`, or `123`. String values must be formatted with nested quotes, like `"'hello'"`, because the compiler will attempt to evaluate an expression when it encounters quotes.
 
-### "dump-config"
+### dump-config
 
 Combines all configuration options and saves them to the specified file.
 
@@ -270,7 +270,7 @@ Combines all configuration options and saves them to the specified file.
 }
 ```
 
-### "external-library-path"
+### external-library-path
 
 Specifies a list of SWC files, or directories containing SWC files, to exclude from linking in the generated output. This option provides compile-time link checking for external components that are dynamically linked.
 
@@ -284,7 +284,7 @@ Specifies a list of SWC files, or directories containing SWC files, to exclude f
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* directory inside the project's SDK.
 
-### "library-path"
+### library-path
 
 Links SWC libraries to the generated output of the build. The compiler only links in those classes for the SWC file that are required. You can specify a directory or individual SWC files.
 
@@ -298,7 +298,7 @@ Links SWC libraries to the generated output of the build. The compiler only link
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* directory inside the project's SDK.
 
-### "load-config"
+### load-config
 
 Specifies the locations of XML configuration files that define extra compiler options.
 
@@ -310,7 +310,7 @@ Specifies the locations of XML configuration files that define extra compiler op
 }
 ```
 
-### "namespace"
+### namespace
 
 Specifies MXML namespaces. Each namespace must include a URI and the location of the manifest file that defines the contents of the namespace.
 
@@ -329,7 +329,7 @@ Specifies MXML namespaces. Each namespace must include a URI and the location of
 }
 ```
 
-### "output"
+### output
 
 The path where the generated output should be saved.
 
@@ -339,7 +339,7 @@ The path where the generated output should be saved.
 }
 ```
 
-### "size-report"
+### size-report
 
 Generates a report that summarizes the size of each type of data in the application and saves it to the specified output file.
 
@@ -349,7 +349,7 @@ Generates a report that summarizes the size of each type of data in the applicat
 }
 ```
 
-### "source-path"
+### source-path
 
 Adds directories or files to the source path. The compiler searches directories in the source path for MXML, AS, or CSS source files that are used in your applications and includes those that are required at compile time.
 
@@ -363,7 +363,7 @@ Adds directories or files to the source path. The compiler searches directories 
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* directory inside the project's SDK.
 
-### "strict"
+### strict
 
 Performs compile-time type checking on assignments and options supplied to method calls. The default value is `true`.
 
@@ -373,7 +373,7 @@ Performs compile-time type checking on assignments and options supplied to metho
 }
 ```
 
-### "theme"
+### theme
 
 Specifies a theme file to use with this application.
 
@@ -383,7 +383,7 @@ Specifies a theme file to use with this application.
 }
 ```
 
-### "warnings"
+### warnings
 
 Enables or disables all warnings.
 
@@ -397,7 +397,7 @@ Enables or disables all warnings.
 
 The following options apply only when compiling library projects.
 
-### "include-classes"
+### include-classes
 
 Specifies classes to include in the SWC file. You provide the class name (for instance, com.example.MyClass) rather than the file name (for instance, com/example/MyClass.as) to the file for this option.
 
@@ -410,7 +410,7 @@ Specifies classes to include in the SWC file. You provide the class name (for in
 }
 ```
 
-### "include-namespaces"
+### include-namespaces
 
 Specifies namespace-style components in the SWC file. You specify a list of URIs to include in the SWC file. The uri argument must already be defined with the namespace option.
 
@@ -423,7 +423,7 @@ Specifies namespace-style components in the SWC file. You specify a list of URIs
 }
 ```
 
-### "include-sources"
+### include-sources
 
 Specifies classes or directories to add to the SWC file. When specifying classes, you specify the path to the class file (for instance, com/example/MyClass.as) rather than the class name itself (for instance, com.example.MyClass).
 
@@ -440,7 +440,7 @@ Specifies classes or directories to add to the SWC file. When specifying classes
 
 The following compiler options apply only when transpiling ActionScript to JavaScript with Apache Royale.
 
-### "html-output-filename"
+### html-output-filename
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -454,7 +454,7 @@ Specifies the file name of the HTML file generated by the compiler to load the A
 
 Note: this is a simple file name and not a path. Do not include a directory name in the value.
 
-### "html-template"
+### html-template
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -466,7 +466,7 @@ Specifies the path to an optional template for the  the HTML file generated by t
 }
 ```
 
-### "js-compiler-option"
+### js-compiler-option
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -480,7 +480,7 @@ Specifies one or more custom compiler options to pass to the Google Closure Comp
 }
 ```
 
-### "js-default-initializers"
+### js-default-initializers
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -492,7 +492,7 @@ Enables or disables initialization of primitive (Number, Boolean, etc.) variable
 }
 ```
 
-### "js-define"
+### js-define
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -513,7 +513,7 @@ Defines a global constant at compile time for the JavaScript output. May be a bo
 
 For boolean and numeric values, you may pass in literals like `true`, `false`, or `123`. String values must be formatted with nested quotes, like `"'hello'"`, because the compiler will attempt to evaluate an expression when it encounters quotes.
 
-### "js-load-config"
+### js-load-config
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -527,7 +527,7 @@ Specifies the locations of XML configuration files that define extra compiler op
 }
 ```
 
-### "js-output"
+### js-output
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -539,7 +539,7 @@ The path where the generated JavaScript output should be saved, if [`output`](#o
 }
 ```
 
-### "remove-circulars"
+### remove-circulars
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -551,7 +551,7 @@ Tells the Apache Royale compiler to remove circular dependencies in the generate
 }
 ```
 
-### "source-map"
+### source-map
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -563,7 +563,7 @@ Emits source maps in the debug build for each ActionScript file. The default val
 }
 ```
 
-### "targets"
+### targets
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -586,7 +586,7 @@ The following values for `"targets"` are supported:
 * `"JSNodeModule"`
 * `"SWF"`
 
-### "warn-public-vars"
+### warn-public-vars
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
@@ -602,7 +602,7 @@ Enables or disables warnings about using public variables.
 
 The following options apply only when compiling ActionScript to SWF.
 
-### "advanced-telemetry"
+### advanced-telemetry
 
 In a SWF project, enables advanced telemetry for Adobe Scout. The default value is `false`.
 
@@ -612,7 +612,7 @@ In a SWF project, enables advanced telemetry for Adobe Scout. The default value 
 }
 ```
 
-### "default-background-color"
+### default-background-color
 
 Sets the SWF application's stage background color. The default value is `#ffffff`.
 
@@ -622,7 +622,7 @@ Sets the SWF application's stage background color. The default value is `#ffffff
 }
 ```
 
-### "default-frame-rate"
+### default-frame-rate
 
 Sets the SWF application's frame rate. The default value is `24`.
 
@@ -632,7 +632,7 @@ Sets the SWF application's frame rate. The default value is `24`.
 }
 ```
 
-### "default-size"
+### default-size
 
 Defines the default application size, in pixels.
 
@@ -645,7 +645,7 @@ Defines the default application size, in pixels.
 }
 ```
 
-### "keep-generated-actionscript"
+### keep-generated-actionscript
 
 Determines whether to keep the generated ActionScript class files. The default value is `false`.
 
@@ -655,9 +655,9 @@ Determines whether to keep the generated ActionScript class files. The default v
 }
 ```
 
-### "preloader"
+### preloader
 
-In a Flex project, specify a download progress bar for your application. The value must be the name of a class that implements the IPreloaderDisplay interface.
+In a Flex project, specify a download progress bar for your application. The value must be the name of a class that implements the `IPreloaderDisplay` interface.
 
 ``` json
 "compilerOptions": {
@@ -665,7 +665,7 @@ In a Flex project, specify a download progress bar for your application. The val
 }
 ```
 
-### "static-link-runtime-shared-libraries"
+### static-link-runtime-shared-libraries
 
 In a SWF project, determines whether to compile against libraries statically or use RSLs.
 
@@ -675,7 +675,7 @@ In a SWF project, determines whether to compile against libraries statically or 
 }
 ```
 
-### "swf-version"
+### swf-version
 
 Specifies the SWF file format version. Features requiring a later version of the SWF file format are not compiled into the application. This is different from the [`target-player`](#target-player) version in that it refers to the SWF specification versioning scheme.
 
@@ -685,7 +685,7 @@ Specifies the SWF file format version. Features requiring a later version of the
 }
 ```
 
-### "target-player"
+### target-player
 
 Specifies the Adobe Flash Player runtime version. Features requiring a later version of the runtime are not compiled into the application.
 
@@ -715,7 +715,7 @@ The following example shows how to specify options for a simple Adobe AIR deskto
 
 See [Adobe AIR Options for Multiple Platforms](#adobe-air-options-for-multiple-platforms) below for instructions to specify custom options for each targeted platform.
 
-### "extdir"
+### extdir
 
 One or more specified directories that contain ANE files for native extensions that should be packaged with the Adobe AIR application for deployment. Each ANE file in this directory has the *.ane* filename extension.
 
@@ -729,7 +729,7 @@ One or more specified directories that contain ANE files for native extensions t
 
 **Note:** This field is used for packaging only. To specify "unpackaged" native extensions for debugging in the Adobe AIR simulator, use the [`extdir` field in *launch.json*](launch.json-fields-for-SWF-debugging#extdir) instead.
 
-### "files"
+### files
 
 Additional files to package with the Adobe AIR application. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file (or directory) on your computer. The `path` field refers to the destination path of the file inside the application package.
 
@@ -748,7 +748,7 @@ Additional files to package with the Adobe AIR application. Each entry in this a
 }
 ```
 
-### "output"
+### output
 
 The output file name of the application package.
 
@@ -758,7 +758,7 @@ The output file name of the application package.
 }
 ```
 
-### "signingOptions"
+### signingOptions
 
 Specify signing options to instruct the compiler how to sign the application package.
 
@@ -809,7 +809,7 @@ If required, you may specify different signing options for debug and release bui
 }
 ```
 
-### "alias"
+### alias
 
 The alias of a key in the keystore.
 
@@ -819,7 +819,7 @@ The alias of a key in the keystore.
 }
 ```
 
-### "storetype"
+### storetype
 
 The type of keystore.
 
@@ -829,7 +829,7 @@ The type of keystore.
 }
 ```
 
-### "keystore"
+### keystore
 
 The path to the keystore file.
 
@@ -839,7 +839,7 @@ The path to the keystore file.
 }
 ```
 
-### "providerName"
+### providerName
 
 The JCA provider for the specified keystore type.
 
@@ -849,7 +849,7 @@ The JCA provider for the specified keystore type.
 }
 ```
 
-### "tsa"
+### tsa
 
 Specifies the URL of an RFC3161-compliant timestamp server to time-stamp the digital signature, or \"none\" to disable timestamping.
 
@@ -859,7 +859,7 @@ Specifies the URL of an RFC3161-compliant timestamp server to time-stamp the dig
 }
 ```
 
-### "provisioning-profile"
+### provisioning-profile
 
 The path to a provisioning profile for iOS.
 
@@ -915,7 +915,7 @@ Some platforms have unique options that are not available on other platforms. Th
 
 The following Adobe AIR options apply to iOS applications only, and they must be specified in the `ios` or `ios_simulator` fields of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `ios` and `ios_simulator` fields to specify values that apply to the iOS platform only.
 
-### "embedBitcode"
+### embedBitcode
 
 Specify whether to embed iOS bitcode or not.
 
@@ -927,7 +927,7 @@ Specify whether to embed iOS bitcode or not.
 }
 ```
 
-### "hideAneLibSymbols"
+### hideAneLibSymbols
 
 Specify whether iOS ANE library symbols are visible only to that library's sources or globally.
 
@@ -939,7 +939,7 @@ Specify whether iOS ANE library symbols are visible only to that library's sourc
 }
 ```
 
-### "sampler"
+### sampler
 
 Enables the telemetry-based ActionScript sampler in iOS applications.
 
@@ -951,7 +951,7 @@ Enables the telemetry-based ActionScript sampler in iOS applications.
 }
 ```
 
-### "connect"
+### connect
 
 Specifies if the app will attempt to connect to a remote debugger (usually over Wi-Fi). Set to `true` or `false`, or optionally specify the host string of the computer running the debugger.
 
@@ -965,7 +965,7 @@ Specifies if the app will attempt to connect to a remote debugger (usually over 
 
 For a debug build, `connect` defaults to `true`, unless another value for `connect` or `listen` is provided to override the default behavior.
 
-### "listen"
+### listen
 
 Specifies if the app will listen for an incoming connection to a debugger over USB. Set to `true` or `false`, or optionally specify the port to listen on.
 
@@ -979,7 +979,7 @@ Specifies if the app will listen for an incoming connection to a debugger over U
 
 When setting the `listen` field to `true` in *asconfig.json*, you must also set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true` in [*launch.json*](launch.json-fields-for-SWF-debugging).
 
-### "platformsdk"
+### platformsdk
 
 The path to the iOS SDK.
 
@@ -991,7 +991,7 @@ The path to the iOS SDK.
 }
 ```
 
-### "target"
+### target
 
 The package target for iOS. When omitted, defaults to `ipa-app-store` for release builds. Debug builds always use `ipa-debug`, even when this field is not omitted.
 
@@ -1007,7 +1007,7 @@ The package target for iOS. When omitted, defaults to `ipa-app-store` for releas
 
 The following Adobe AIR options apply to Android applications only, and they must be specified in the `android` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `android` field to specify values that apply to the Android platform only.
 
-### "arch"
+### arch
 
 Specifies the CPU architecture to target on Android.
 
@@ -1019,7 +1019,7 @@ Specifies the CPU architecture to target on Android.
 }
 ```
 
-### "airDownloadURL"
+### airDownloadURL
 
 Specifies an alternate URL for downloading and installing the AIR runtime on Android devices.
 
@@ -1031,7 +1031,7 @@ Specifies an alternate URL for downloading and installing the AIR runtime on And
 }
 ```
 
-### "connect"
+### connect
 
 Specifies if the app will attempt to connect to a remote debugger (usually over Wi-Fi). Set to true or false, or optionally specify the host string of the computer running the debugger.
 
@@ -1045,7 +1045,7 @@ Specifies if the app will attempt to connect to a remote debugger (usually over 
 
 For a debug build, `connect` defaults to `true`, unless another value for `connect` or `listen` is provided to override the default behavior.
 
-### "listen"
+### listen
 
 Specifies if the app will listen for an incoming connection to a debugger over USB. Set to true or false, or optionally specify the port to listen on.
 
@@ -1059,7 +1059,7 @@ Specifies if the app will listen for an incoming connection to a debugger over U
 
 When setting the `listen` field to `true` in *asconfig.json*, you must also set the [`connect`](launch.json-fields-for-SWF-debugging#connect) field to `true` in [*launch.json*](launch.json-fields-for-SWF-debugging).
 
-### "platformsdk"
+### platformsdk
 
 The path to the Android SDK.
 
@@ -1071,7 +1071,7 @@ The path to the Android SDK.
 }
 ```
 
-### "target"
+### target
 
 The package target for Android. When omitted, defaults to `apk-captive-runtime` for release builds. Debug builds always use `apk-debug`, even when this field is not omitted.
 
@@ -1087,7 +1087,7 @@ The package target for Android. When omitted, defaults to `apk-captive-runtime` 
 
 The following Adobe AIR options apply to Windows applications only, and they must be specified in the `windows` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `windows` field to specify values that apply to the Windows platform only.
 
-### "target"
+### target
 
 The package target for a Windows desktop application. If omitted, the default value is `"bundle"`.
 
@@ -1108,7 +1108,7 @@ The `target` may be set to one of the following values:
 
 The following Adobe AIR options apply to macOS applications only, and they must be specified in the `mac` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `mac` field to specify values that apply to the macOS platform only.
 
-### "target"
+### target
 
 The package target for a macOS desktop application. If omitted, the default value is `"bundle"`.
 
