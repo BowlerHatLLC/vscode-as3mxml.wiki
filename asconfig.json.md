@@ -492,6 +492,41 @@ Enables or disables initialization of primitive (Number, Boolean, etc.) variable
 }
 ```
 
+### "js-define"
+
+👑 *This compiler option is available for Apache Royale applications only.*
+
+Defines a global constant at compile time for the JavaScript output. May be a boolean, number, string, or expression.
+
+``` json
+"js-define": [
+	{
+		"name": "CONFIG::debugging",
+		"value": true
+	},
+	{
+		"name": "CONFIG::release",
+		"value": false
+	}
+]
+```
+
+For boolean and numeric values, you may pass in literals like `true`, `false`, or `123`. String values must be formatted with nested quotes, like `"'hello'"`, because the compiler will attempt to evaluate an expression when it encounters quotes.
+
+### "js-load-config"
+
+👑 *This compiler option is available for Apache Royale applications only.*
+
+Specifies the locations of XML configuration files that define extra compiler options for JavaScript output.
+
+``` json
+"compilerOptions": {
+	"js-load-config": [
+		"path/to/project-config.xml"
+	]
+}
+```
+
 ### "js-output"
 
 👑 *This compiler option is available for Apache Royale applications only.*
