@@ -38,7 +38,7 @@ The "attach" request allows you to launch an application manually before connect
 
 The following optional properties may be specified on a `"launch"` request.
 
-### "args"
+### args
 
 Custom command line arguments to pass to a desktop Adobe AIR application.
 
@@ -53,9 +53,9 @@ Custom command line arguments to pass to a desktop Adobe AIR application.
 
 See [AIR application invocation and termination: Capturing command line arguments](https://help.adobe.com/en_US/as3/dev/WS5b3ccc516d4fbf351e63e3d118676a5d46-8000.html#WS5b3ccc516d4fbf351e63e3d118666ade46-7e1a) and [`flash.events.InvokeEvent`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/events/InvokeEvent.html) for more details.
 
-### "extdir"
+### extdir
 
-The directory where your application's *unpackaged* native extensions are located.
+**(Advanced)** The directory where your application's *unpackaged* native extensions are located. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
 
 ``` json
 {
@@ -72,7 +72,7 @@ For more details about unpackaged native extensions, find the documentation for 
 
 **Note:** This field is used for debugging in the Adobe AIR simulator only. When packaging your Adobe AIR application to deploy to devices or app stores, use the [`extdir` field in *asconfig.json*](asconfig.json#extdir) with the packaged ANEs instead.
 
-### "profile"
+### profile
 
 The Adobe AIR application profile to simulate.
 
@@ -91,7 +91,7 @@ The following `profile` values are supported:
 * `"extendedDesktop"`
 * `"mobileDevice"`
 
-### "program"
+### program
 
 **(Advanced)** Custom path to the SWF or HTML file to launch. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
 
@@ -104,7 +104,7 @@ The following `profile` values are supported:
 }
 ```
 
-### "runtimeExecutable"
+### runtimeExecutable
 
 **(Advanced)** Path to runtime executable, such as the standalone version of Adobe Flash Player, a web browser, or AIR Debug Launcher. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
 
@@ -131,7 +131,7 @@ In the next example, the standalone Flash Player is launched on macOS:
 }
 ```
 
-### "runtimeArgs"
+### runtimeArgs
 
 **(Advanced)** Optional arguments to pass to the runtime executable, such as the standalone version of Adobe Flash Player, a web browser, or AIR Debug Launcher.
 
@@ -146,7 +146,7 @@ In the next example, the standalone Flash Player is launched on macOS:
 
 To pass arguments to an Adobe AIR application that you're launching, use [`args`](#args) instead.
 
-### "screenDPI" 
+### screenDPI
 
 📱 *This property is available for mobile applications only.*
 
@@ -161,7 +161,7 @@ The screen density (sometimes called DPI or PPI) of the mobile device to simulat
 }
 ```
 
-### "screensize"
+### screensize
 
 📱 *This property is available for mobile applications only.*
 
@@ -178,7 +178,7 @@ The normal and full-screen dimensions of the simulated mobile device. Typically 
 
 A number of special `screensize` values with predefined resolutions are available, including "iPhone", "iPhoneRetina", and "iPad". See [Building Adobe AIR Applications: AIR Debug Launcher (ADL)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html) for a complete list.
 
-### "versionPlatform"
+### versionPlatform
 
 The platform string to simulate in the AIR Debug Launcher. Customizes the value returned by [`flash.system.Capabilities.version`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/system/Capabilities.html#version).
 
@@ -202,7 +202,7 @@ The following `versionPlatform` values are supported:
 
 The following optional properties may be specified on an `"attach"` request.
 
-### "connect"
+### connect
 
 📱 *This property is available for mobile applications only.*
 
@@ -220,11 +220,11 @@ By default, the debugger will listen for connections over wifi. If the `"connect
 
 When setting the `connect` field to `true` in *launch.json*, you must also set the `listen` field to `true` in the `airOptions` section of [*asconfig.json*](asconfig.json). For more details, see [*asconfig.json* Android options](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#android-options) or [*asconfig.json* iOS options](asconfig.json#ios-options).
 
-### "port"
+### port
 
 📱 *This property is available for mobile applications only.*
 
-If the [`"connect"`](#connect) property is true, the debugger will connect on the specified port.
+**(Advanced)** If the [`"connect"`](#connect) property is true, the debugger will connect on the specified port.
 
 ``` json
 {
@@ -236,7 +236,7 @@ If the [`"connect"`](#connect) property is true, the debugger will connect on th
 }
 ```
 
-### "platform"
+### platform
 
 📱 *This property is available for mobile applications only.*
 
