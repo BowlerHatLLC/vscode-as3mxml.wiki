@@ -310,6 +310,18 @@ Specifies the locations of XML configuration files that define extra compiler op
 }
 ```
 
+### load-externs
+
+Specifies the locations of XML files that define extra symbols to omit from the output.
+
+``` json
+"compilerOptions": {
+	"load-externs": [
+		"path/to/externs.xml"
+	]
+}
+```
+
 ### namespace
 
 Specifies MXML namespaces. Each namespace must include a URI and the location of the manifest file that defines the contents of the namespace.
@@ -397,6 +409,16 @@ Enables or disables all warnings.
 
 The following options apply only when compiling library projects.
 
+### directory
+
+Outputs the library as a directory instead of a SWC file.
+
+``` json
+"compilerOptions": {
+	"directory": true
+}
+```
+
 ### include-classes
 
 Specifies classes to include in the SWC file. You provide the class name (for instance, com.example.MyClass) rather than the file name (for instance, com/example/MyClass.as) to the file for this option.
@@ -406,6 +428,21 @@ Specifies classes to include in the SWC file. You provide the class name (for in
 	"include-classes": [
 		"com.example.SomeClass",
 		"com.example.utils.AnotherClass"
+	]
+}
+```
+
+### include-file
+
+Specifies a list of files to include in the SWC file. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file on your computer. The `path` field refers to the destination location of the file inside the SWC library.
+
+``` json
+"compilerOptions": {
+	"include-file": [
+		{
+			file: "path/to/myfile.png",
+			path: "myfile.png"
+		}
 	]
 }
 ```
@@ -731,7 +768,7 @@ One or more specified directories that contain ANE files for native extensions t
 
 ### files
 
-Additional files to package with the Adobe AIR application. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file (or directory) on your computer. The `path` field refers to the destination path of the file inside the application package.
+Additional files to package with the Adobe AIR application. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file (or directory) on your computer. The `path` field refers to the destination location of the file inside the application package.
 
 ``` json
 "airOptions": {
