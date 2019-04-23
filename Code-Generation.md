@@ -1,4 +1,4 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/vscode/) includes several *code actions* (also known as *quick fixes*) for code generation. If a code action is available at the current position in the editor, a lightbulb icon will appear in the left margin of the current line. Click this icon to open a menu to choose from the available code actions. Alternatively, you may use the <kbd>Ctrl</kbd>+<kbd>.</kbd> keyboard shortcut to open the menu.
+The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/vscode/) includes several *code actions* (also known as *quick fixes*) for code generation. If a code action is available at the current position in the editor, a lightbulb 💡 icon will appear in the left margin of the current line. Click this icon to open a menu to choose from the available code actions. Alternatively, you may use the <kbd>Ctrl</kbd>+<kbd>.</kbd> keyboard shortcut to open the menu.
 
 ## Generate Variable
 
