@@ -18,6 +18,7 @@ Add a file named *asconfig.json* in the root folder of your project to enable th
     * [Android Options](#android-options)
     * [Windows Options](#windows-options)
     * [macOS Options](#mac-options)
+* [Adobe Animate Options](#adobe-animate-options)
 
 ## Examples
 
@@ -1161,3 +1162,29 @@ The `target` may be set to one of the following values:
 
 * `bundle` creates a desktop application using [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
 * `native` creates a desktop application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
+
+
+
+## Adobe Animate Options
+
+Specifies options for integrating with ActionScript 3 projects in [Adobe Animate](https://www.adobe.com/products/animate.html). When a *.fla* file is specified, Visual Studio Code may be used for editing code, but building and publishing are passed to Adobe Animate. You may choose the debug using either Visual Studio Code or Adobe Animate.
+
+The following example shows how to specify options for a simple Adobe Animate project:
+
+``` json
+{
+	"animateOptions": {
+		"file": "MyApp.fla"
+	}
+}
+```
+
+### file
+
+The path to the project's *.fla* file, relative to the folder containing *asconfig.json*.
+
+``` json
+"animateOptions": {
+	"file": "MyApp.fla"
+}
+```
