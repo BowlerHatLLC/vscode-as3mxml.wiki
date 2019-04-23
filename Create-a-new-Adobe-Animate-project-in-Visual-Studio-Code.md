@@ -58,6 +58,6 @@ Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> key
 
 ## Troubleshooting
 
-### What should I do when I see a dialog with the title "Open JSFL File" that asks if I want to "Run as command" or "Open to edit"?
+### What should I do if I see a dialog with the title "Open JSFL File" that asks if I want to "Run as command" or "Open to edit"?
 
 Choose **Run as command**. Visual Studio Code is attempting to use a *.jsfl* script file to control Adobe Animate. To skip this dialog in the future, choose **Run as command** and check the **Don't show again** check box.
