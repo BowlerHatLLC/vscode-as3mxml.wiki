@@ -12,7 +12,7 @@ Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrate
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
 
-1. [Choose an ActionScript SDK for your workspace.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code). The [Adobe AIR SDK & Compiler](https://www.adobe.com/devnet/air/air-sdk-download.html) is recommended. This SDK will not be used to compile your project, but it is necessary to provide code intelligence inside Visual Studio Code.
+1. [Choose an ActionScript SDK for your workspace.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) The [Adobe AIR SDK & Compiler](https://www.adobe.com/devnet/air/air-sdk-download.html) is recommended. This SDK will not be used to compile your project, but it is necessary to provide code intelligence inside Visual Studio Code.
 
 1. Create a file named [*asconfig.json*](asconfig.json) in the root directory of your project, and add the following content:
 
