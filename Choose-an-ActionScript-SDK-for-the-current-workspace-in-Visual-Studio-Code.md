@@ -12,11 +12,11 @@ Before choosing an SDK, you must open a folder in Visual Studio Code to use it a
 
 Your workspace's currently selected SDK is displayed on the right side of the status bar at the bottom of the window.
 
-![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar.png)
+![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker-status-bar.png)
 
 The item in the status bar may display *No SDK* if you haven't selected an SDK for your workspace, and if the SDK discovery mechanism could not find any SDKs for you automatically.
 
-![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker-status-bar-no-sdk.png)
+![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker-status-bar-no-sdk.png)
 
 ## Choose a different SDK
 
@@ -26,11 +26,11 @@ Open the command palette by going to the **View** menu and selecting **Command P
 
 Run the **ActionScript: Select Workspace SDK** command:
 
-![Screenshot of the ActionScript: Select Workspace SDK command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/select-workspace-sdk-command.png)
+![Screenshot of the ActionScript: Select Workspace SDK command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/select-workspace-sdk-command.png)
 
 A list of available SDKs will be displayed:
 
-![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-nextgenas/img/sdk-picker.png)
+![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker.png)
 
 When you choose one of the SDKs from this list, it will update the [`as3mxml.sdk.framework`](./Extension-settings#as3mxmlsdkframework) setting in your current workspace. The extension will load the framework from the selected SDK to provide API completion and other code intelligence features for that particular SDK.
 
