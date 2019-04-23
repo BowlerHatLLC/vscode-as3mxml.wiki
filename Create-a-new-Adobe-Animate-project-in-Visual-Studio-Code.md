@@ -47,7 +47,7 @@ Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrate
 	```
 
 
-1. Inside Adobe Animate, go to **File** -> **ActionScript Settings...**.
+1. Inside Adobe Animate, go to **File** → **ActionScript Settings...**.
 
 1. Set the **Document Class** to `Main`.
 
