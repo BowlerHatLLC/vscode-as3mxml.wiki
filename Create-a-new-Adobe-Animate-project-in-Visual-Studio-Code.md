@@ -81,13 +81,13 @@ Visual Studio Code includes some keyboard shortcuts that should be familiar to A
 
 To activate the **Test Movie** command, use <kbd>Ctrl</kbd>+<kbd>Enter</kbd> in Visual Studio Code — just like you would in Adobe Animate. If Animate is not open yet, it will launch automatically, and your *.fla* file will be opened.
 
-> If Animate prompts you run a *.jsfl* file or open it for editing, choose **Run as command**.
+> If Adobe Animate prompts you either run a *.jsfl* file or edit it, choose **Run as command**.
 
 Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> keyboard shortcut in Visual Studio Code to run the **Debug Movie** command in Adobe Animate.
 
 ### Debugging in Visual Studio Code
 
-If you prefer, you may compile your *.swf* file with Adobe Animate, but debug it in Visual Studio Code instead. This can be useful for [simulating devices with Adobe AIR](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR), which is somewhat limited in Adobe Animate.
+If you prefer, you may compile your *.swf* file with Adobe Animate, but use the SWF debugger in Visual Studio Code instead. This can be useful for [simulating devices with Adobe AIR](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR), which is somewhat limited in Adobe Animate.
 
 Before debugging, you will need to run the **Adobe Animate: compile debug** task to create your *.swf* file. See the [Compile and Publish](#compile-and-publish) above.
 
@@ -104,3 +104,7 @@ Next, take a look at the following documentation for debugging in various enviro
 ### What should I do if I see a dialog with the title "Open JSFL File" that asks if I want to "Run as command" or "Open to edit"?
 
 Choose **Run as command**. Visual Studio Code is attempting to use a *.jsfl* script file to control Adobe Animate. To skip this dialog in the future, choose **Run as command** and check the **Don't show again** check box.
+
+### If I add a breakpoint in a timeline script, the SWF debugger in Visual Studio Code does not stop
+
+Timeline scripts cannot be seen by Visual Studio Code, so breakpoints that you add in Adobe Animate will not be found. You may only add breakpoints to *.as* files in Visual Studio Code, or you must use the **Debug Movie** command in Adobe Animate.
