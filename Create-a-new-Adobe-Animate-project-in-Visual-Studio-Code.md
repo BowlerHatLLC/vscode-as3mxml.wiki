@@ -79,11 +79,11 @@ You have the choice to run or debug your project using either Adobe Animate or t
 
 Visual Studio Code includes some keyboard shortcuts that should be familiar to Adobe Animate users. When triggered, control will be passed from Visual Studio Code to Adobe Animate to run the commands.
 
-To activate the **Test Movie** command, use <kbd>Ctrl</kbd>+<kbd>Enter</kbd> in Visual Studio Code — just like you would in Adobe Animate. If Animate is not open yet, it will launch automatically, and your *.fla* file will be opened.
+To activate the **Test Movie** command, use the <kbd>Ctrl</kbd>+<kbd>Enter</kbd> (<kbd>Command</kbd>+<kbd>Enter</kbd> on macOS) keyboard shortcut in Visual Studio Code — just like you would in Adobe Animate. If Animate is not open yet, it will launch automatically, and your *.fla* file will be opened.
 
 > If Adobe Animate prompts you either run a *.jsfl* file or edit it, choose **Run as command**.
 
-Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> keyboard shortcut in Visual Studio Code to run the **Debug Movie** command in Adobe Animate.
+Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> (<kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> on macOS) keyboard shortcut in Visual Studio Code to run the **Debug Movie** command in Adobe Animate.
 
 ### Debugging in Visual Studio Code
 
