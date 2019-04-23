@@ -12,7 +12,7 @@ Go to the **Terminal** menu and select **Run Build Task...**
 
 A list of available tasks for ActionScript projects will appear (you may see some [additional tasks for Adobe AIR](Package-an-Adobe-AIR-application-in-Visual-Studio-Code) too):
 
-![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider.png)
+![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/task-provider.png)
 
 > If you don't see these tasks, you may have forgotten to create an [*asconfig.json*](asconfig.json) file for your project. Or you may have accidentally saved it in the wrong location.
 
