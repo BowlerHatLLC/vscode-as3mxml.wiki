@@ -10,7 +10,7 @@ Go to the **Terminal** menu and select **Run Task...**
 
 A list of available tasks for your current workspace will appear, and you should see a few tasks for Adobe AIR.
 
-![Screenshot of packaging tasks for AIR desktop in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider-air-desktop.png)
+![Screenshot of packaging tasks for AIR desktop in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/task-provider-air-desktop.png)
 
 > If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project, or it may not be configured correctly for a desktop application.
 
@@ -28,7 +28,7 @@ Go to the **Terminal** menu and select **Run Task...**
 
 A list of available tasks for your current workspace will appear, and you should see several tasks for Adobe AIR.
 
-![Screenshot of packaging tasks for AIR mobile in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/task-provider-air-mobile.png)
+![Screenshot of packaging tasks for AIR mobile in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/task-provider-air-mobile.png)
 
 > If you don't see any Adobe AIR tasks, you may have forgotten to create an *asconfig.json* file for your project, or it may not be configured correctly for a mobile application.
 
