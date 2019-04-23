@@ -51,12 +51,6 @@ Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrate
 
 1. Set the **Document Class** to `Main`.
 
-## Run and Debug
-
-Inside Visual Studio Code, you may activate **Test Movie** using the same <kbd>Ctrl</kbd>+<kbd>Enter</kbd> keyboard shortcut as Adobe Animate. Inside Animate, if you are prompted to run or open a *.jsfl* file, choose **Run as command**.
-
-Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> keyboard shortcut in Visual Studio code to run the **Debug Movie** command in Adobe Animate.
-
 ## Compile and Publish
 
 The extension integrates with [Visual Studio Code's task system](https://code.visualstudio.com/docs/editor/tasks) to provide a number of tasks to build your project with Adobe Animate.
@@ -75,7 +69,35 @@ The **compile** tasks will create your project's *.swf* file only.
 
 The **publish** tasks will build your entire project, which may include packaging an app for Adobe AIR or creating an HTML wrapper for embedding Adobe Flash Player content on the web.
 
-When you select a task, Visual Studio Code will pass control to Adobe Animate to either compile the SWF file or do a complete publish.
+When you select a task, Visual Studio Code will pass control to Adobe Animate to complete the task.
+
+## Run and Debug
+
+You have the choice to run or debug your project using either Adobe Animate or the SWF debugger in Visual Studio Code.
+
+### Test/Debug Movie in Adobe Animate
+
+Visual Studio Code includes some keyboard shortcuts that should be familiar to Adobe Animate users. When triggered, control will be passed from Visual Studio Code to Adobe Animate to run the commands.
+
+To activate the **Test Movie** command, use <kbd>Ctrl</kbd>+<kbd>Enter</kbd> in Visual Studio Code — just like you would in Adobe Animate. If Animate is not open yet, it will launch automatically, and your *.fla* file will be opened.
+
+> If Animate prompts you run a *.jsfl* file or open it for editing, choose **Run as command**.
+
+Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> keyboard shortcut in Visual Studio Code to run the **Debug Movie** command in Adobe Animate.
+
+### Debugging in Visual Studio Code
+
+If you prefer, you may compile your *.swf* file with Adobe Animate, but debug it in Visual Studio Code instead. This can be useful for [simulating devices with Adobe AIR](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/launch.json-configuration-settings-for-simulating-common-mobile-devices-in-Adobe-AIR), which is somewhat limited in Adobe Animate.
+
+Before debugging, you will need to run the **Adobe Animate: compile debug** task to create your *.swf* file. See the [Compile and Publish](#compile-and-publish) above.
+
+Next, take a look at the following documentation for debugging in various environments:
+
+* [Debug an Adobe AIR mobile application in the simulator](Debug-an-Adobe-AIR-mobile-application-with-Visual-Studio-Code)
+* [Debug an Adobe AIR mobile application on an iOS or Android device](Debug-an-Adobe-AIR-application-running-on-a-mobile-device-with-Visual-Studio-Code)
+* [Debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
+* [Debug a SWF in the standalone Adobe Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
+* [Debug a SWF embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
 
 ## Troubleshooting
 
