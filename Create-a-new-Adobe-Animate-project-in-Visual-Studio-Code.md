@@ -57,6 +57,26 @@ Inside Visual Studio Code, you may activate **Test Movie** using the same <kbd>C
 
 Similarly, you may use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> keyboard shortcut in Visual Studio code to run the **Debug Movie** command in Adobe Animate.
 
+## Compile and Publish
+
+The extension integrates with [Visual Studio Code's task system](https://code.visualstudio.com/docs/editor/tasks) to provide a number of tasks to build your project with Adobe Animate.
+
+Go to the **Terminal** menu and select **Run Build Task...**
+
+> Alternatively, use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
+
+A list of available tasks for Adobe Animate projects will appear:
+
+![Screenshot of compile tasks for ActionScript in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/task-provider-adobe-animate.png)
+
+> If you don't see these tasks, you may have forgotten to create an [*asconfig.json*](asconfig.json) file for your project, or the [`animateOptions`](asconfig.json#adobe-animate-options) section may be missing. Alternatively, you may have accidentally saved the *asconfig.json* file in the wrong directory.
+
+The **compile** tasks will create your project's *.swf* file only.
+
+The **publish** tasks will build your entire project, which may include packaging an app for Adobe AIR or creating an HTML wrapper for embedding Adobe Flash Player content on the web.
+
+When you select a task, Visual Studio Code will pass control to Adobe Animate to either compile the SWF file or do a complete publish.
+
 ## Troubleshooting
 
 ### What should I do if I see a dialog with the title "Open JSFL File" that asks if I want to "Run as command" or "Open to edit"?
