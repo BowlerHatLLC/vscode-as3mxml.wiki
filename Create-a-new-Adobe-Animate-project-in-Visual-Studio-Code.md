@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code that integrates with Adobe Animate.
+Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrates with [Adobe Animate](https://www.adobe.com/products/animate.html).
 
 ## Development Setup
 
