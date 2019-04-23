@@ -6,6 +6,8 @@ Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrate
 
 1. Create a new directory for your project. This is where you'll save your *.fla* file, all of your *.as* files, and anything that you need for this specific project.
 
+1. Create a new **ActionScript 3.0** project in Adobe Animate, and save the *.fla* file into your project directory.
+
 1. Open the project directory in Visual Studio Code.
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
@@ -28,9 +30,7 @@ Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrate
 
 	Replace *MyApp.fla* with the name of your *.fla* file.
 
-1. Create a new **ActionScript 3.0** project in Adobe Animate, and save the *.fla* file into your project directory.
-
-1. Create a file named *Main.as* and save it in the same directory as your *.fla* file. Add the following code in this file:
+1. Create a file named *Main.as* and save it in the same directory as your *.fla* file. Add the following code:
 
 	``` actionscript
 	package
