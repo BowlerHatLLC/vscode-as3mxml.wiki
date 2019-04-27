@@ -6,6 +6,7 @@ go to the **Terminal** menu and select **Run Task...**. You may also manually de
 * [Compile tasks](#compile-tasks)
 * [Clean task](#clean-task)
 * [Adobe AIR tasks](#adobe-air-tasks)
+* [Adobe Animate tasks](#adobe-animate-tasks)
 
 ## Compile tasks
 
@@ -171,6 +172,66 @@ Use the following notation to manually configure this task in *.vscode/tasks.jso
 	"type": "actionscript",
 	"debug": false,
 	"air": "ios"
+}
+```
+
+## Compile tasks
+
+The following tasks compile an ActionScript project. For projects targeting Adobe AIR or Flash Player, the task will compile a SWF file only. For [Apache Royale projects](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale), the task will compile by generating JavaScript that can be run without a browser plug-in.
+
+### Adobe Animate: compile debug - MyApp.fla
+
+For an [Adobe Animate project](Create-a-new-Adobe-Animate-project-in-Visual-Studio-Code), compiles a SWF file that can communicate with the debugger.
+
+Use the following notation to manually configure this task in *.vscode/tasks.json*:
+
+``` json5
+{
+	"type": "animate",
+	"debug": true,
+	"publish": false
+}
+```
+
+### Adobe Animate: compile release - MyApp.fla
+
+For an [Adobe Animate project](Create-a-new-Adobe-Animate-project-in-Visual-Studio-Code), compiles a SWF file that can be distributed to end users.
+
+Use the following notation to manually configure this task in *.vscode/tasks.json*:
+
+``` json5
+{
+	"type": "animate",
+	"debug": false,
+	"publish": false
+}
+```
+
+### Adobe Animate: publish debug - MyApp.fla
+
+For an [Adobe Animate project](Create-a-new-Adobe-Animate-project-in-Visual-Studio-Code), publishes the FLA file in debug mode. Publish includes not only compiling a SWF file, but also any additional tasks configured in Animate's **Publish Settings** — such as packaging an Adobe AIR app or generating an HTML wrapper to embed a SWF on the web.
+
+Use the following notation to manually configure this task in *.vscode/tasks.json*:
+
+``` json5
+{
+	"type": "animate",
+	"debug": true,
+	"publish": true
+}
+```
+
+### Adobe Animate: publish release - MyApp.fla
+
+For an [Adobe Animate project](Create-a-new-Adobe-Animate-project-in-Visual-Studio-Code), publishes the FLA file in release mode (to be distributed to end users). Publish includes not only compiling a SWF file, but also any additional tasks configured in Animate's **Publish Settings** — such as packaging an Adobe AIR app or generating an HTML wrapper to embed a SWF on the web.
+
+Use the following notation to manually configure this task in *.vscode/tasks.json*:
+
+``` json5
+{
+	"type": "animate",
+	"debug": false,
+	"publish": true
 }
 ```
 
