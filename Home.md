@@ -16,7 +16,7 @@ Learn to use the [ActionScript & MXML extension for Visual Studio Code](https://
 * [Create an Adobe Flash Player (SWF) project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player)
 * [Create an Apache Royale framework project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Apache-Royale)
 * [Create an HTML and JavaScript (Apache Royale, but no framework) project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
-* [Create a Node.js project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
+* [Create a Node.js project with Apache Royale](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Create a Feathers SDK project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-Feathers-SDK)
 * [Create an Adobe Animate project](Create-a-new-Adobe-Animate-project-in-Visual-Studio-Code)
 * [Create a classic Apache Flex SDK project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-the-classic-Apache-Flex-SDK)
