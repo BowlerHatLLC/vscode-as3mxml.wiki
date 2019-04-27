@@ -61,6 +61,10 @@ public function set enabled(value:Boolean):void
 }
 ```
 
+## Implement Interface
+
+If your class implements an interface, but some of the interface's methods are missing, you may use the **Implement Interface** code action to generate code for the missing methods.
+
 ## Further Reading
 
 * [Refactoring source code in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/refactoring)
