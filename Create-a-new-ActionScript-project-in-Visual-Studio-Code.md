@@ -14,6 +14,7 @@ A variety of project types are supported, and the following pages will explain h
 * [HTML and JS (no framework)](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-JavaScript-and-HTML)
 * [Node.js](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Node.js)
 * [Library (SWC)](Create-a-new-ActionScript-library-project-in-Visual-Studio-Code)
+* [Royale Library (SWC)](Create-a-new-Apache-Royale-library-project-in-Visual-Studio-Code)
 
 ## Next Steps
 
