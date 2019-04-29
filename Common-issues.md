@@ -93,9 +93,9 @@ On Windows, set it to the path to the ".exe" file. On macOS, set it to the path 
 
 ### Debugger will not stop at breakpoints on startup with Apache Royale
 
-If you're launching your [Apache Royale](https://royale.apache.org/) (or FlexJS) app in a web browser, such as Chrome or Firefox, the debugger may not stop at certain breakpoints when the page first loads.
+If you're launching your [Apache Royale](https://royale.apache.org/) app in Firefox, the debugger may not stop at certain breakpoints when your app first loads. However, you will find that breakpoints that are triggered later (such as those added inside mouse event listeners) work correctly.
 
-As a workaround, add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML template file:
+This is a limitation of the Firefox debug protocol. The JavaScript starts executing before the debugger can connect, so these breakpoints are essentially ignored. However, there is a workaround. You may add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML template file:
 
 ``` html
 <script>
