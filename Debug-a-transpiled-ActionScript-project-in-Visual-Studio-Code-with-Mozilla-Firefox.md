@@ -77,6 +77,25 @@ If your workspace contains multiple root folders, you may need include the name 
 
 > **Warning:** If you're compiling debug builds using the [*Quick Compile & Debug* command](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code), **DO NOT** use `preLaunchTask`. It will cause your project to build twice before starting the debugger, which won't be very "quick" at all! 😄
 
+## Troubleshooting
+
+### Debugger will not stop at breakpoints on startup
+
+In Firefox, the debugger may not stop at certain breakpoints that are added during your app's initialization. However, you will find that breakpoints that are triggered later (such as those added inside mouse event listeners) work correctly.
+
+This is a limitation of the Firefox debug protocol. The JavaScript starts executing before the debugger can connect, so these breakpoints are essentially ignored. However, there is a workaround. You may add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML template file:
+
+``` html
+<script>
+	debugger;
+	new MainClass();
+</script>
+```
+
+The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
+
+Note: The `debugger` statement cannot be used in ActionScript. It must be added inside the JavaScript `<script>` tag on the HTML page.
+
 ## Further Reading
 
 * [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
