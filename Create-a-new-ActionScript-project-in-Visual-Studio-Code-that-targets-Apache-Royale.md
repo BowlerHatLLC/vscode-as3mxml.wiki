@@ -8,7 +8,7 @@ Learn to set up a project in Visual Studio Code to create an [Apache Royale](htt
 
 	To open a directory, select the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** pane.
 
-1. [Set your workspace's SDK to Apache Royale.](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
+1. [Set your workspace's SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) to Apache Royale, if this SDK hasn't been discovered by Visual Studio Code automatically.
 
 1. Create a file named [*asconfig.json*](asconfig.json) in the root directory of your project, and add the following content:
 
