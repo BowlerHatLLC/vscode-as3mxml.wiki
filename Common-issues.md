@@ -52,6 +52,11 @@ Check that the XML namespace in your AIR application descriptor matches the vers
 
 Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the `swf-version` compiler option to the appropriate value for the older version of AIR that you are targeting.
 
+
+### "Process terminated without establishing connection to debugger. initial content not found" error when launching an AIR application
+
+You may have set the `application` field in *asconfig.json* incorrectly.
+
 ### "Process terminated without establishing connection to debugger. application descriptor not found" error when launching an AIR application
 
 There are a few things that you can try to resolve this issue:
