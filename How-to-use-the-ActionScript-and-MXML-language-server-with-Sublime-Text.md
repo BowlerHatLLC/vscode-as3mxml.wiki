@@ -2,13 +2,13 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
 
 1. Install the [LSP package](https://github.com/tomv564/LSP) for Sublime Text.
 
-2. Download the [latest release](https://github.com/BowlerHatLLC/vscode-as3mxml/releases) of ActionScript & MXML for Visual Studio Code] from Github. On the [releases page](https://github.com/BowlerHatLLC/vscode-as3mxml/releases) you should find a *.vsix* file to download.
+2. Download the [latest release](https://github.com/BowlerHatLLC/vscode-as3mxml/releases) of ActionScript & MXML for Visual Studio Code from Github. On the [releases page](https://github.com/BowlerHatLLC/vscode-as3mxml/releases) you should find a *.vsix* file to download.
 
 3. Rename the *.vsix* file extension to *.zip* and use your favorite archive tool to extract the contents.
 
 3. In Sublime Text, go to the **Preferences** menu → **Package Settings** → **LSP** → **Settings**. This will open the LSP package settings.
 
-4. In _LSP.sublime-settings — User_, add the configuration for the Groovy Language Server:
+4. In _LSP.sublime-settings — User_, add the configuration for the ActionScript & MXML language server:
 
     ```json
     {
@@ -17,7 +17,7 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
           "enabled": true,
           "command": [
             "java",
-            "-Droyalelib=/absolute/path/to/sdk/frameworks",
+            "-Droyalelib=/absolute/path/to/some_sdk/frameworks",
             "-Dfile.encoding=UTF8",
             "-cp",
             "/absolute/path/to/vscode-as3mxml/bundled-compiler/*;/absolute/path/to/vscode-as3mxml/bin/*",
@@ -37,4 +37,4 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
 
     Be sure to change _/absolute/path/to/vscode-as3mxml_ to the real location where you extracted the *.vsix* file on your computer. It **must** be an absolute path.
 
-    Additionally, you must change _absoluate/path/to/sdk_ to the location of your ActionScript SDK, such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK.
+    Additionally, you must change _absoluate/path/to/sdk_ to the location of your ActionScript SDK (such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK). Be sure to keep _/frameworks_ at the end of the path.
