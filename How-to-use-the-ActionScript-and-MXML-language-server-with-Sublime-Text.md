@@ -1,0 +1,40 @@
+Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code intelligence for ActionScript and MXML using the language server included with the [ActionScript & MXML language extension for Visual Studio Code](https://as3mxml.com/).
+
+1. Install the [LSP package](https://github.com/tomv564/LSP) for Sublime Text.
+
+2. Download the [latest release](https://github.com/BowlerHatLLC/vscode-as3mxml/releases) of ActionScript & MXML for Visual Studio Code] from Github. On the [releases page](https://github.com/BowlerHatLLC/vscode-as3mxml/releases) you should find a *.vsix* file to download.
+
+3. Rename the *.vsix* file extension to *.zip* and use your favorite archive tool to extract the contents.
+
+3. In Sublime Text, go to the **Preferences** menu → **Package Settings** → **LSP** → **Settings**. This will open the LSP package settings.
+
+4. In _LSP.sublime-settings — User_, add the configuration for the Groovy Language Server:
+
+    ```json
+    {
+      "clients": {
+        "as3mxml": {
+          "enabled": true,
+          "command": [
+            "java",
+            "-Droyalelib=/absolute/path/to/sdk/frameworks",
+            "-Dfile.encoding=UTF8",
+            "-cp",
+            "/absolute/path/to/vscode-as3mxml/bundled-compiler/*;/absolute/path/to/vscode-as3mxml/bin/*",
+            "com.as3mxml.vscode.Main"
+          ],
+          "languages": [
+          {
+            "languageId": "actionscript",
+            "scopes": ["source.actionscript.2"],
+            "syntaxes": ["Packages/ActionScript/ActionScript.sublime-syntax"]
+          }
+          ]
+        }
+      }
+    }
+    ```
+
+    Be sure to change _/absolute/path/to/vscode-as3mxml_ to the real location where you extracted the *.vsix* file on your computer. It **must** be an absolute path.
+
+    Additionally, you must change _absoluate/path/to/sdk_ to the location of your ActionScript SDK, such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK.
