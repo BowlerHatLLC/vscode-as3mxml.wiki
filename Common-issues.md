@@ -92,15 +92,25 @@ On Windows, set it to the path to the ".exe" file. On macOS, set it to the path 
 
 If you're launching your [Apache Royale](https://royale.apache.org/) app in Firefox, the debugger may not stop at certain breakpoints when your app first loads. However, you will find that breakpoints that are triggered later (such as those added inside mouse event listeners) work correctly.
 
-This is a limitation of the Firefox debug protocol. The JavaScript starts executing before the debugger can connect, so these breakpoints are essentially ignored. However, there is a workaround. You may add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated in your HTML template file:
+This is a limitation of the Firefox debug protocol. The JavaScript starts executing before the debugger can connect, so these breakpoints are essentially ignored. However, there is a workaround. You may add a [`debugger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger) statement before the main class is instantiated (usually, that's the `${body}` token) in a custom HTML template file:
 
 ``` html
+<!DOCTYPE html>
+<html>
+<head>
+${head}
+</head>
+<body>
 <script>
 	debugger;
-	new MainClass();
 </script>
+${body}
+</body>
+</html>
 ```
+
+> Use your custom template by specifying the [`html-template`](asconfig.json#html-template) compiler option.
 
 The debugger will automatically pause at this line. Press the green continue button in the debugger controls, or use the `F5` keyboard shortcut, to resume debugging and access the breakpoints that previously didn't work.
 
-**Note:** The `debugger` statement cannot be used in ActionScript. It must be added inside the JavaScript `<script>` tag on the HTML page.
+**Note:** The `debugger` statement cannot be used in ActionScript code. It must be added inside a JavaScript `<script>` tag on the HTML page.
