@@ -2,7 +2,7 @@
 
 The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) has the following minimum requirements:
 
-* [Visual Studio Code 1.24](https://code.visualstudio.com)
+* [Visual Studio Code 1.34](https://code.visualstudio.com)
 * [Java 1.8 runtime](https://java.com/)
 
 ## Installation
