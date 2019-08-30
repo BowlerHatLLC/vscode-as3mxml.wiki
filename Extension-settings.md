@@ -49,6 +49,28 @@ If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asc
 }
 ```
 
+### as3mxml.asconfigc.verboseOutput
+
+**(Advanced)** Specifies whether asconfigc will display more detailed output during builds. Displays command line options passed to tools, like the compiler and the Adobe AIR packager, lists the files copied to the output folder, and more.
+
+``` json
+{
+	"as3mxml.asconfigc.verboseOutput": true
+}
+```
+
+### as3mxml.asconfigc.jvmargs
+
+**(Advanced)** Specifies extra arguments that asconfigc will pass to the Java virtual machine when running Java programs.
+
+The following example customize the Java memory heap size:
+
+``` json
+{
+	"as3mxml.asconfigc.jvmargs": "-Xms512m -Xmx1024m"
+}
+```
+
 ### as3mxml.java.path
 
 **(Advanced)** If the extension cannot find Java automatically, this setting may be used to specify the exact path to the `java` executable that the extension should use (Note: it must be an executable, and not directory).
