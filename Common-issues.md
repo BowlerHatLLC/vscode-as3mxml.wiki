@@ -44,7 +44,11 @@ Your SDK must contain a *playerglobal.swc* file in the appropriate folder in the
 
 ### "Error: Unable to resolve root class of SWF" when class is in a package
 
-Add your project's source directory to the [`source-path`](asconfig.json#source-path) compiler option. This happens automatically only when the main class isn't in a package.
+This error can happen when your main/root class is inside a package instead of at the top-level. You have two options for fixing this error:
+
+1. As a workaround, move the main class to the top-level package. In other words, use `package {}` instead of `package com.example {}`.
+
+2. Add your project's source directory to the [`source-path`](asconfig.json#source-path) compiler option. So, if your class is in *src/com/example/Main.as*, add *src* to the `source-path`.
 
 ## Debugging Issues
 
