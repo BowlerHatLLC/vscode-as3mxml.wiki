@@ -209,7 +209,7 @@ Copies all files in the source path that don't have `.as` or `.mxml` extensions 
 }
 ```
 
-For Adobe AIR apps, the files will be copied to the output folder, but they will not be included in the packaged app. Use the [`files`](#files) field to include specific files or folders.
+For Adobe AIR apps, the files will be copied to the output folder, but they will not be included in the packaged app. Use the [`files`](#files-1) field to include specific files or folders.
 
 **Warning:** If the output folder overlaps with the source path, no files will be copied.
 
