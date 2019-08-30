@@ -14,9 +14,9 @@ See also: [Adobe: Running Adobe Flash Builder on Win and Mac with Java 7/8](http
 
 ### "Unknown compiler option" error
 
-Sometimes, when trying to use a compiler option in the [`compilerOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#compileroptions) field of *asconfig.json*, a build will fail with an "Unknown compiler option" error. This could happen if you try to use a new compiler options that the extension doesn't know about (sometimes, even advanced options that are less commonly used may result in this error).
+Sometimes, when trying to use a compiler option in the [`compilerOptions`](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/asconfig.json#compileroptions) field of *asconfig.json*, a build will fail with an "Unknown compiler option" error. This could happen if you try to use a new compiler options that the extension doesn't know about (sometimes, even advanced options that are less commonly used may result in this error).
 
-As a workaround, try to add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#additionaloptions) string instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-nextgenas/issues) for the missing compiler option so that it can be added in a future version.
+As a workaround, try to add the option to the [`additionalOptions`](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/asconfig.json#additionaloptions) string instead. Then, [create a new issue](https://github.com/BowlerHatLLC/vscode-as3mxml/issues) for the missing compiler option so that it can be added in a future version.
 
 ### "Error: The actionscript task detection didn't contribute a task for the following configuration" error
 
