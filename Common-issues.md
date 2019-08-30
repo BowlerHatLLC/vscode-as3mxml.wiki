@@ -58,32 +58,18 @@ Check that the XML namespace in your AIR application descriptor matches the vers
 
 Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the `swf-version` compiler option to the appropriate value for the older version of AIR that you are targeting.
 
-
 ### "Process terminated without establishing connection to debugger. initial content not found" error when launching an AIR application
 
-You may have set the `application` field in *asconfig.json* incorrectly.
+You may have set the [`application`](asconfig.json#application) field in [*asconfig.json*](asconfig.json) incorrectly. It should point to a file in your workspace that does not overlap with the output folder.
+
+Additionally, double-check that the `<initialWindow>` section includes a `<content>` element. The extension will automatically populate this element when it copies your Adobe AIR application descriptor to the output folder. It may fail if the element is missing.
 
 ### "Process terminated without establishing connection to debugger. application descriptor not found" error when launching an AIR application
 
 There are a few things that you can try to resolve this issue:
 
-* Ensure that your Adobe AIR application descriptor was correctly copied to the output directory when you compiled your project. It may be missing.
+* Ensure that your Adobe AIR application descriptor was correctly copied to the output directory when you compiled your project. If it is be missing, something may be misconfigured in [*asconfig.json*](asconfig.json)
 * Check that the contents of the Adobe AIR application descriptor are valid and do not contain any typos. For example, if this file contains invalid XML, this error can be shown (even if the file actually exists).
-* Try adding the `program` field to *launch.json*, and set it to the path to your Adobe AIR application descriptor. You may need to use the absolute path (on Windows, the absolute path should include the drive letter).
-
-	``` json
-	{
-		"version": "0.2.0",
-		"configurations": [
-			{
-				"type": "swf",
-				"request": "launch",
-				"name": "Launch SWF",
-				"program": "/path/to/MyProject-app.xml"
-			}
-		]
-	}
-	```
 
 ### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to launch a SWF in Adobe Flash Player
 
