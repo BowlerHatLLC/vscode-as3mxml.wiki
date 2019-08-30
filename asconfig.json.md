@@ -302,6 +302,16 @@ Specifies a list of SWC files, or directories containing SWC files, to exclude f
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* folder inside the project's SDK.
 
+### keep-all-type-selectors
+
+Disables the pruning of unused type selectors. The default value is `false`.
+
+``` json
+"compilerOptions": {
+	"keep-all-type-selectors": true
+}
+```
+
 ### library-path
 
 Links SWC libraries to the generated output of the build. The compiler only links in those classes for the SWC file that are required. You can specify a folder or individual SWC files.
@@ -366,6 +376,16 @@ The path where the generated output should be saved.
 ``` json
 "compilerOptions": {
 	"output": "bin/MyApp.swf"
+}
+```
+
+### show-unused-type-selector-warnings
+
+Determines if warnings generated from unused CSS type selectors are displayed. The default value is `true`.
+
+``` json
+"compilerOptions": {
+	"show-unused-type-selector-warnings": false
 }
 ```
 
