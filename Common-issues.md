@@ -69,7 +69,7 @@ Additionally, double-check that the `<initialWindow>` section includes a `<conte
 There are a few things that you can try to resolve this issue:
 
 * Ensure that your Adobe AIR application descriptor was correctly copied to the output directory when you compiled your project. If it is be missing, something may be misconfigured in [*asconfig.json*](asconfig.json)
-* Check that the contents of the Adobe AIR application descriptor are valid and do not contain any typos. For example, if this file contains invalid XML, this error can be shown (even if the file actually exists).
+* Check that the contents of the Adobe AIR application descriptor are valid and do not contain any typos. For example, you may encounter this error when this file contains invalid XML (even if the file actually exists).
 
 ### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to launch a SWF in Adobe Flash Player
 
