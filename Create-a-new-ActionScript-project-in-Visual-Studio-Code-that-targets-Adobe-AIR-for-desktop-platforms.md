@@ -152,14 +152,29 @@ See [How to package an Adobe AIR application in Visual Studio Code](Package-an-A
 
 We can package [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html) applications for Windows and macOS. This type of application is completely standalone because it includes its own complete version of Adobe AIR.
 
-First, we need to specify the output path for the Windows and macOS application bundles:
+First, we need to specify the "bundle" target to indicate that the app should be built with captive runtime.
 
 ``` json
 "airOptions": {
 	"windows": {
+		"target": "bundle"
+	},
+	"mac": {
+		"target": "bundle"
+	}
+}
+```
+
+When an application uses captive runtime (or a [native installer](#native-installer)), we can create separate sections for each platform to specify different options. In this case, we create separate `windows` and `mac` sections since the output file names must be different.
+
+``` json
+"airOptions": {
+	"windows": {
+		"target": "bundle",
 		"output": "bin/Main"
 	},
 	"mac": {
+		"target": "bundle",
 		"output": "bin/Main.app"
 	}
 }
@@ -167,13 +182,12 @@ First, we need to specify the output path for the Windows and macOS application 
 
 > The Windows path does not have a file extension because a folder will be created. The folder contains an *.exe* file and a number of additional files that are required by the application. 
 
-When an application uses captive runtime, we can create separate sections for each platform to specify different options. In this case, we create separate `windows` and `mac` sections since the output file names must be different.
-
 Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7f72.html), such as the type of certificate and its path on the filesystem:
 
 ``` json
 "airOptions": {
 	"windows": {
+		"target": "bundle",
 		"output": "bin/Main",
 		"signingOptions": {
 			"storetype": "pkcs12",
@@ -181,6 +195,7 @@ Next, we need to specify the [signing options](https://help.adobe.com/en_US/air/
 		}
 	},
 	"mac": {
+		"target": "bundle",
 		"output": "bin/Main.app",
 		"signingOptions": {
 			"storetype": "pkcs12",
@@ -197,6 +212,7 @@ Finally, we may have some files (and folders) to add to the package, including i
 ``` json
 "airOptions": {
 	"windows": {
+		"target": "bundle",
 		"output": "bin/Main",
 		"signingOptions": {
 			"storetype": "pkcs12",
@@ -204,6 +220,7 @@ Finally, we may have some files (and folders) to add to the package, including i
 		}
 	},
 	"mac": {
+		"target": "bundle",
 		"output": "bin/Main.app",
 		"signingOptions": {
 			"storetype": "pkcs12",
