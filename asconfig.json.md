@@ -1089,10 +1089,16 @@ Specifies the CPU architecture to target on Android.
 ``` json
 "airOptions": {
 	"android": {
-		"arch": "x86"
+		"arch": "armv8"
 	}
 }
 ```
+
+The following values for `"arch"` are supported:
+
+* `"armv7"`
+* `"armv8"`
+* `"x86"`
 
 ### airDownloadURL
 
