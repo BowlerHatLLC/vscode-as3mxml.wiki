@@ -478,8 +478,8 @@ Specifies a list of files to include in the SWC file. Each entry in this array m
 "compilerOptions": {
 	"include-file": [
 		{
-			file: "path/to/myfile.png",
-			path: "myfile.png"
+			"file": "path/to/myfile.png",
+			"path": "myfile.png"
 		}
 	]
 }
