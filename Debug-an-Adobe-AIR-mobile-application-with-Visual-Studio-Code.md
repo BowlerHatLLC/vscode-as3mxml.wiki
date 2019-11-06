@@ -89,13 +89,14 @@ If you prefer, you can use the exact name of any of the [built-in tasks provided
 
 ## Native Extensions
 
-If your Adobe AIR mobile application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`](asconfig.json#extdir) field. Additionally, add the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
+If your Adobe AIR mobile application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`](asconfig.json#extdir) field. Additionally, add each *.ane* file from the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
 
 ``` json5
 {
 	"compilerOptions": {
 		"external-library-path": [
-			"path/to/native_extensions"
+			"path/to/native_extensions/ExampleA.ane",
+			"path/to/native_extensions/ExampleB.ane"
 		]
 	},
 	"airOptions": {
@@ -105,6 +106,8 @@ If your Adobe AIR mobile application requires native extensions, you need to con
 	}
 }
 ```
+
+> Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, and some compilers will search a folder automatically. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path` instead of a folder containing the *.ane* files.
 
 ## Further Reading
 
