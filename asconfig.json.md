@@ -215,7 +215,7 @@ For Adobe AIR apps, the files will be copied to the output folder, but they will
 
 ### htmlTemplate
 
-Copies a folder containing a template for HTML that embeds a SWF file to the output folder. Files such as *index.template.html* containing tokens like `${bgcolor}` will be populated automatically based on the project's compiler options.
+Copies a folder containing a template for HTML that embeds a *.swf* file to the output folder. Files such as *index.template.html* containing tokens like `${bgcolor}` will be populated automatically based on the project's compiler options.
 
 ``` json
 {
@@ -608,7 +608,7 @@ Specifies the locations of XML configuration files that define extra compiler op
 
 👑 *This compiler option is available for Apache Royale applications only.*
 
-The path where the generated JavaScript output should be saved, if [`output`](#output) is also being used for the SWF output path.
+The path where the generated JavaScript output should be saved, if [`output`](#output) is also being used for the *.swf* output path.
 
 ``` json
 "compilerOptions": {
@@ -677,7 +677,7 @@ Enables or disables warnings about using public variables.
 
 ## SWF Compiler Options
 
-The following options apply only when compiling ActionScript to SWF.
+The following options apply only when compiling ActionScript to SWF format.
 
 ### advanced-telemetry
 
