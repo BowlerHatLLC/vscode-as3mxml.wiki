@@ -66,6 +66,28 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 
 	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
 
+## Native extensions
+
+If your Adobe AIR application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`](asconfig.json#extdir) field. Additionally, add each *.ane* file from the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
+
+``` json5
+{
+	"compilerOptions": {
+		"external-library-path": [
+			"path/to/native_extensions/ExampleA.ane",
+			"path/to/native_extensions/ExampleB.ane"
+		]
+	},
+	"airOptions": {
+		"extdir": [
+			"path/to/native_extensions"
+		]
+	}
+}
+```
+
+> Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path`.
+
 ## Debugging Setup
 
 See the following pages for complete details about debugging:
