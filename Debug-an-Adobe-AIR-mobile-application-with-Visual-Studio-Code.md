@@ -107,7 +107,7 @@ If your Adobe AIR mobile application requires native extensions, you need to con
 }
 ```
 
-> Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, and some compilers will search a folder automatically. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path` instead of a folder containing the *.ane* files.
+> Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path`.
 
 ## Further Reading
 
