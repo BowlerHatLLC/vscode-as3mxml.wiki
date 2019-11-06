@@ -290,7 +290,7 @@ Combines all configuration options and saves them to the specified file.
 
 ### external-library-path
 
-Specifies a list of SWC files, ANE files, or directories containing SWC or ANE files, to exclude from linking in the generated output. This option provides compile-time link checking for external components that are dynamically linked.
+Specifies a list of *.swc* files, *.ane* files, or folders containing *.swc* or *.ane* files, to exclude from linking in the generated output. This option provides compile-time link checking for external components that are dynamically linked.
 
 ``` json
 "compilerOptions": {
@@ -316,7 +316,7 @@ Disables the pruning of unused type selectors. The default value is `false`.
 
 ### library-path
 
-Links SWC libraries to the generated output of the build. The compiler only links in those classes for the SWC file that are required. You can specify a folder or individual SWC files.
+Links *.swc* libraries to the generated output of the build. The compiler only links in those classes for the *.swc* file that are required. You can specify a folder or individual *.swc* files.
 
 ``` json
 "compilerOptions": {
@@ -403,7 +403,7 @@ Generates a report that summarizes the size of each type of data in the applicat
 
 ### source-path
 
-Adds directories or files to the source path. The compiler searches directories in the source path for MXML, AS, or CSS source files that are used in your applications and includes those that are required at compile time.
+Adds folders or files to the source path. The compiler searches folders in the source path for *.mxml*, *.as*, or *.css* source files that are used in your applications and includes those that are required at compile time.
 
 ``` json
 "compilerOptions": {
@@ -451,7 +451,7 @@ The following options apply only when compiling library projects.
 
 ### directory
 
-Outputs the library as a directory/folder instead of a SWC file.
+Outputs the library as a directory/folder instead of a *.swc* file.
 
 ``` json
 "compilerOptions": {
@@ -461,7 +461,7 @@ Outputs the library as a directory/folder instead of a SWC file.
 
 ### include-classes
 
-Specifies classes to include in the SWC file. You provide the class name (for instance, com.example.MyClass) rather than the file name (for instance, com/example/MyClass.as) to the file for this option.
+Specifies classes to include in the *.swc* file. You provide the class name (for instance, com.example.MyClass) rather than the file name (for instance, com/example/MyClass.as) to the file for this option.
 
 ``` json
 "compilerOptions": {
@@ -474,7 +474,7 @@ Specifies classes to include in the SWC file. You provide the class name (for in
 
 ### include-file
 
-Specifies a list of files to include in the SWC file. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file on your computer. The `path` field refers to the destination location of the file inside the SWC library.
+Specifies a list of files to include in the *.swc* file. Each entry in this array must be an object with two fields, `file` and `path`. The `file` field refers to the source location of a file on your computer. The `path` field refers to the destination location of the file inside the *.swc* library.
 
 ``` json
 "compilerOptions": {
@@ -489,7 +489,7 @@ Specifies a list of files to include in the SWC file. Each entry in this array m
 
 ### include-namespaces
 
-Specifies namespace-style components in the SWC file. You specify a list of URIs to include in the SWC file. The uri argument must already be defined with the namespace option.
+Specifies namespace-style components in the *.swc* file. You specify a list of URIs to include in the *.swc* file. The uri argument must also be defined with the [`namespace`](#namespace) option.
 
 ``` json
 "compilerOptions": {
@@ -502,7 +502,7 @@ Specifies namespace-style components in the SWC file. You specify a list of URIs
 
 ### include-sources
 
-Specifies classes or directories to add to the SWC file. When specifying classes, you specify the path to the class file (for instance, com/example/MyClass.as) rather than the class name itself (for instance, com.example.MyClass).
+Specifies classes or folders to add to the *.swc* file. When specifying classes, you specify the path to the class file (for instance, *com/example/MyClass.as*) rather than the fully-qualified class name (such as `com.example.MyClass`).
 
 ``` json
 "compilerOptions": {
@@ -794,7 +794,7 @@ See [Adobe AIR Options for Multiple Platforms](#adobe-air-options-for-multiple-p
 
 ### extdir
 
-One or more specified directories that contain ANE files for native extensions that should be packaged with the Adobe AIR application for deployment. Each ANE file in this folder has the *.ane* filename extension.
+One or more specified folders that contain *.ane* files for native extensions that should be packaged with the Adobe AIR application for deployment.
 
 ``` json
 "airOptions": {
@@ -1006,7 +1006,7 @@ Specify whether to embed iOS bitcode or not.
 
 ### hideAneLibSymbols
 
-Specify whether iOS ANE library symbols are visible only to that library's sources or globally.
+Specify whether iOS native extension library symbols are visible only to that library's sources or globally.
 
 ``` json
 "airOptions": {
