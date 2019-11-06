@@ -300,7 +300,7 @@ Specifies a list of *.swc* files, *.ane* files, or folders containing *.swc* or 
 }
 ```
 
-> **Warning:** Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path`.
+> **Warning:** Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path`. All compilers can search folders for *.swc* files, so this applies to native extensions only.
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* folder inside the project's SDK.
 
