@@ -290,7 +290,7 @@ Combines all configuration options and saves them to the specified file.
 
 ### external-library-path
 
-Specifies a list of SWC files, or directories containing SWC files, to exclude from linking in the generated output. This option provides compile-time link checking for external components that are dynamically linked.
+Specifies a list of SWC files, ANE files, or directories containing SWC or ANE files, to exclude from linking in the generated output. This option provides compile-time link checking for external components that are dynamically linked.
 
 ``` json
 "compilerOptions": {
@@ -299,6 +299,8 @@ Specifies a list of SWC files, or directories containing SWC files, to exclude f
 	]
 }
 ```
+
+> **Warning:** Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path`.
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* folder inside the project's SDK.
 
