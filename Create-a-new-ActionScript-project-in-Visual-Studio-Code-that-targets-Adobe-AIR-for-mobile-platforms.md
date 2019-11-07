@@ -68,12 +68,12 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 
 ## Native extensions
 
-If your Adobe AIR application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`](asconfig.json#extdir) field. Additionally, add each *.ane* file from the same folder to the [`external-library-path`](asconfig.json#external-library-path) compiler option.
+If your Adobe AIR application requires native extensions, you need to configure them using two fields in [*asconfig.json*](asconfig.json). In the `airOptions` section, add the folder containing your ANEs to the [`extdir`](asconfig.json#extdir) field. Additionally, add each *.ane* file from the same folder to the [`library-path`](asconfig.json#library-path) compiler option.
 
 ``` json5
 {
 	"compilerOptions": {
-		"external-library-path": [
+		"library-path": [
 			"path/to/native_extensions/ExampleA.ane",
 			"path/to/native_extensions/ExampleB.ane"
 		]
@@ -86,7 +86,7 @@ If your Adobe AIR application requires native extensions, you need to configure 
 }
 ```
 
-> Some ActionScript compilers require that you add each *.ane* file to `external-library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `external-library-path`.
+> Some ActionScript compilers require that you add each *.ane* file to `library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `library-path`.
 
 ## Debugging Setup
 
