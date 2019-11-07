@@ -316,7 +316,7 @@ Disables the pruning of unused type selectors. The default value is `false`.
 
 ### library-path
 
-Links *.swc* libraries to the generated output of the build. The compiler only links in those classes for the *.swc* file that are required. You can specify a folder or individual *.swc* files.
+Specifies a list of *.swc* files, *.ane* files, or folders containing *.swc* or *.ane* files to link into the generated output of the build. The compiler only links in those classes that are referenced.
 
 ``` json
 "compilerOptions": {
@@ -325,6 +325,8 @@ Links *.swc* libraries to the generated output of the build. The compiler only l
 	]
 }
 ```
+
+> **Warning:** Some ActionScript compilers require that you add each *.ane* file to `library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `library-path`. All compilers can search folders for *.swc* files, so this applies to native extensions only.
 
 This option supports the `${flexlib}` and `${royalelib}` tokens to reference files from the *frameworks* folder inside the project's SDK.
 
