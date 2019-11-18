@@ -41,7 +41,7 @@ Alternatively, you can use an array of paths, if you happen store SDKs in more t
 
 **(Advanced)** Indicates if the extension will use the bundled version of **asconfigc** or a different version that is installed on the system path. Defaults to `true`.
 
-If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asconfigc) installed globally, and you'd prefer to use that version of the program instead of the version that is bundled with the extension, change the value of this setting to `false`.
+If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asconfigc) installed globally, and you'd prefer to use that version of the program instead of the version that is bundled with the Visual Studio Code extension, change the value of this setting to `false`.
 
 ``` json
 {
@@ -51,7 +51,7 @@ If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asc
 
 ### as3mxml.asconfigc.verboseOutput
 
-**(Advanced)** Specifies whether asconfigc will display more detailed output during builds. Displays command line options passed to tools, like the compiler and the Adobe AIR packager, lists the files copied to the output folder, and more.
+**(Advanced)** Specifies whether **asconfigc** will display more detailed output during builds. Displays command line options passed to tools, like the compiler and the Adobe AIR packager, lists the files copied to the output folder, and more.
 
 ``` json
 {
