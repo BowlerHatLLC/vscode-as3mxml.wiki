@@ -61,7 +61,7 @@ If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asc
 
 ### as3mxml.asconfigc.jvmargs
 
-**(Advanced)** Specifies extra arguments that asconfigc will pass to the Java virtual machine when running Java programs.
+**(Advanced)** Specifies extra arguments that **asconfigc** will pass to the Java virtual machine when running Java programs.
 
 The following example customize the Java memory heap size:
 
