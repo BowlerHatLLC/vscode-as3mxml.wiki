@@ -93,7 +93,7 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 
 ### as3mxml.sdk.editor
 
-**(Advanced)** Specifies the folder path of the [Apache Royale](https://royale.apache.org/) SDK used internally by the extension to provide code intelligence features. Unless you know what you're doing, you should probably set `as3mxml.sdk.framework` instead.
+**(Advanced)** Specifies the folder path of the [Apache Royale](https://royale.apache.org/) SDK used internally by the extension to provide code intelligence features. Unless you know what you're doing, you should probably set [`as3mxml.sdk.framework`](#as3mxmlsdkframework) instead.
 
 ``` json
 {
@@ -101,4 +101,4 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 }
 ```
 
-If you are using a nightly build of Apache Royale, you may be required to use the `as3mxml.sdk.editor` setting to avoid compiler errors. Sometimes, new versions of Royale add new compiler options that older versions of compiler may not recognize.
+If you are working on a project that uses a nightly build of Apache Royale, you may be required to specify the `as3mxml.sdk.editor` setting to avoid compiler errors. Sometimes, new versions of Royale add new compiler options that older versions of compiler may not recognize.
