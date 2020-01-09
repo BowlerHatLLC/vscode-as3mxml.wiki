@@ -15,12 +15,12 @@ Learn to set up a project in Visual Studio Code to create an application that ru
 	``` json
 	{
 		"compilerOptions": {
+			"source-path": [
+				"src"
+			],
 			"output": "bin/Main.swf"
 		},
-		"files":
-		[
-			"src/Main.as"
-		]
+		"mainClass": "Main"
 	}
 	```
 
