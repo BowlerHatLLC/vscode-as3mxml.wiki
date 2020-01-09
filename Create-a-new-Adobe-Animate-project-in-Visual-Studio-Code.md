@@ -21,10 +21,12 @@ Learn to set up an ActionScript 3.0 project in Visual Studio Code that integrate
 		"animateOptions": {
 			"file": "MyApp.fla"
 		},
-		"files":
-		[
-			"Main.as"
-		]
+		"compilerOptions": {
+			"source-path": [
+				"src"
+			]
+		},
+		"mainClass": "Main"
 	}
 	```
 
