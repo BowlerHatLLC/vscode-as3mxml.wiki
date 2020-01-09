@@ -17,11 +17,12 @@ Learn to set up a project in Visual Studio Code to create an [Apache Royale](htt
 		"compilerOptions": {
 			"targets": [
 				"JSRoyale"
+			],
+			"source-path": [
+				"src"
 			]
 		},
-		"files": [
-			"src/Main.mxml"
-		]
+		"mainClass": "Main"
 	}
 	```
 
