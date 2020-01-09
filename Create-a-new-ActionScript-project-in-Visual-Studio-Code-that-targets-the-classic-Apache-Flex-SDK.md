@@ -22,7 +22,7 @@ Learn to set up a project in Visual Studio Code to create an [Apache Flex](https
 			],
 			"output": "bin/Main.swf"
 		},
-		"mainClass": "Main",
+		"mainClass": "Main"
 	}
 	```
 
