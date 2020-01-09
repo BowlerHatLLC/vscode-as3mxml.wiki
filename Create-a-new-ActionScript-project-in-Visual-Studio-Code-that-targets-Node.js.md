@@ -16,11 +16,11 @@ With [Apache Royale](https://royale.apache.org), you aren't required to use the 
 	{
 		"config": "node",
 		"compilerOptions": {
+			"source-path": [
+				"src"
+			]
 		},
-		"files":
-		[
-			"src/Main.as"
-		]
+		"mainClass": "Main",
 	}
 	```
 
