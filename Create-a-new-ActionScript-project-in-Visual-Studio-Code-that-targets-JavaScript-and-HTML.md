@@ -21,7 +21,7 @@ With [Apache Royale](https://royale.apache.org), you aren't required to use the 
 			],
 			"html-template": "template.html"
 		},
-		"mainClass": "Main",
+		"mainClass": "Main"
 	}
 	```
 
