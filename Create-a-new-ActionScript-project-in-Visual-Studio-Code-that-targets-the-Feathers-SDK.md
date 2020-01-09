@@ -17,12 +17,12 @@ Learn to set up a project in Visual Studio Code to create a [Feathers SDK](https
 	``` json
 	{
 		"compilerOptions": {
+			"source-path": [
+				"src"
+			],
 			"output": "bin/Main.swf"
 		},
-		"files":
-		[
-			"src/Main.mxml"
-		]
+		"mainClass": "Main"
 	}
 	```
 
@@ -32,13 +32,13 @@ Learn to set up a project in Visual Studio Code to create a [Feathers SDK](https
 	{
 		"config": "air",
 		"compilerOptions": {
+			"source-path": [
+				"src"
+			],
 			"output": "bin/Main.swf"
 		},
-		"application": "src/Main-app.xml",
-		"files":
-		[
-			"src/Main.mxml"
-		]
+		"mainClass": "Main",
+		"application": "src/Main-app.xml"
 	}
 	```
 
