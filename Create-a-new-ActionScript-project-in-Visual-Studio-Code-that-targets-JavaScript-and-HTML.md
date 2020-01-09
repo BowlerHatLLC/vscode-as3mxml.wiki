@@ -16,12 +16,12 @@ With [Apache Royale](https://royale.apache.org), you aren't required to use the 
 	{
 		"config": "js",
 		"compilerOptions": {
+			"source-path": [
+				"src"
+			],
 			"html-template": "template.html"
 		},
-		"files":
-		[
-			"src/Main.as"
-		]
+		"mainClass": "Main",
 	}
 	```
 
