@@ -109,7 +109,7 @@ To export a release build of our AIR application that may be submitted to app st
 		"output": "bin/Main.swf"
 	},
 	"mainClass": "Main",
-	"application": "src/Main-app.xml"
+	"application": "src/Main-app.xml",
 	"airOptions": {
 	}
 }
