@@ -114,20 +114,6 @@ The following values for `"type"` are supported:
 * `"app"` - an application
 * `"lib"` - a library (SWC)
 
-### files
-
-The specified source files will be included in the compiled output, including all of their dependencies — even if they are not referenced anywhere else.
-
-``` json
-{
-	"files": [
-		"src/MyProject.as"
-	]
-}
-```
-
-The `files` property is for source files only (*.as* and *.mxml* files). If you are building an Adobe AIR application and you want to include extra asset files in your package, they should not be added here. See [Adobe AIR options](#adobe-air-options) for details about how to include extra asset files with your application.
-
 ### mainClass
 
 The main entry point of an application project.
@@ -150,6 +136,20 @@ Resolved using the values specified using the [`source-path`](#source-path) comp
 	"mainClass": "Main"
 }
 ```
+
+### files
+
+The specified source files will be included in the compiled output, including all of their dependencies — even if they are not referenced anywhere else. If the [`mainClass`](#mainClass) field is omitted in an application project, the final item in the `files` array will be used as the application entry point.
+
+``` json
+{
+	"files": [
+		"src/MyProject.as"
+	]
+}
+```
+
+The `files` property is for source files only (*.as* and *.mxml* files). If you are building an Adobe AIR application and you want to include extra asset files in your package, they should not be added here. See [Adobe AIR options](#adobe-air-options) for details about how to include extra asset files with your application.
 
 ### application
 
