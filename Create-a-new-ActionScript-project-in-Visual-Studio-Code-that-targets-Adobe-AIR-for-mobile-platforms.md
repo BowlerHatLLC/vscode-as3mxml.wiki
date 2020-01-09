@@ -16,13 +16,13 @@ Learn to set up a project in Visual Studio Code to create an Adobe AIR applicati
 	{
 		"config": "airmobile",
 		"compilerOptions": {
+			"source-path": [
+				"src"
+			],
 			"output": "bin/Main.swf"
 		},
-		"application": "src/Main-app.xml",
-		"files":
-		[
-			"src/Main.as"
-		]
+		"mainClass": "Main",
+		"application": "src/Main-app.xml"
 	}
 	```
 
@@ -103,12 +103,13 @@ To export a release build of our AIR application that may be submitted to app st
 {
 	"config": "airmobile",
 	"compilerOptions": {
+		"source-path": [
+			"src"
+		],
 		"output": "bin/Main.swf"
 	},
-	"application": "src/Main-app.xml",
-	"files": [
-		"src/Main.as"
-	],
+	"mainClass": "Main",
+	"application": "src/Main-app.xml"
 	"airOptions": {
 	}
 }
