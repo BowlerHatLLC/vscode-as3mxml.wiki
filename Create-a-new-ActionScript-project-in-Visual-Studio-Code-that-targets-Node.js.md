@@ -20,7 +20,7 @@ With [Apache Royale](https://royale.apache.org), you aren't required to use the 
 				"src"
 			]
 		},
-		"mainClass": "Main",
+		"mainClass": "Main"
 	}
 	```
 
