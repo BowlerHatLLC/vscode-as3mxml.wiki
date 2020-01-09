@@ -30,12 +30,12 @@ An example *asconfig.json* file for an [Apache Royale](https://royale.apache.org
 		"targets": [
 			"JSRoyale"
 		],
+		"source-path": [
+			"src"
+		],
 		"source-map": true
 	},
-	"files":
-	[
-		"src/HelloRoyale.mxml"
-	]
+	"mainClass": "HelloRoyale"
 }
 ```
 
@@ -47,12 +47,13 @@ Here's another sample *asconfig.json* file for a pure ActionScript project targe
 {
 	"config": "airmobile",
 	"compilerOptions": {
+		"source-path": [
+			"src"
+		],
 		"output": "bin/HelloAIR.swf"
 	},
+	"mainClass": "HelloAIR",
 	"application": "src/HelloAIR-app.xml",
-	"files": [
-		"src/HelloAIR.as"
-	],
 	"airOptions": {
 		"android": {
 			"output": "bin/HelloAIR.apk",
@@ -115,7 +116,7 @@ The following values for `"type"` are supported:
 
 ### files
 
-The specified source files will be compiled into the output, including all of their dependencies. For a project of type "`app`", the final item in this array must be the entry point of the application (the main class).
+The specified source files will be included in the compiled output, including all of their dependencies — even if they are not referenced anywhere else.
 
 ``` json
 {
@@ -126,6 +127,29 @@ The specified source files will be compiled into the output, including all of th
 ```
 
 The `files` property is for source files only (*.as* and *.mxml* files). If you are building an Adobe AIR application and you want to include extra asset files in your package, they should not be added here. See [Adobe AIR options](#adobe-air-options) for details about how to include extra asset files with your application.
+
+### mainClass
+
+The main entry point of an application project.
+
+``` json
+{
+	"mainClass": "Main"
+}
+```
+
+Resolved using the values specified using the [`source-path`](#source-path) compiler option. The following example will try to find either _src/Main.as_ or _src/Main.mxml_.
+
+``` json
+{
+	"compilerOptions": {
+		"source-path": [
+			"src"
+		]
+	},
+	"mainClass": "Main"
+}
+```
 
 ### application
 
