@@ -178,6 +178,16 @@ Alternatively, you may specify separate application descriptor files for each pl
 
 **Warning:** If the output folder overlaps with the source path, the application descriptor will not be copied.
 
+### extends
+
+References another _asconfig.json_ file to use as a template, allowing some of the values to be overridden.
+
+``` json
+{
+	"extends": "./asconfig.other.json"
+}
+```
+
 ### compilerOptions
 
 Specify command line options to instruct the compiler how to build the project.
