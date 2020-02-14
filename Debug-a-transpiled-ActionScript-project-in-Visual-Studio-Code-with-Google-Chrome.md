@@ -8,7 +8,7 @@
 	}
 	```
 
-	This will allow you to add breakpoints and perform other debugging tasks using the original ActionScript or MXML code.
+	This will allow you to add breakpoints and perform other debugging tasks using the original _.as_ or _.mxml_ files instead of the generated _.js_ files.
 
 1. Install the [Debugger for Chrome extension](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) for Visual Studio Code.
 
