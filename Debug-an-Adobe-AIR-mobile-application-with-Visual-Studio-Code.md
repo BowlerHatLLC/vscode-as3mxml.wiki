@@ -6,7 +6,7 @@
 
 	-----
 
-	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will be given a list of snippets to choose from instead. Select **SWF: Launch Standalone SWF**, unless one of the other **SWF** options is more appropriate.
+	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will be given a list of snippets to choose from instead. Select either **SWF: Launch Standalone SWF** or **SWF: Launch Adobe AIR mobile simulator**.
 
 	-----
 
