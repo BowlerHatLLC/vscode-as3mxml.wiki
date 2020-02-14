@@ -6,7 +6,7 @@
 
 	-----
 
-	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
+	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will be given a list of snippets to choose from instead. Choose **SWF: Launch Standalone SWF** or any of the other **SWF** options.
 
 	-----
 
