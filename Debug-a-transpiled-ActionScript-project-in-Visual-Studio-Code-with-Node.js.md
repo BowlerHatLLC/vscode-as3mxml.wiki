@@ -8,7 +8,7 @@
 	}
 	```
 
-	This will allow you to debug using the original ActionScript code.
+	This will allow you to debug using the original _.as_ files instead of the generated _.js_ files.
 
 1. In Visual Studio Code, open the **Debug** menu and select **Add Configuration…**.
 
