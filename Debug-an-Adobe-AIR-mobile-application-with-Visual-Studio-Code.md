@@ -28,8 +28,6 @@
 	}
 	```
 
-	We'll be using the **Launch SWF** debug configuration in a moment.
-
 1. Specify some extra launch configuration options to simulate a mobile device in the AIR Debug Launcher:
 
 	``` json5
