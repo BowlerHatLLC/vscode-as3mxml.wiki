@@ -4,11 +4,11 @@
 
 	``` json
 	"compilerOptions": {
-		"source-map": true,
+		"source-map": true
 	}
 	```
 
-	This will allow you to debug using the original ActionScript code.
+	This will allow you to add breakpoints and perform other debugging tasks using the original ActionScript or MXML code.
 
 1. Install the [Debugger for Firefox extension](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug) for Visual Studio Code.
 
