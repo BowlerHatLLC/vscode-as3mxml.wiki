@@ -10,15 +10,33 @@
 
 	This will allow you to debug using the original ActionScript code.
 
-1. In Visual Studio Code, open the **View** menu and select **Debug**. Alternatively, click the debug icon on the sidebar, or use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> on macOS).
+1. In Visual Studio Code, open the **Debug** menu and select **Add Configuration…**.
 
-1. Click the gear ⚙︎ icon to configure the launch configurations for your workspace.
+1. It will ask you to select an environment. Select **Node.js**.
 
-1. It will ask you to select an environment. Select **NextGenAS Node.js**.
+1. Modify the `program` field, and add the `cwd` and `outFiles` fields in the Node.js launch configuration.
+
+	``` json
+	{
+		"type": "node",
+		"request": "launch",
+		"name": "Launch Program",
+		"skipFiles": [
+			"<node_internals>/**"
+		],
+		"program": "${workspaceFolder}/bin/js-debug/index.js",
+		"cwd": "${workspaceRoot}/bin/js-debug",
+		"outFiles": [
+			"${workspaceRoot}/bin/js-debug/**/*.js"
+		]
+	}
+	```
+
+1. 
 
 1. [Run the build task](Build-an-ActionScript-project-in-Visual-Studio-Code) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-1. Open Visual Studio Code's **Debug** pane, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Open Visual Studio Code's **Debug** menu, and select **Start Debugging**. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
 ## Build automatically before debugging
 
