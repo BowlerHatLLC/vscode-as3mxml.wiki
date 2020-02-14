@@ -50,7 +50,9 @@
 
 1. [Package the Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). It must be a debug build for either iOS or Android.
 
-1. Ensure that one of the new **Install and Attach** configurations is selected in the **Debug** sidebar, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Ensure that one of the new **Install and Attach** configurations is selected in the **Debug** view.
+
+1. Open Visual Studio Code's **Debug** menu, and select **Start Debugging**. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
 1. When your app is finished installing, it will launch automatically on Android. On iOS, you will need to manually launch your application before the debugger will connect.
 
