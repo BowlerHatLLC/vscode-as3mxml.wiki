@@ -1,14 +1,12 @@
 1. Create a new ActionScript project targeting [Adobe AIR for mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
-1. In Visual Studio Code, open the **View** menu and select **Debug**. Alternatively, click the debug icon on the sidebar, or use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> on macOS).
-
-1. Click the gear ⚙︎ icon to configure the launch configurations for your workspace.
+1. In Visual Studio Code, open the **Debug** menu and select **Add Configuration…**.
 
 1. When prompted to **Select Environment**, choose **SWF**.
 
 	-----
 
-	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will not be asked to specify the environment. Instead, the existing file will open. You may click the **Add Configuration** button to add a new SWF debugging configuration to the existing file. Several default snippets are available, depending on which Adobe Flash runtime you are targeting.
+	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will be given a list of snippets to choose from instead. Select **SWF: Launch Standalone SWF**.
 
 	-----
 
@@ -25,11 +23,6 @@
 				"type": "swf",
 				"request": "launch",
 				"name": "Launch SWF"
-			},
-			{
-				"type": "swf",
-				"request": "attach",
-				"name": "Attach SWF"
 			}
 		]
 	}
@@ -57,7 +50,7 @@
 
 1. [Package the Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code). It must be a debug build for either iOS or Android.
 
-1. Ensure that one of the new **Install and Attach** configurations is selected is the **Debug** sidebar, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Ensure that one of the new **Install and Attach** configurations is selected in the **Debug** sidebar, and press the button with the play ▶️ icon to start debugging. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
 1. When your app is finished installing, it will launch automatically on Android. On iOS, you will need to manually launch your application before the debugger will connect.
 
