@@ -6,7 +6,7 @@
 
 	-----
 
-	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will be given a list of snippets to choose from instead. Choose **SWF: Launch Standalone SWF** or any of the other **SWF** options.
+	If [*.vscode/launch.json*](launch.json-fields-for-SWF-debugging) already exists in your workspace, you will be given a list of snippets to choose from instead. Select **SWF: Launch Standalone SWF**, unless one of the other **SWF** options is more appropriate.
 
 	-----
 
