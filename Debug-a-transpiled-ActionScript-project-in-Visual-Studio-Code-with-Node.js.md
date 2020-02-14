@@ -4,7 +4,7 @@
 
 	``` json
 	"compilerOptions": {
-		"source-map": true,
+		"source-map": true
 	}
 	```
 
