@@ -8,7 +8,7 @@
 	}
 	```
 
-	This will allow you to debug using the original ActionScript code.
+	This will allow you to add breakpoints and perform other debugging tasks using the original ActionScript or MXML code.
 
 1. Install the [Debugger for Chrome extension](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) for Visual Studio Code.
 
