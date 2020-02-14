@@ -1,8 +1,6 @@
 1. Create a new ActionScript project targeting [Adobe AIR for mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
-1. In Visual Studio Code, open the **View** menu and select **Debug**. Alternatively, click the debug icon on the sidebar, or use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> on macOS).
-
-1. Click the gear ⚙︎ icon to configure the launch configurations for your workspace.
+1. In Visual Studio Code, open the **Debug** menu and select **Add Configuration…**.
 
 1. When prompted to **Select Environment**, choose **SWF**.
 
@@ -25,11 +23,6 @@
 				"type": "swf",
 				"request": "launch",
 				"name": "Launch SWF"
-			},
-			{
-				"type": "swf",
-				"request": "attach",
-				"name": "Attach SWF"
 			}
 		]
 	}
