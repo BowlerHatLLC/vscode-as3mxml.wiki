@@ -37,6 +37,16 @@ Alternatively, you can use an array of paths, if you happen store SDKs in more t
 }
 ```
 
+### as3mxml.sdk.animate
+
+Specifies the absolute path of the Adobe Animate executable.
+
+``` json
+{
+	"as3mxml.sdk.animate": "/path/to/Animate.exe"
+}
+```
+
 ### as3mxml.asconfigc.useBundled
 
 **(Advanced)** Indicates if the extension will use the bundled version of **asconfigc** or a different version that is installed on the system path. Defaults to `true`.
@@ -63,11 +73,23 @@ If you have the [npm version of **asconfigc**](https://www.npmjs.com/package/asc
 
 **(Advanced)** Specifies extra arguments that **asconfigc** will pass to the Java virtual machine when running Java programs.
 
-The following example customize the Java memory heap size:
+The following example customizes the Java memory heap size for builds:
 
 ``` json
 {
 	"as3mxml.asconfigc.jvmargs": "-Xms512m -Xmx1024m"
+}
+```
+
+### as3mxml.languageServer.jvmargs
+
+**(Advanced)** Specifies extra arguments that **asconfigc** will pass to the Java virtual machine when launching the language server (code intelligence).
+
+The following example customizes the Java memory heap size for the code intelligence:
+
+``` json
+{
+	"as3mxml.languageServer.jvmargs": "-Xms512m -Xmx1024m"
 }
 ```
 
