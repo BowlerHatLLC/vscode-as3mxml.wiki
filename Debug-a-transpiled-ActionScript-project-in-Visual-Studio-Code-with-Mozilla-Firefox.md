@@ -45,7 +45,8 @@
 					"name": "Launch Firefox (index.html)",
 					"type": "firefox",
 					"request": "launch",
-					"file": "${workspaceRoot}/bin/js-debug/index.html"
+					"url": "file:///${workspaceRoot}/bin/js-debug/index.html",
+					"webRoot": "${workspaceRoot}/bin/js-debug"
 				}
 			]
 		}
