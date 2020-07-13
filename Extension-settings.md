@@ -124,3 +124,13 @@ On Windows, you should specify the path to `java.exe` (the exact path may be dif
 ```
 
 If you are working on a project that uses a nightly build of Apache Royale, you may be required to specify the `as3mxml.sdk.editor` setting to avoid compiler errors. Sometimes, new versions of Royale add new compiler options that older versions of compiler may not recognize.
+
+### as3mxml.projectImport.prompt
+
+Specifies whether to automatically display a prompt to import a project folder from Adobe Flash Builder when asconfig.json is not present.
+
+``` json
+{
+	"as3mxml.projectImport.prompt": false
+}
+```
