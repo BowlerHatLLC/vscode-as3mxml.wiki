@@ -45,7 +45,7 @@
 					"name": "Launch Chrome (index.html)",
 					"type": "chrome",
 					"request": "launch",
-					"file": "file:///${workspaceRoot}/bin/js-debug/index.html",
+					"url": "file:///${workspaceRoot}/bin/js-debug/index.html",
 					"webRoot": "${workspaceRoot}/bin/js-debug"
 				}
 			]
