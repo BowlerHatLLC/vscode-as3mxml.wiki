@@ -188,6 +188,8 @@ References another _asconfig.json_ file to use as a template, allowing some of t
 }
 ```
 
+See [example of `extends`](https://gist.github.com/joshtynjala/2ef852272dc25c73502ce408a96ec3de).
+
 ### compilerOptions
 
 Specify command line options to instruct the compiler how to build the project.
