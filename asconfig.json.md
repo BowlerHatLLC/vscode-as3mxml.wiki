@@ -269,6 +269,29 @@ The values for the following tokens will be populated based on your compiler opt
 
 Your workspace's SDK should contain a number of supported templates that you may copy into your project's workspace. For instance, many SDKs contain a template that uses [SWFObject](https://github.com/swfobject/swfobject) at *&lt;SDK&nbsp;path&gt;/template/swfobject*.
 
+### modules
+
+One or more modules that will be compiled along with the application.
+
+``` json
+{
+	"modules": [
+		{
+			"file": "src/MyModule.mxml",
+			"output": "bin/MyModule.swf",
+			"optimize": true
+		},
+		{
+			"file": "src/AnotherModule.mxml",
+			"output": "bin/AnotherModule.swf",
+			"optimize": true
+		}
+	]
+}
+```
+
+See [example of `modules`](https://gist.github.com/joshtynjala/a9b0344b844406aba220b75681923fdd).
+
 ## Compiler Options
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
