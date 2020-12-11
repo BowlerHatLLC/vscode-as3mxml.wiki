@@ -211,9 +211,22 @@ See [Compiler Options](#compiler-options) below for complete details.
 
 Additional options to send to the compiler, formatted as command line arguments. Useful for testing new or advanced compiler options that are not yet supported within the `compilerOptions` field of *asconfig.json*.
 
+You may specify additional options as a single string:
+
 ``` json
 {
 	"additionalOptions": "-cool-new-option=true -another-option+=path/to/something"
+}
+```
+
+If you prefer, you may specify additional options as an array of strings instead:
+
+```json
+{
+	"additionalOptions": [
+		"-cool-new-option=true",
+		"-another-option+=path/to/something"
+	]
 }
 ```
 
