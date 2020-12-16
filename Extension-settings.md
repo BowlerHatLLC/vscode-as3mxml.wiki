@@ -93,6 +93,18 @@ The following example customizes the Java memory heap size for the code intellig
 }
 ```
 
+### as3mxml.languageServer.concurrentRequests
+
+**(Advanced)** Specifies if requests to the language server will be processed concurrently or in a queue. Disabling concurrency will result in slower code intelligence, but it may be more stable if code intelligence stops working.
+
+The following example disables current request processing by the language server:
+
+``` json
+{
+	"as3mxml.languageServer.concurrentRequests": false
+}
+```
+
 ### as3mxml.java.path
 
 **(Advanced)** If the extension cannot find Java automatically, this setting may be used to specify the exact path to the `java` executable that the extension should use (Note: it must be an executable, and not directory).
