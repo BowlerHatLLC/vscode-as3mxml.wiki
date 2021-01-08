@@ -88,6 +88,14 @@ If your Adobe AIR application requires native extensions, you need to configure 
 
 > Some ActionScript compilers require that you add each *.ane* file to `library-path` separately, while other compilers can also search for *.ane* files inside folders. For maximum compatibility, it's better to specify individual *.ane* files in the `library-path`.
 
+Additionally, don't forget to add each native extension's ID to your Adobe AIR application descriptor XML file.
+
+```xml
+<extensions>
+	<extensionID>com.example.MyCoolNativeExtension</extensionID>
+</extensions>
+```
+
 ## Debugging Setup
 
 See the following pages for complete details about debugging:
