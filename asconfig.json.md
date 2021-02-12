@@ -1249,6 +1249,18 @@ The path to the Android SDK.
 }
 ```
 
+### resdir
+
+The path to a folder containing Android resources.
+
+``` json
+"airOptions": {
+	"android": {
+		"resdir": "/path/to/resdir"
+	}
+}
+```
+
 ### target
 
 The package target for Android. When omitted, defaults to `apk-captive-runtime` for release builds. Debug builds always use `apk-debug`, even when this field is not omitted.
