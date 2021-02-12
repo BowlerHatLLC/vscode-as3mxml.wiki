@@ -305,6 +305,27 @@ One or more modules that will be compiled along with the application.
 
 See [example of `modules`](https://gist.github.com/joshtynjala/a9b0344b844406aba220b75681923fdd).
 
+### workers
+
+One or more SWF workers that will be compiled along with the application.
+
+``` json
+{
+	"workers": [
+		{
+			"file": "src/MyWorker.mxml",
+			"output": "bin/MyWorker.swf"
+		},
+		{
+			"file": "src/AnotherWorker.mxml",
+			"output": "bin/AnotherWorker.swf"
+		}
+	]
+}
+```
+
+See [example of `workers`](https://gist.github.com/joshtynjala/951e4c038297995e25ff811ba7d0a578).
+
 ## Compiler Options
 
 The following options apply to all projects. See [Library Compiler Options](#library-compiler-options), [JavaScript Compiler Options](#javascript-compiler-options), or [SWF Compiler Options](#swf-compiler-options) for options that are specific to different project types.
