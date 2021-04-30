@@ -313,11 +313,11 @@ One or more SWF workers that will be compiled along with the application.
 {
 	"workers": [
 		{
-			"file": "src/MyWorker.mxml",
+			"file": "src/MyWorker.as",
 			"output": "bin/MyWorker.swf"
 		},
 		{
-			"file": "src/AnotherWorker.mxml",
+			"file": "src/AnotherWorker.as",
 			"output": "bin/AnotherWorker.swf"
 		}
 	]
