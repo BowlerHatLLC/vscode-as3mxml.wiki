@@ -18,4 +18,5 @@ Want to try new features before they're released? If you don't mind code that ma
 
 ## Related Links
 
+- [vscode-as3mxml Github Actions](https://github.com/BowlerHatLLC/vscode-as3mxml/actions)
 - [vscode-swf-debug Github Actions](https://github.com/BowlerHatLLC/vscode-swf-debug/actions)
