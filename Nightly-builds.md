@@ -15,3 +15,7 @@ Want to try new features before they're released? If you don't mind code that ma
 5. Run the **Extensions: Install from VSIX…** command and choose the _.vsix_ file that you extracted previously.
 
 6. Follow any further instructions from VSCode. For instance, it may ask you to restart the program.
+
+## Related Links
+
+- [vscode-swf-debug Github Actions](https://github.com/BowlerHatLLC/vscode-swf-debug/actions)
