@@ -1,6 +1,6 @@
 Want to try new features before they're released? If you don't mind code that may be somewhat buggy or unstable, you can download and install nightly build of the [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/).
 
-1. Visit the [vscode-as3mxml Github Actions](https://github.com/BowlerHatLLC/vscode-as3mxml/actions) page.
+1. Visit the [vscode-as3mxml Github Actions](https://github.com/BowlerHatLLC/vscode-as3mxml/actions?query=branch%3Amaster+is%3Asuccess+event%3Apush) page.
 
 2. Click on the most recent successful build.
 
