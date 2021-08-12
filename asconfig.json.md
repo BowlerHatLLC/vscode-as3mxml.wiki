@@ -1175,6 +1175,17 @@ The package target for iOS. When omitted, defaults to `ipa-app-store` for releas
 }
 ```
 
+The following values for `"target"` are supported on iOS:
+
+- `ipa-app-store`
+- `ipa-ad-hoc`
+- `ipa-debug`
+- `ipa-test`
+- `ipa-debug-interpreter`
+- `ipa-test-interpreter`
+- `ipa-debug-interpreter-simulator`
+- `ipa-test-interpreter-simulator`
+
 ## Android Options
 
 The following Adobe AIR options apply to Android applications only, and they must be specified in the `android` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `android` field to specify values that apply to the Android platform only.
@@ -1273,6 +1284,15 @@ The package target for Android. When omitted, defaults to `apk-captive-runtime` 
 }
 ```
 
+
+The following values for `"target"` are supported on Android:
+
+- `apk-captive-runtime`
+- `aab`
+- `apk`
+- `apk-debug`
+- `apk-profile`
+
 ## Windows Options
 
 The following Adobe AIR options apply to Windows applications only, and they must be specified in the `windows` field of the `airOptions` section. Additionally, all of the basic options in [Adobe AIR Options](#adobe-air-options) may be added to the `windows` field to specify values that apply to the Windows platform only.
@@ -1289,7 +1309,7 @@ The package target for a Windows desktop application. If omitted, the default va
 }
 ```
 
-The `target` may be set to one of the following values:
+The following values for `"target"` are supported on Windows:
 
 * `bundle` creates a desktop application using [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
 * `native` creates a desktop application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
@@ -1310,12 +1330,10 @@ The package target for a macOS desktop application. If omitted, the default valu
 }
 ```
 
-The `target` may be set to one of the following values:
+The following values for `"target"` are supported on macOS:
 
 * `bundle` creates a desktop application using [captive runtime](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f709e16db131e43659b9-8000.html)
 * `native` creates a desktop application with a [native installer](https://help.adobe.com/en_US/air/build/WS789ea67d3e73a8b22388411123785d839c-8000.html).
-
-
 
 ## Adobe Animate Options
 
