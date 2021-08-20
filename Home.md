@@ -1,4 +1,4 @@
-Learn to use the [ActionScript & MXML extension](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-nextgenas) and the [Debugger for SWF extension](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-swf-debug) for [Visual Studio Code](https://code.visualstudio.com/).
+Learn to use the [ActionScript & MXML extension](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-as3mxml) and the [Debugger for SWF extension](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-swf-debug) for [Visual Studio Code](https://code.visualstudio.com/).
 
 ## Getting Started
 
