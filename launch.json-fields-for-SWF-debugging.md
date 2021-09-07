@@ -47,7 +47,10 @@ Custom command line arguments to pass to a desktop Adobe AIR application.
 	"type": "swf",
 	"request": "launch",
 	"name": "Launch SWF",
-	"args": "-custom-arg=hello -another"
+	"args": [
+		"-custom-arg=hello"
+		"-another"
+	]
 }
 ```
 
