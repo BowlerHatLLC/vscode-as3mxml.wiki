@@ -121,6 +121,6 @@ If your workspace contains multiple root folders, you may need include the name 
 
 ## Further Reading
 
-* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
+* [_launch.json_ fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 * [Installing AIR and AIR applications on mobile devices (adobe.com)](https://help.adobe.com/en_US/air/build/WSfffb011ac560372f-5d0f4f25128cc9cd0cb-7ff6.html)
