@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create an [Apache Royale](https://royale.apache.org) application that can be deployed to the web.
+Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/) to create an [Apache Royale](https://royale.apache.org) application that can be deployed to the web.
 
 ## Development Setup
 
