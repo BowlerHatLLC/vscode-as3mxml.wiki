@@ -1,6 +1,6 @@
 > 🚨 **Attention:** Web browsers no longer support the Adobe Flash Player plugin, and Adobe has discontinued development of Flash Player. For more details, see [Adobe Flash Player End Of Life](https://www.adobe.com/products/flashplayer/end-of-life.html). The document below is kept for educational purposes.
 
-Learn to set up a project in Visual Studio Code to create an application that runs on Adobe Flash Player.
+Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/) to create an application that runs on Adobe Flash Player.
 
 ## Development Setup
 
