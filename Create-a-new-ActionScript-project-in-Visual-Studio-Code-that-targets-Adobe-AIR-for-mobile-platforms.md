@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create an Adobe AIR application that runs on mobile operating systems, including Android and iOS.
+Learn to set up a project in Visual Studio Code to create an [Adobe AIR](https://airsdk.harman.com) application that runs on mobile operating systems, including Android and iOS.
 
 ## Development Setup
 
