@@ -64,6 +64,6 @@ If you prefer, you can use the exact name of any of the [built-in tasks provided
 
 ## Further Reading
 
-* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
+* [_launch.json_ fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 * [Building Adobe AIR Applications: AIR Debug Launcher (ADL) (adobe.com)](http://help.adobe.com/en_US/air/build/WSfffb011ac560372f-6fa6d7e0128cca93d31-8000.html)
