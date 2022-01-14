@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create a SWC library for [Apache Royale](https://royale.apache.org).
+Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/) to create a SWC library for [Apache Royale](https://royale.apache.org).
 
 ## Development Setup
 
