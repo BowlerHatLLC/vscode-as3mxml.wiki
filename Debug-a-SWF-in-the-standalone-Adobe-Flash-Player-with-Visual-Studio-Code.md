@@ -99,5 +99,5 @@ On Linux, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtime
 
 ## Further Reading
 
-* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
+* [_launch.json_ fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
