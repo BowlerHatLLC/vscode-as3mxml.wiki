@@ -1,4 +1,4 @@
-> 🚨 **Attention:** Web browsers no longer support the Adobe Flash Player plugin, and Adobe has discontinued development of Flash Player. For more details, see [Adobe Flash Player End Of Life](https://www.adobe.com/products/flashplayer/end-of-life.html). The document below is kept for educational purposes only.
+> 🚨 **Attention:** Web browsers no longer support the Adobe Flash Player plugin, and Adobe has discontinued development of Flash Player. For more details, see [Adobe Flash Player End Of Life](https://www.adobe.com/products/flashplayer/end-of-life.html). The document below is kept for educational purposes.
 
 ## Prerequisites
 
