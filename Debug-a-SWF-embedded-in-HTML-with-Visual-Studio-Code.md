@@ -1,3 +1,5 @@
+> **Note:** Web browsers no longer support plugins like Adobe Flash Player, and Adobe has discontinued it. For more details, see [Adobe Flash Player End Of Life](https://www.adobe.com/products/flashplayer/end-of-life.html). The document below is kept for educational purposes only.
+
 ## Prerequisites
 
 Before debugging a SWF file embedded in HTML, you will need to install a special version of the Adobe Flash Player plugin that supports debugging. Visit the [Adobe Flash Player Debug Downloads](http://www.adobe.com/support/flashplayer/debug_downloads.html) page to download this version of the plugin.
@@ -113,6 +115,6 @@ On Linux, set [`runtimeExecutable`](launch.json-fields-for-SWF-debugging#runtime
 
 ## Further Reading
 
-* [launch.json fields for SWF debugging](launch.json-fields-for-SWF-debugging)
+* [_launch.json_ fields for SWF debugging](launch.json-fields-for-SWF-debugging)
 * [Debugging in Visual Studio Code (visualstudio.com)](https://code.visualstudio.com/docs/editor/debugging)
 * [Adobe Flash Player content debugger compatibility table](Adobe-Flash-Player-content-debugger-compatibility-table)
