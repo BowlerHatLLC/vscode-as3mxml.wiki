@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create a SWC library.
+Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/) to create a SWC library.
 
 ## Development Setup
 
