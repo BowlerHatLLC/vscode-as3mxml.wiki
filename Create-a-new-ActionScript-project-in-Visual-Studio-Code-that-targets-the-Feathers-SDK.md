@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create a [Feathers SDK](https://feathersui.com/sdk/) application that can run on Adobe AIR or Flash Player.
+Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/) to create a [Feathers SDK](https://feathersui.com/sdk/) application that can run on Adobe AIR or Flash Player.
 
 ## Development Setup
 
