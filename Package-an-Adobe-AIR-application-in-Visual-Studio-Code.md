@@ -1,4 +1,4 @@
-The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) supports packaging Adobe AIR applications for deployment to Windows, macOS, iOS, and Android. This obviously includes exporting a release build that can be submitted to app stores and installed by users, but you can also package an app for debugging on mobile devices using either a wi-fi or a USB connection.
+The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) supports packaging [Adobe AIR](https://airsdk.harman.com/) applications for deployment to Windows, macOS, iOS, and Android. This obviously includes exporting a release build that can be submitted to app stores and installed by users, but you can also package an app for debugging on mobile devices using either a wi-fi or a USB connection.
 
 To package an Adobe AIR application in Visual Studio Code, you first need to create an [Adobe AIR desktop project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-desktop-platforms) or an [Adobe AIR mobile project](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
