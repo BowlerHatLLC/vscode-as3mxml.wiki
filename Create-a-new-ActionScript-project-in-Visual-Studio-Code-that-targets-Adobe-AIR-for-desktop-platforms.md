@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create an [Adobe AIR](https://airsdk.harman.com) application that runs on desktop operating systems, including Windows, macOS, and Linux.
+Learn to set up a project in Visual Studio Code to create an [Adobe AIR](https://airsdk.harman.com) application that runs on desktop operating systems, including Windows and macOS.
 
 ## Development Setup
 
