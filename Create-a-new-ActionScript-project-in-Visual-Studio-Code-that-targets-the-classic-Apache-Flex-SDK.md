@@ -1,4 +1,4 @@
-Learn to set up a project in Visual Studio Code to create an [Apache Flex](https://flex.apache.org/) application that can run on Adobe AIR or Flash Player.
+Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/) to create an [Apache Flex](https://flex.apache.org/) application that can run on Adobe AIR or Flash Player.
 
 ## Development Setup
 
