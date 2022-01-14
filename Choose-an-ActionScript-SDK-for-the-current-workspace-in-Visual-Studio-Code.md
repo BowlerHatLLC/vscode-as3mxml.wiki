@@ -1,6 +1,6 @@
 The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) supports a variety of SDKs, including:
 
-* [Adobe AIR SDK & Compiler](http://www.adobe.com/devnet/air/air-sdk-download.html)
+* [Adobe AIR SDK & Compiler](https://airsdk.harman.com/)
 * [Apache Royale](https://royale.apache.org/)
 * [Apache Flex](https://flex.apache.org/)
 * [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) 
