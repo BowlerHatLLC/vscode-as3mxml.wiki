@@ -12,11 +12,11 @@ Before choosing an SDK, you must open a folder in Visual Studio Code to use it a
 
 Your workspace's currently selected SDK is displayed on the right side of the status bar at the bottom of the window, if you have a _.as_, _.mxml_, or _asconfig.json_ file open.
 
-![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker-status-bar.png)
+![Screenshot of Visual Studio Code status bar with an Adobe AIR SDK selected](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker-status-bar.png)
 
 The item in the status bar may display *No SDK* if you haven't selected an SDK for your workspace, and if the SDK discovery mechanism could not find any SDKs for you automatically.
 
-![Screenshot of Visual Studio Code status bar with the FlexJS SDK selected](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker-status-bar-no-sdk.png)
+![Screenshot of Visual Studio Code status bar with no SDK selected](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker-status-bar-no-sdk.png)
 
 ## Choose a different SDK
 
