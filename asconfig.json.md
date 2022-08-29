@@ -414,7 +414,9 @@ Specifies a list of *.swc* files, *.ane* files, or folders containing *.swc* or 
 ``` json
 "compilerOptions": {
 	"library-path": [
-		"libs"
+		"libs",
+		"path/to/file.swc",
+		"another_file.ane"
 	]
 }
 ```
