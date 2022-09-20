@@ -50,6 +50,10 @@ This error can happen when your main/root class is inside a package instead of a
 
 2. Add your project's source directory to the [`source-path`](asconfig.json#source-path) compiler option. So, if your class is in *src/com/example/Main.as*, add *src* to the `source-path`.
 
+### "Error: null" followed by build failure with error code 1
+
+This error can happen sometimes when using JDK version 8. Try updating to a newer JDK, such as version 11 or version 17.
+
 ## Debugging Issues
 
 ### "Process terminated without establishing connection to debugger. error while loading initial content" error when launching an AIR application
