@@ -149,7 +149,7 @@ Specifies whether to automatically display a prompt to import a project folder f
 
 ### as3mxml.quickCompile.enabled
 
-Specifies whether the experimental quick compile commands are enabled or not.
+Specifies whether the [experimental quick compile](Quicker-debugger-builds-for-ActionScript-projects-in-Visual-Studio-Code) commands are enabled or not.
 
 ``` json
 {
