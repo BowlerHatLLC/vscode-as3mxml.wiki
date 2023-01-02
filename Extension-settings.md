@@ -146,3 +146,13 @@ Specifies whether to automatically display a prompt to import a project folder f
 	"as3mxml.projectImport.prompt": false
 }
 ```
+
+### as3mxml.quickCompile.enabled
+
+Specifies whether the experimental quick compile commands are enabled or not.
+
+``` json
+{
+	"as3mxml.quickCompile.enabled": false
+}
+```
