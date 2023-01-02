@@ -10,13 +10,13 @@ Open the command palette by going to the **View** menu and selecting **Command P
 
 Run the **ActionScript: Quick Compile & Debug (Experimental)** command:
 
-![Screenshot of the ActionScript: Quick Compile & Debug command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/quick-compile-and-debug.png)
+![Screenshot of the ActionScript: Quick Compile & Debug command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/quick-compile-and-debug.png)
 
 > You may also use the <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> keyboard shortcut (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> on macOS) to run the **ActionScript: Quick Compile & Debug (Experimental)** command without opening the command palette. If you're familiar with Adobe Animate (formerly known as Flash Professional), this keyboard shortcut is inspired by the shortcut for Animate's **Debug Movie** command.
 
 When you run the command, a new **Output** panel named **ActionScript & MXML: Quick Compile** will open and the output from the compiler will be displayed:
 
-![Screenshot of the Quick Compile & Debug output panel in Visual Studio Code](https://bowlerhatllc.github.io/vscode-nextgenas/img/quick-compile-and-debug-output.png)
+![Screenshot of the Quick Compile & Debug output panel in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/quick-compile-and-debug-output.png)
 
 If the build completes successfully, the debugger will be launched automatically.
 
