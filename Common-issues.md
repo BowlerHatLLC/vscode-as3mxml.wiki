@@ -92,6 +92,20 @@ If you prefer not to set the default program for *.swf* files, you may use the `
 
 On Windows, set it to the path to the ".exe" file. On macOS, set it to the path of the ".app" file.
 
+## "Device uninstall failed for platform <platform> and application ID <id> with status code 15." error when debugging and Adobe AIR application on a device
+
+The [Adobe AIR: ADT error messages](https://help.adobe.com/en_US/air/build/WSBE9908A0-8E3A-4329-8ABD-12F2A19AB5E9.html) documentation describes status code 15 like htis:
+
+> No devices | Verify that a device is attached and turned on or that an emulator is running.
+
+This error means that your Android or iOS device cannot be found. There are a few things that you can try.
+
+1. Ensure that your Android or iOS device is connected to your computer with a USB cable.
+2. Enable development mode on your device, if it is not already enabled.
+3. If your device is on the lock screen, try unlocking it.
+4. Check if your device is asking for permission to connect to your computer.
+5. Disconnect the USB cable from your device and your computer, and try to reconnect them.
+
 ### Debugger will not stop at breakpoints on startup with Apache Royale
 
 If you're launching your [Apache Royale](https://royale.apache.org/) app in Firefox, the debugger may not stop at certain breakpoints when your app first loads. However, you will find that breakpoints that are triggered later (such as those added inside mouse event listeners) work correctly.
