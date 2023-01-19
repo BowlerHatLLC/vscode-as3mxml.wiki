@@ -90,7 +90,7 @@ If you prefer not to set the default program for *.swf* files, you may use the `
 }
 ```
 
-On Windows, set it to the path to the ".exe" file. On macOS, set it to the path of the ".app" file.
+On Windows, set it to the path to the _.exe_ file. On macOS, set it to the path of the _.app_ file.
 
 ### "Device uninstall failed for platform <platform> and application ID <id> with status code 15." error when debugging and Adobe AIR application on a device
 
