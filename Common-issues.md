@@ -92,7 +92,7 @@ If you prefer not to set the default program for *.swf* files, you may use the `
 
 On Windows, set it to the path to the ".exe" file. On macOS, set it to the path of the ".app" file.
 
-## "Device uninstall failed for platform <platform> and application ID <id> with status code 15." error when debugging and Adobe AIR application on a device
+### "Device uninstall failed for platform <platform> and application ID <id> with status code 15." error when debugging and Adobe AIR application on a device
 
 The [Adobe AIR: ADT error messages](https://help.adobe.com/en_US/air/build/WSBE9908A0-8E3A-4329-8ABD-12F2A19AB5E9.html) documentation describes status code 15 like htis:
 
