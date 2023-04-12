@@ -221,7 +221,7 @@ By default, the debugger will listen for connections over wifi. If the `"connect
 }
 ```
 
-When setting the `connect` field to `true` in *launch.json*, you must also set the `listen` field to `true` in the `airOptions` section of [*asconfig.json*](asconfig.json). For more details, see [*asconfig.json* Android options](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/asconfig.json#android-options) or [*asconfig.json* iOS options](asconfig.json#ios-options).
+When setting the `connect` field to `true` in *launch.json*, you must also set the `listen` field to `true` in the `airOptions` section of [*asconfig.json*](asconfig.json). For more details, see [*asconfig.json* Android options](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/asconfig.json#android-options) or [*asconfig.json* iOS options](asconfig.json#ios-options).
 
 ### port
 
@@ -258,6 +258,44 @@ The following `platform` values are supported:
 
 * `"ios"`
 * `"android"`
+
+### bundle
+
+📱 *This property is available for mobile applications only.*
+
+**(Advanced)** Override the path to the _.apk_ or _.ipa_ file to install on a mobile device that is connected to your computer with USB. For ActionScript & MXML projects that have [_asconfig.json_](asconfig.json) files, this field is populated automatically. When using another tool, such as [OpenFL](https://openfl.org/), to package your Adobe AIR application, this field must be set manually to the output path of your _.apk_ or _.ipa_ file.
+
+Must be combined with the appropriate [`platform`](#platform) value. Typically, it also combined with [`applicationID`](#applicationID).
+
+``` json
+{
+	"type": "swf",
+	"request": "attach",
+	"name": "Attach SWF",
+	"platform": "ios",
+	"bundle": "bin/MyApp.ipa",
+	"applicationID": "com.example.MyApp"
+}
+```
+
+### applicationID
+
+📱 *This property is available for mobile applications only.*
+
+**(Advanced)** Override the Adobe AIR application ID used to uninstall and launch on a mobile device that is connected to your computer with USB. For ActionScript & MXML projects that have [_asconfig.json_](asconfig.json) files, this field is populated automatically. When using another tool, such as [OpenFL](https://openfl.org/), to package your Adobe AIR application, this field must be set manually to the project's application ID.
+
+Must be combined with the appropriate [`platform`](#platform) value. Typically, it also combined with [`bundle `](#bundle).
+
+``` json
+{
+	"type": "swf",
+	"request": "attach",
+	"name": "Attach SWF",
+	"platform": "ios",
+	"bundle": "bin/MyApp.ipa",
+	"applicationID": "com.example.MyApp"
+}
+```
 
 ## Further Reading
 
