@@ -44,4 +44,4 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
 
     On macOS, replace the `;` character in the paths passed to the `-cp` option with the `:` character instead.
 
-    Additionally, you must change _absoluate/path/to/sdk_ to the location of your ActionScript SDK (such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK). Be sure to keep _/frameworks_ at the end of the path.
+    Additionally, you must change _absolute/path/to/some_sdk_ to the location of your ActionScript SDK (such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK). Be sure to keep _/frameworks_ at the end of the path.
