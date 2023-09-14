@@ -20,7 +20,7 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
             "-Droyalelib=/absolute/path/to/some_sdk/frameworks",
             "-Dfile.encoding=UTF8",
             "-cp",
-            "/absolute/path/to/vscode-as3mxml/bundled-compiler/*;/absolute/path/to/vscode-as3mxml/bin/*",
+            "/absolute/path/to/vscode-as3mxml-X.Y.Z/extension/bundled-compiler/*;/absolute/path/to/vscode-as3mxml-X.Y.Z/extension/bin/*",
             "com.as3mxml.vscode.Main"
           ],
           "languages": [
@@ -28,6 +28,11 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
               "languageId": "actionscript",
               "scopes": ["source.actionscript.2"],
               "syntaxes": ["Packages/ActionScript/ActionScript.sublime-syntax"]
+            },
+            {
+              "languageId": "mxml",
+              "scopes": ["text.xml"],
+              "syntaxes": ["Packages/XML/XML.sublime-syntax"]
             }
           ]
         }
@@ -35,8 +40,8 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
     }
     ```
 
-    Be sure to change _/absolute/path/to/vscode-as3mxml_ to the real location where you extracted the *.vsix* file on your computer. It **must** be an absolute path.
+    Be sure to change _/absolute/path/to/vscode-as3mxml-X.Y.Z/extension/_ to the real location where you extracted the *.vsix* file on your computer. It **must** be an absolute path.
 
-    On macOS, replace the `;` character in the `-cp` option with `:` instead.
+    On macOS, replace the `;` character in the paths passed to the `-cp` option with the `:` character instead.
 
     Additionally, you must change _absoluate/path/to/sdk_ to the location of your ActionScript SDK (such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK). Be sure to keep _/frameworks_ at the end of the path.
