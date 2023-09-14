@@ -24,11 +24,11 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
             "com.as3mxml.vscode.Main"
           ],
           "languages": [
-          {
-            "languageId": "actionscript",
-            "scopes": ["source.actionscript.2"],
-            "syntaxes": ["Packages/ActionScript/ActionScript.sublime-syntax"]
-          }
+            {
+              "languageId": "actionscript",
+              "scopes": ["source.actionscript.2"],
+              "syntaxes": ["Packages/ActionScript/ActionScript.sublime-syntax"]
+            }
           ]
         }
       }
