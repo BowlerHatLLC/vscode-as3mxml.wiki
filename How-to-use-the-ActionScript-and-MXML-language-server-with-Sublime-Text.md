@@ -37,4 +37,6 @@ Learn how to configure [Sublime Text](https://www.sublimetext.com/) to add code 
 
     Be sure to change _/absolute/path/to/vscode-as3mxml_ to the real location where you extracted the *.vsix* file on your computer. It **must** be an absolute path.
 
+    On macOS, replace the `;` character in the `-cp` option with `:` instead.
+
     Additionally, you must change _absoluate/path/to/sdk_ to the location of your ActionScript SDK (such as the Adobe AIR SDK & Compiler, Apache Royale, the classic Flex SDK, or the Feathers SDK). Be sure to keep _/frameworks_ at the end of the path.
