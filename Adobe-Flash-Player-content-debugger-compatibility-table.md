@@ -1,4 +1,4 @@
-Use the following compatibility table to determine which version of the [Adobe Flash Player Content Debugger](http://www.adobe.com/support/flashplayer/debug_downloads.html) to download for your operating system and web browser.
+Use the following compatibility table to determine which version of the Adobe Flash Player Content Debugger to download for your operating system and web browser.
 
 | Operating System | Browser            | Name of Flash Player download | Notes               |
 | ---------------- | ------------------ | ----------------------------- | ------------------- |
