@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Before debugging a SWF file embedded in HTML, you will need to install a special version of the Adobe Flash Player plugin that supports debugging. Visit the [Adobe Flash Player Debug Downloads](http://www.adobe.com/support/flashplayer/debug_downloads.html) page to download this version of the plugin.
+Before debugging a SWF file embedded in HTML, you will need to install a special version of the Adobe Flash Player plugin that supports debugging. _Adobe no longer makes installers for the plugin available for download._
 
 Please refer to the [Adobe Flash Player content debugger compatibility table](Adobe-Flash-Player-content-debugger-compatibility-table), if you are unsure which download is appropriate for your operating system and web browser.
 
