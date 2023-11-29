@@ -28,7 +28,7 @@ Run the **ActionScript: Select Workspace SDK** command:
 
 ![Screenshot of the ActionScript: Select Workspace SDK command in Visual Studio Code](https://bowlerhatllc.github.io/vscode-as3mxml/img/select-workspace-sdk-command.png)
 
-A list of available SDKs will be displayed:
+A list of available SDKs will be displayed (you may not necessarily see the exact same SDKs listed on your computer, of course):
 
 ![Screenshot of the ActionScript SDK Picker in Visual Studio Code that displays a list of available SDKs](https://bowlerhatllc.github.io/vscode-as3mxml/img/sdk-picker.png)
 
