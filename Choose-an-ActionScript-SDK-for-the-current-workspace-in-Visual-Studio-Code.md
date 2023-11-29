@@ -6,7 +6,7 @@ The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/)
 * [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) 
 * [Feathers SDK](https://feathersui.com/sdk/)
 
-Before selecting an SDK that you downloaded from one of the source above, you must open a folder in Visual Studio Code to use it as your project's workspace. To open a folder, go to the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** view.
+Before selecting an SDK that you downloaded from one of the sources above, you must open a folder in Visual Studio Code to use as your project's workspace. To open a folder, go to the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** view.
 
 ## The workspace's current SDK
 
