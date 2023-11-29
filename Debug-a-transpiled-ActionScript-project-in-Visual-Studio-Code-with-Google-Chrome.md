@@ -16,7 +16,7 @@
 
 1. In the *.vscode* directory, create a file named *launch.json*.
 
-	* To load your application from a web server, add the following content to *launch.json*:
+	* To load your application from a web server (which you must start separately), add the following content to *launch.json*:
 
 		``` json
 		{
