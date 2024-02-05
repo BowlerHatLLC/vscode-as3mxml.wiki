@@ -1,6 +1,6 @@
 1. Create a new ActionScript project targeting [Adobe AIR for mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
-1. In Visual Studio Code, open the **Debug** menu and select **Add Configuration…**.
+1. In Visual Studio Code, open the **Run** menu and select **Add Configuration…**.
 
 1. When prompted to **Select Environment**, choose **SWF**.
 
@@ -52,7 +52,7 @@
 
 1. Ensure that one of the new **Install and Attach** configurations is selected in the **Debug** view.
 
-1. Open Visual Studio Code's **Debug** menu, and select **Start Debugging**. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Open Visual Studio Code's **Run** menu, and select **Start Debugging**. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
 1. When your app is finished installing, it will launch automatically on Android. On iOS, you will need to manually launch your application before the debugger will connect.
 
