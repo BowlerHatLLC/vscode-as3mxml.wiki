@@ -10,7 +10,7 @@
 
 	This will allow you to debug using the original _.as_ files instead of the generated _.js_ files.
 
-1. In Visual Studio Code, open the **Debug** menu and select **Add Configuration…**.
+1. In Visual Studio Code, open the **Run** menu and select **Add Configuration…**.
 
 1. It will ask you to select an environment. Select **Node.js**.
 
@@ -34,7 +34,7 @@
 
 1. [Run the build task](Build-an-ActionScript-project-in-Visual-Studio-Code) with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> (or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> on macOS).
 
-1. Open Visual Studio Code's **Debug** menu, and select **Start Debugging**. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
+1. Open Visual Studio Code's **Run** menu, and select **Start Debugging**. Alternatively, use the <kbd>F5</kbd> keyboard shortcut to start debugging.
 
 ## Build automatically before debugging
 
