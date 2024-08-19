@@ -32,6 +32,8 @@ This error may be displayed by Visual Studio Code for one of the following reaso
 
 You may receive this error if the default [`target-player`](asconfig.json#target-player) value in your workspace SDK is targeting a runtime that is older than Adobe Flash Player version 10.1. For example, this error may be reported when you select Adobe Flex 3.6 or older as your workspace SDK.
 
+To use an older SDK that was released before Flash Player 10.1, you can fix this issue by specifying the [`target-player`](asconfig.json#target-player) compiler option with the value `10.1` or newer.
+
 ``` json
 {
 	"compilerOptions": {
@@ -40,7 +42,7 @@ You may receive this error if the default [`target-player`](asconfig.json#target
 }
 ```
 
-Your SDK must contain a *playerglobal.swc* file in the appropriate folder in the SDK for the specified `target-player` value. For version 10.1, it should be *frameworks/libs/player/10/playerglobal.swc*.
+Additionally, your SDK must contain a *playerglobal.swc* file in the appropriate folder in the SDK for the specified `target-player` value. For version 10.1, it should be *frameworks/libs/player/10/playerglobal.swc*. Use a different version value for the directory name, as appropriate.
 
 ### "Error: Unable to resolve root class of SWF" when class is in a package
 
