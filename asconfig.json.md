@@ -855,9 +855,11 @@ Specifies the SWF file format version. Features requiring a later version of the
 
 ``` json
 "compilerOptions": {
-	"swf-version": 32
+	"swf-version": 34
 }
 ```
+
+If you're unsure which value to use for the `swf-version` compiler option, see [this table of runtime versions and their associated `swf-version` values](swf‐version-compiler-option).
 
 ### target-player
 
