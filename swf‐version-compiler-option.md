@@ -2,6 +2,9 @@ When targeting a specific version of Adobe Flash Player or Adobe AIR, you may ne
 
 | AIR Version | Flash Version | SWF Version |
 | ----------- | ------------- | ----------- | 
+| 51.0        | N/A           | 51          |
+| 50.0        | N/A           | 50          |
+| 33.1        | N/A           | 44          |
 | 32.0        | 32.0          | 43          |
 | 31.0        | 31.0          | 42          |
 | 30.0        | 30.0          | 41          |
