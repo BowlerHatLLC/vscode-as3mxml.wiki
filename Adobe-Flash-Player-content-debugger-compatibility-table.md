@@ -1,3 +1,5 @@
+> 🚨 **Attention:** Adobe has discontinued development of Flash Player. For more details, see [Adobe Flash Player End Of Life](https://www.adobe.com/products/flashplayer/end-of-life.html). The document below is kept for educational purposes.
+
 Use the following compatibility table to determine which version of the Adobe Flash Player Content Debugger to download for your operating system and web browser.
 
 | Operating System | Browser            | Name of Flash Player download | Notes               |
