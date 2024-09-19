@@ -2,11 +2,13 @@
 
 ## Prerequisites
 
-Before debugging a SWF file embedded in HTML, you will need to install a special version of the Adobe Flash Player plugin that supports debugging. _Adobe no longer makes installers for the plugin available for download._
+* [Install the Debugger for SWF extension for Visual Studio Code](Install-the-Debugger-for-SWF-extension-for-Visual-Studio-Code)
+
+Additionally, before debugging a SWF file embedded in HTML, you will need to install a special version of the Adobe Flash Player plugin that supports debugging. _Adobe no longer makes installers for the plugin available for download._
 
 Please refer to the [Adobe Flash Player content debugger compatibility table](Adobe-Flash-Player-content-debugger-compatibility-table), if you are unsure which download is appropriate for your operating system and web browser.
 
-## Instructions
+## Debugging Instructions
 
 1. Create a new ActionScript project targeting [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player).
 
