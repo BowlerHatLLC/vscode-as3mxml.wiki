@@ -1,9 +1,11 @@
 ## Prerequisites
 
-The [Debugger for SWF extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-swf-debug) has the following minimum requirements:
+The [Debugger for SWF extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-swf-debug) has the following requirements:
 
-* [Visual Studio Code 1.37](https://code.visualstudio.com)
-* [Java 1.8 runtime](https://java.com/)
+* [Visual Studio Code](https://code.visualstudio.com)
+* Java JDK 11 (or newer)
+
+> 💡 **Tip:** OpenJDK is available to download for free from a variety of vendors, and many experts now recommend avoiding the version from Oracle. If you’re not sure which JDK vendor to choose, a good option is [Temurin OpenJDK from Adoptium.net](https://adoptium.net/). All OpenJDK versions should be compatible, but Temurin OpenJDK is typically used when testing the vscode-as3mxml and vscode-swf-debug extensions.
 
 ## Installation
 
