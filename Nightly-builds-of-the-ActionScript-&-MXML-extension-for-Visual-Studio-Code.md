@@ -1,1 +1,3 @@
-[MOVED: Nightly-builds](Nightly-builds)
+## THIS CONTENT HAS MOVED
+
+See [Nightly builds](Nightly-builds)
