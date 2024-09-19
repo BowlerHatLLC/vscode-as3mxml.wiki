@@ -1,9 +1,11 @@
 ## Prerequisites
 
-The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) has the following minimum requirements:
+The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/) has the following requirements:
 
-* [Visual Studio Code 1.50](https://code.visualstudio.com)
-* [Java 8 (or newer) runtime](https://adoptium.net/)
+* [Visual Studio Code](https://code.visualstudio.com)
+* Java JDK 11 (or newer)
+
+> 💡 **Tip:** OpenJDK is available to download for free from a variety of vendors, and many experts now recommend avoiding the JDK version from Oracle. If you’re not sure which JDK vendor to choose, a good option is [Temurin OpenJDK from Adoptium.net](https://adoptium.net/). All OpenJDK versions should be compatible, but Temurin OpenJDK is typically used when testing the vscode-as3mxml and vscode-swf-debug extensions.
 
 ## Installation
 
