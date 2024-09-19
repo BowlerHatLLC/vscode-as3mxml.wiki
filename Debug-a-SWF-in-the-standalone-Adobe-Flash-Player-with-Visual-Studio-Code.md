@@ -12,7 +12,7 @@ Additionally, before debugging a SWF file, you will need to download a special v
 
 > Note: As of June 2024, these URLs were still active, but it is best to assume that they could be removed by Adobe at any time, without notice. If you anticipate needing a standalone Adobe Flash Player executable in the future, you should download and keep a backup copy somewhere safe. If these URLs are removed, you may need to find a way to run your SWF using [Adobe AIR from HARMAN](https://airsdk.harman.com/) instead.
 
-## Instructions
+## Debugging Instructions
 
 1. Create a new ActionScript project targeting [Adobe Flash Player](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-Flash-Player).
 
