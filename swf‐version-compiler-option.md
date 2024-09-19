@@ -40,3 +40,5 @@ When targeting a specific version of Adobe Flash Player or Adobe AIR, you may ne
 | 2.6         | 10.2          | 11          |
 | 1.5, 2.0    | 10.0, 10.1    | 10          |
 | N/A         | 9.0.115.0     | 9           |
+
+Historical version information sourced from [Adobe Developer Connection: Flash Player and Adobe AIR feature list](https://web.archive.org/web/20210304040706/http://www.adobe.com/devnet/articles/flashplayer-air-feature-list.html).
