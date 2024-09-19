@@ -2,7 +2,9 @@
 
 ## Prerequisites
 
-Before debugging a SWF file, you will need to download a special version of the Adobe Flash Player that supports debugging. Use the following URLs to download the **Flash Player projector content debugger** for your operating system.
+* [Install the Debugger for SWF extension for Visual Studio Code](Install-the-Debugger-for-SWF-extension-for-Visual-Studio-Code)
+
+Additionally, before debugging a SWF file, you will need to download a special version of the Adobe Flash Player that supports debugging. Use the following URLs to download the **Flash Player projector content debugger** for your operating system.
 
 - Windows: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.exe
 - macOS: https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.dmg
