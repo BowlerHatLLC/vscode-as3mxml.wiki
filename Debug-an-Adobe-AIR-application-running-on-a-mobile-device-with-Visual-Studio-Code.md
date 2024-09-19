@@ -1,3 +1,9 @@
+## Prerequisites
+
+* [Install the Debugger for SWF extension for Visual Studio Code](Install-the-Debugger-for-SWF-extension-for-Visual-Studio-Code)
+
+## Debugging
+
 1. Create a new ActionScript project targeting [Adobe AIR for mobile](Create-a-new-ActionScript-project-in-Visual-Studio-Code-that-targets-Adobe-AIR-for-mobile-platforms).
 
 1. In Visual Studio Code, open the **Run** menu and select **Add Configuration…**.
