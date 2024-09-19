@@ -24,3 +24,4 @@ You may be asked to restart Visual Studio Code, and then you're ready to create 
 * [Create a new ActionScript project](Create-a-new-ActionScript-project-in-Visual-Studio-Code)
 * [Build an ActionScript project](Build-an-ActionScript-project-in-Visual-Studio-Code)
 * [Package and Adobe AIR application](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
+* [Install the Debugger for SWF extension for Visual Studio Code](Install-the-Debugger-for-SWF-extension-for-Visual-Studio-Code)
