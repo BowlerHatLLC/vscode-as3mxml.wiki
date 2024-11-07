@@ -39,5 +39,6 @@
 * [List of commands](Commands-defined-by-the-ActionScript-and-MXML-extension-in-Visual-Studio-Code)
 * [List of build tasks](Tasks-for-ActionScript-and-MXML-in-Visual-Studio-Code)
 * [launch.json fields for SWFs](launch.json-fields-for-SWF-debugging)
+* [swf‐version compiler option](swf‐version-compiler-option)
 * [Code Generation](Code-Generation)
 * [Nightly builds](Nightly-builds)
