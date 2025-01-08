@@ -16,7 +16,7 @@ To create a new project using the [ActionScript & MXML extension for Visual Stud
 
   - It will ask to [select an ActionScript SDK](Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code) for the new project.
 
-  - In some cases, depending on which type of SDK is chosen, may ask to select a specific project type, such as mobile or desktop.
+  - In some cases, depending on which type of SDK is chosen, it may ask to select a specific project type, such as mobile or desktop.
 
 4. When the command completes, your new project will be added to the current window.
 
