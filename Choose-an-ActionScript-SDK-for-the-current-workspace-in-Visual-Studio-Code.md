@@ -3,7 +3,7 @@ The [ActionScript & MXML extension for Visual Studio Code](https://as3mxml.com/)
 * [Adobe AIR SDK & Compiler](https://airsdk.harman.com/)
 * [Apache Royale](https://royale.apache.org/)
 * [Apache Flex](https://flex.apache.org/)
-* [Adobe Flex](https://www.adobe.com/devnet/flex/flex-sdk-download.html) 
+* [Adobe Flex](https://gist.github.com/joshtynjala/4f0f702ce23dd741ce21dafd9faf8ee8) 
 * [Feathers SDK](https://feathersui.com/sdk/)
 
 Before selecting an SDK that you downloaded from one of the sources above, you must open a folder in Visual Studio Code to use as your project's workspace. To open a folder, go to the **File** menu → **Open...** or click **Open Folder** button in the **Explorer** view.
