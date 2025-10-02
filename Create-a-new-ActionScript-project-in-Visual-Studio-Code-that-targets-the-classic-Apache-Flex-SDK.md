@@ -4,7 +4,7 @@ Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/
 
 1. [Install the ActionScript & MXML extension for Visual Studio Code](Install-the-ActionScript-and-MXML-extension-for-Visual-Studio-Code).
 
-1. [Install the Apache Flex SDK](http://flex.apache.org/installer.html) (or you may use the legacy [Adobe Flex SDK](http://www.adobe.com/devnet/flex/flex-sdk-download.html) instead).
+1. [Install the Apache Flex SDK](https://flex.apache.org/download-binaries.html) (or you may use the legacy [Adobe Flex SDK](https://gist.github.com/joshtynjala/4f0f702ce23dd741ce21dafd9faf8ee8) instead).
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
 
