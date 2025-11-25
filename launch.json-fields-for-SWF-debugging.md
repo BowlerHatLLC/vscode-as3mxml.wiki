@@ -56,6 +56,19 @@ Custom command line arguments to pass to a desktop Adobe AIR application.
 
 See [AIR application invocation and termination: Capturing command line arguments](https://help.adobe.com/en_US/as3/dev/WS5b3ccc516d4fbf351e63e3d118676a5d46-8000.html#WS5b3ccc516d4fbf351e63e3d118666ade46-7e1a) and [`flash.events.InvokeEvent`](https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/flash/events/InvokeEvent.html) for more details.
 
+### asconfigPath
+
+Specify a custom [*asconfig* JSON file](asconfig.json) instead of the default name *asconfig.json*.
+
+``` json
+{
+	"type": "swf",
+	"request": "launch",
+	"name": "Launch SWF",
+	"asconfigPath": "asconfig.custom.json"
+}
+```
+
 ### extdir
 
 **(Advanced)** The directory where your application's *unpackaged* native extensions are located. In many cases, this field can be omitted because it will be populated with the appropriate value automatically.
