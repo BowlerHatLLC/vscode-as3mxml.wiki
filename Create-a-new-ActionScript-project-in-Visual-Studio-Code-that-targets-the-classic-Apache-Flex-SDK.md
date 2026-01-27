@@ -6,7 +6,7 @@ Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/
 
 1. [Install the Apache Flex SDK](https://flex.apache.org/download-binaries.html) (or you may use the legacy [Adobe Flex SDK](https://gist.github.com/joshtynjala/4f0f702ce23dd741ce21dafd9faf8ee8) instead).
 
-	> _Need help installing? See [How to install Apache Flex with Adobe AIR from HARMAN](https://joshblog.net/2024/how-to-install-apache-flex-with-adobe-air-from-harman/) for details._
+	> _Need help installing? See [How to install the Apache Flex SDK with Adobe AIR from HARMAN](https://joshblog.net/2024/how-to-install-apache-flex-with-adobe-air-from-harman/) for details._
 
 1. Create a new directory for your project, and open it in Visual Studio Code.
 
