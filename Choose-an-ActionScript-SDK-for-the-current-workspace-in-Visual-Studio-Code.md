@@ -55,3 +55,7 @@ Alternatively, you may open Visual Studio Code's settings and modify the [`as3mx
 * [Create a new ActionScript project in Visual Studio Code](Create-a-new-ActionScript-project-in-Visual-Studio-Code)
 * [Build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code)
 * [Package an Adobe AIR application in Visual Studio Code](Package-an-Adobe-AIR-application-in-Visual-Studio-Code)
+
+## Further Reading
+
+* [How to install the Apache Flex SDK with Adobe AIR from HARMAN](https://joshblog.net/2024/how-to-install-apache-flex-with-adobe-air-from-harman/)
