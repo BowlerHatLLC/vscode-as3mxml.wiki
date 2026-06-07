@@ -4,9 +4,9 @@
 
 ## Installation Issues
 
-### Adobe Flash Builder requires version 1.6 of the Java runtime, but the ActionScript & MXML extension requires Java 1.8 or newer. How can I use both at the same time?
+### Adobe Flash Builder requires version 1.6 of the Java runtime, but the ActionScript & MXML extension requires a newer Java version. How can I use both at the same time?
 
-You can safely install multiple versions of Java side by side. If you make Java 1.8 or newer the primary version of Java on your system, the ActionScript & MXML extension will find it automatically. If you prefer to make Java 1.6 the primary version, for some reason, you can use the [`as3mxml.java.path`](Extension-settings#as3mxmljavapath) setting for the ActionScript & MXML extension to manually specify the path to Java 1.8 or newer.
+You can safely install multiple versions of Java side by side. The ActionScript & MXML extension can find Java automatically using the `JAVA_HOME` or `PATH` environment variable. If you prefer to make Java 1.6 the primary version, for some reason, you can use the [`as3mxml.java.path`](Extension-settings#as3mxmljavapath) setting for the ActionScript & MXML extension to manually specify the path to a specific JDK.
 
 See also: [Adobe: Running Adobe Flash Builder on Win and Mac with Java 7/8](http://blogs.adobe.com/flashplayer/2018/02/running-adobe-flash-builder-on-mac-with-java-78.html)
 
