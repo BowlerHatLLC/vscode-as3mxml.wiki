@@ -91,7 +91,7 @@ Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/
 * [Debug a SWF in the standalone Adobe Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
 * [Debug a SWF embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
 
-## Additional Links
+## Further Reading
 
 * [Where to download old versions of the Adobe Flex SDK](https://joshblog.net/2014/download-legacy-adobe-flex-sdk-versions/)
 * [How to install Apache Flex with Adobe AIR from HARMAN](https://joshblog.net/2024/how-to-install-apache-flex-with-adobe-air-from-harman/)
