@@ -52,9 +52,9 @@ Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/
 
 	``` xml
 	<?xml version="1.0" encoding="utf-8" ?>
-	<application xmlns="http://ns.adobe.com/air/application/24.0">
+	<application xmlns="http://ns.adobe.com/air/application/32.0">
 		<id>com.example.Main</id>
-		<versionNumber>0.0.0</versionNumber>
+		<versionNumber>1.0.0</versionNumber>
 		<filename>Main</filename>
 		<name>Main</name>
 		<initialWindow>
@@ -64,7 +64,7 @@ Learn to set up a project in [Visual Studio Code](https://code.visualstudio.com/
 	</application>
 	```
 
-	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/24.0` to match the version of Adobe AIR that you are targeting.
+	Be sure to update the version number in the namespace `http://ns.adobe.com/air/application/32.0` to match the version of Adobe AIR that you are targeting.
 
 See [How to build an ActionScript project in Visual Studio Code](Build-an-ActionScript-project-in-Visual-Studio-Code) to learn how to run a task to compile the SWF file for your AIR application.
 
