@@ -79,7 +79,7 @@ There are a few things that you can try to resolve this issue:
 
 ### "Error launching SWF debug session. Runtime not found for program" message displayed when attempting to launch a SWF in Adobe Flash Player
 
-Download the **Adobe Flash Player projector content debugger** for your platform from [Adobe Flash Player Debug Downloads](https://www.adobe.com/support/flashplayer/debug_downloads.html), and make it the default program that opens *.swf* files.
+Download the **Adobe Flash Player projector content debugger** for your platform from [Adobe Flash Player Debug Downloads](https://gist.github.com/joshtynjala/633fbaca5733a889da31498bdbf45dd6), and make it the default program that opens *.swf* files.
 
 If you prefer not to set the default program for *.swf* files, you may use the `runtimeExecutable` field in your project's *launch.json* file. Set `runtimeExecutable` to the path of the Adobe Flash Player projector content debugger.
 
