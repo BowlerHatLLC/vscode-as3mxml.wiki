@@ -99,7 +99,6 @@ Next, take a look at the following documentation for debugging in various enviro
 * [Debug an Adobe AIR mobile application on an iOS or Android device](Debug-an-Adobe-AIR-application-running-on-a-mobile-device-with-Visual-Studio-Code)
 * [Debug an Adobe AIR desktop application](Debug-an-Adobe-AIR-desktop-application-with-Visual-Studio-Code)
 * [Debug a SWF in the standalone Adobe Flash Player](Debug-a-SWF-in-the-standalone-Adobe-Flash-Player-with-Visual-Studio-Code)
-* [Debug a SWF embedded in HTML](Debug-a-SWF-embedded-in-HTML-with-Visual-Studio-Code)
 
 ## Troubleshooting
 
