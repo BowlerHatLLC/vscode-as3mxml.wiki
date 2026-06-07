@@ -60,7 +60,7 @@ This error can happen sometimes when using JDK version 8. Try updating to a newe
 
 ### "Process terminated without establishing connection to debugger. error while loading initial content" error when launching an AIR application
 
-Check that the XML namespace in your AIR application descriptor matches the version of your Adobe AIR SDK. For example, if you are using AIR SDK 27, the XML namespace should be `http://ns.adobe.com/air/application/27.0`. This error occurs when this XML namespace refers to an older version of Adobe AIR, but the SWF file is compiled with the [`swf-version`](asconfig.json#swf-version) set too high for that older version.
+Check that the XML namespace in your AIR application descriptor matches the version of your Adobe AIR SDK. For example, if you are using AIR SDK 32, the XML namespace should be `http://ns.adobe.com/air/application/32.0`. This error occurs when this XML namespace refers to an older version of Adobe AIR, but the SWF file is compiled with the [`swf-version`](asconfig.json#swf-version) set too high for that older version.
 
 Alternatively, if you need to target an older version of Adobe AIR, but you need to compile with a newer SDK, set the [`swf-version` compiler option](asconfig.json#swf-version) to the appropriate value for the older version of AIR that you are targeting.
 
